@@ -139,6 +139,7 @@ function render(srcHtml, lang, page) {
     "switch.en": langPath("en", page.url),
     "switch.zh": langPath("zh", page.url),
     "switch.es": langPath("es", page.url),
+    ogImage: ORIGIN + site.ogImage,
     year: YEAR
   };
 
@@ -228,6 +229,12 @@ function main() {
   /* 静态文件 */
   for (const name of ["_headers", "_redirects", "robots.txt"]) {
     fs.copyFileSync(path.join(SITE_DIR, name), path.join(DIST, name));
+  }
+
+  /* 静态资源（og 分享图等） */
+  const ASSETS = path.join(SITE_DIR, "assets");
+  if (fs.existsSync(ASSETS)) {
+    fs.cpSync(ASSETS, path.join(DIST, "assets"), { recursive: true });
   }
 
   fs.writeFileSync(path.join(DIST, "sitemap.xml"), sitemapXml());

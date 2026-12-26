@@ -86,7 +86,7 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 ## 待办
 
 - [ ] 确定域名并绑定到 Pages 项目，替换 `data/site.json` 的 `origin`（现为占位 `https://locilab.com`——该域名在 Afternic 挂牌待售，并非自有）
-- [ ] 生成 `assets/og/home.png` 分享图并加回 og:image
+- [x] 生成 `assets/og/home.png` 分享图并加回 og:image（1200×630，check 会校尺寸与引用）
 - [ ] 工具路线：palace-planner ✅ → major-system（数字转图像编码）→ peg-list（1-100 数字桩）
       → review-schedule（间隔复习日历）→ palace-builder（房间→站点清单，可打印）
 - [ ] 接入 Cloudflare Web Analytics 后再补隐私页里的统计说明

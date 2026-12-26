@@ -205,6 +205,29 @@ if (fs.existsSync(readmePath)) {
   }
 }
 
+/* ---------- 11. og 分享图：文件在、尺寸对、页面引用指向它 ---------- */
+const ogUrl = ORIGIN + site.ogImage;
+const ogFile = path.join(DIST, site.ogImage.replace(/^\//, ""));
+if (!fs.existsSync(ogFile)) {
+  fail(`缺少 og 分享图：dist${site.ogImage}（改图后要重跑 ./build.sh）`);
+} else {
+  const buf = fs.readFileSync(ogFile);
+  const isPng = buf.length > 24 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47;
+  if (!isPng) fail(`og 分享图不是 PNG：dist${site.ogImage}`);
+  const w = buf.readUInt32BE(16);
+  const h = buf.readUInt32BE(20);
+  if (w !== 1200 || h !== 630) fail(`og 分享图应为 1200×630，实际 ${w}×${h}`);
+}
+for (const f of htmls) {
+  const rel = path.relative(ROOT, f);
+  if (path.basename(f) === "404.html") continue;
+  const html = fs.readFileSync(f, "utf8");
+  if (!html.includes(`content="${ogUrl}"`)) {
+    fail(`${rel} 的 og:image / twitter:image 应指向 ${ogUrl}`);
+  }
+  if (!html.includes('name="twitter:image"')) fail(`${rel} 缺少 twitter:image`);
+}
+
 /* ---------- 结果 ---------- */
 if (errors.length) {
   console.error(`\ncheck: ${errors.length} 项不通过\n`);
