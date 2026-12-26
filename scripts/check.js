@@ -261,6 +261,22 @@ if (analyticsToken) {
   }
 }
 
+/* ---------- 13. Search Console 验证标记 ---------- */
+const gscToken = (site.verification && site.verification.google) || "";
+if (gscToken) {
+  const tag = `<meta name="google-site-verification" content="${gscToken}" />`;
+  for (const f of htmls) {
+    const rel = path.relative(ROOT, f);
+    const html = fs.readFileSync(f, "utf8");
+    if (!html.includes(tag)) fail(`${rel} 缺 google-site-verification 标记，或 token 与 site.json 不一致`);
+    if (html.indexOf("google-site-verification") > html.indexOf("</head>")) {
+      fail(`${rel} 的验证标记不在 </head> 内，Google 会读不到`);
+    }
+  }
+} else if (htmls.some((f) => fs.readFileSync(f, "utf8").includes("google-site-verification"))) {
+  fail("页面里有 google-site-verification，但 site.json 没有 verification.google");
+}
+
 /* ---------- 结果 ---------- */
 if (errors.length) {
   console.error(`\ncheck: ${errors.length} 项不通过\n`);

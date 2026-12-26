@@ -128,6 +128,16 @@ function analyticsSnippet() {
   ].join("\n");
 }
 
+/* ---------- Search Console 所有权验证 ----------
+   Google 只查首页，但全站统一注入，避免以后某页被当成入口时失效。
+   验证通过后不要删——删掉会掉验证。 */
+const GSC_TOKEN = (site.verification && site.verification.google) || "";
+
+function verificationMeta() {
+  if (!GSC_TOKEN) return "";
+  return `<meta name="google-site-verification" content="${GSC_TOKEN}" />`;
+}
+
 /* ---------- render one page in one language ---------- */
 
 
@@ -173,6 +183,13 @@ function render(srcHtml, lang, page) {
     if (Object.prototype.hasOwnProperty.call(vars, key)) return vars[key];
     return whole; /* 留给 check.js 报错 */
   });
+
+  /* Search Console 验证标记：进 </head> 前 */
+  const vmeta = verificationMeta();
+  if (vmeta) {
+    if (!html.includes("</head>")) throw new Error(`${page.src} 缺少 </head>，验证标记无处注入`);
+    html = html.replace("</head>", vmeta + "\n</head>");
+  }
 
   /* 统计脚本：所有页面（含 404）统一挂在 </body> 前 */
   const snippet = analyticsSnippet();

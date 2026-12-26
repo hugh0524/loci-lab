@@ -28,5 +28,8 @@
   "analytics": {
     "provider": "cloudflare-web-analytics",
     "token": "96eeffcf93a74788a28ed3fc5f3bc53a"
+  },
+  "verification": {
+    "google": "xT4KHr6C2_kYh9ThllUZ-KcqOecBzbyzDR5_egTPAmQ"
   }
 }
