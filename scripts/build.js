@@ -227,9 +227,15 @@ function main() {
   }
 
   /* 静态文件 */
-  for (const name of ["_headers", "_redirects", "robots.txt"]) {
+  for (const name of ["_headers", "_redirects"]) {
     fs.copyFileSync(path.join(SITE_DIR, name), path.join(DIST, name));
   }
+
+  /* robots.txt 里的 sitemap 地址跟着 origin 走，换域名时不用手改 */
+  fs.writeFileSync(
+    path.join(DIST, "robots.txt"),
+    fs.readFileSync(path.join(SITE_DIR, "robots.txt"), "utf8").replace(/\{\{origin\}\}/g, ORIGIN)
+  );
 
   /* 静态资源（og 分享图等） */
   const ASSETS = path.join(SITE_DIR, "assets");

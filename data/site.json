@@ -1,6 +1,6 @@
 {
   "brand": "Loci Lab",
-  "origin": "https://locilab.com",
+  "origin": "https://loci.uproject.cn",
   "defaultLang": "en",
   "languages": ["en", "zh", "es"],
   "langPrefix": {

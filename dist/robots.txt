@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://locilab.com/sitemap.xml
+Sitemap: https://loci.uproject.cn/sitemap.xml
