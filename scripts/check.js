@@ -1,0 +1,218 @@
+#!/usr/bin/env node
+/* ------------------------------------------------------------------
+   scripts/check.js — 构建链最后一步，只读 dist/ 与 data/，不通过就 exit 1。
+
+   所有计数都按数据源现算，不在脚本里写死页数。失败信息必须指出
+   具体文件与期望值，否则修起来还得再查一遍。
+   ------------------------------------------------------------------ */
+"use strict";
+
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.resolve(__dirname, "..");
+const DIST = path.join(ROOT, "dist");
+
+const site = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site.json"), "utf8"));
+const tools = JSON.parse(fs.readFileSync(path.join(ROOT, "data/tools.json"), "utf8"));
+
+const LANGS = site.languages;
+const DEFAULT = site.defaultLang;
+const ORIGIN = site.origin.replace(/\/$/, "");
+
+const PAGES = [
+  { out: "index.html", url: "/" },
+  { out: "privacy.html", url: "/privacy" },
+  ...tools.map((t) => ({ out: t.file, url: t.url }))
+];
+
+const errors = [];
+function fail(msg) {
+  errors.push(msg);
+}
+
+function outFile(lang, out) {
+  const prefix = (site.langPrefix[lang] || "").replace(/\/$/, "");
+  return prefix ? path.join(DIST, prefix, out) : path.join(DIST, out);
+}
+
+function langPath(lang, url) {
+  const prefix = site.langPrefix[lang] || "";
+  const bare = url.replace(/^\//, "");
+  return bare ? "/" + prefix + bare : "/" + prefix;
+}
+
+function allHtml(dir, acc = []) {
+  for (const name of fs.readdirSync(dir)) {
+    const p = path.join(dir, name);
+    const st = fs.statSync(p);
+    if (st.isDirectory()) allHtml(p, acc);
+    else if (name.endsWith(".html")) acc.push(p);
+  }
+  return acc;
+}
+
+/* ---------- 1. 页面存在 ---------- */
+for (const page of PAGES) {
+  for (const lang of LANGS) {
+    const f = outFile(lang, page.out);
+    if (!fs.existsSync(f)) fail(`缺少页面：${path.relative(ROOT, f)}（${lang} / ${page.url}）`);
+  }
+}
+if (!fs.existsSync(path.join(DIST, "404.html"))) fail("缺少 dist/404.html");
+if (!fs.existsSync(path.join(DIST, "sitemap.xml"))) fail("缺少 dist/sitemap.xml");
+if (!fs.existsSync(path.join(DIST, "styles.css"))) fail("缺少 dist/styles.css");
+
+/* ---------- 2. 逐页检查 ---------- */
+const htmls = allHtml(DIST);
+for (const f of htmls) {
+  const rel = path.relative(ROOT, f);
+  const html = fs.readFileSync(f, "utf8");
+  /* 404 是 noindex 的单页（Cloudflare Pages 只认根目录一个 404.html），
+     不参与 canonical / hreflang 检查，其余照查。 */
+  const is404 = path.basename(f) === "404.html";
+
+  if (html.includes("{{")) {
+    const m = html.match(/\{\{[^}]*\}\}/);
+    fail(`未替换的占位符：${rel} 中残留 ${m ? m[0] : "{{"}`);
+  }
+
+  const h1 = (html.match(/<h1[\s>]/g) || []).length;
+  if (h1 !== 1) fail(`${rel} 的 <h1> 数量应为 1，实际 ${h1}`);
+
+  const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "";
+  if (title.trim().length < 12) fail(`${rel} 的 <title> 过短（${title.trim().length} 字符）`);
+
+  const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
+  if (desc.trim().length < 40) fail(`${rel} 的 meta description 过短（${desc.trim().length} 字符）`);
+
+  if (is404) continue;
+
+  const canonical = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1] || "";
+  if (!canonical) fail(`${rel} 缺少 canonical`);
+
+  for (const h of ["en", "zh-Hans", "es", "x-default"]) {
+    if (!html.includes(`hreflang="${h}"`)) fail(`${rel} 缺少 hreflang="${h}"`);
+  }
+}
+
+/* ---------- 3. canonical 与文件位置对应 ---------- */
+for (const page of PAGES) {
+  for (const lang of LANGS) {
+    const f = outFile(lang, page.out);
+    if (!fs.existsSync(f)) continue;
+    const html = fs.readFileSync(f, "utf8");
+    const want = ORIGIN + langPath(lang, page.url);
+    if (!html.includes(`<link rel="canonical" href="${want}"`)) {
+      fail(`${path.relative(ROOT, f)} 的 canonical 应为 ${want}`);
+    }
+  }
+}
+
+/* ---------- 4. sitemap ---------- */
+const sm = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
+const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+const wantUrls = PAGES.length * LANGS.length;
+if (locs.length !== wantUrls) {
+  fail(`sitemap 应有 ${wantUrls} 条 <url>（${PAGES.length} 页 × ${LANGS.length} 语言），实际 ${locs.length}`);
+}
+for (const loc of locs) {
+  if (!loc.startsWith(ORIGIN + "/")) {
+    fail(`sitemap 的 loc 不以站点 origin 开头：${loc}`);
+    continue;
+  }
+  const rel = loc.slice(ORIGIN.length + 1);
+  const file = rel.endsWith("/") || rel === ""
+    ? path.join(DIST, rel, "index.html")
+    : path.join(DIST, rel + ".html");
+  if (!fs.existsSync(file)) fail(`sitemap 指向的文件不存在：${loc} → ${path.relative(ROOT, file)}`);
+}
+
+/* ---------- 5. robots / headers ---------- */
+const robots = fs.readFileSync(path.join(DIST, "robots.txt"), "utf8");
+if (!robots.includes(`Sitemap: ${ORIGIN}/sitemap.xml`)) {
+  fail(`robots.txt 应包含 "Sitemap: ${ORIGIN}/sitemap.xml"`);
+}
+const headers = fs.readFileSync(path.join(DIST, "_headers"), "utf8");
+for (const h of ["Content-Security-Policy", "X-Content-Type-Options", "Strict-Transport-Security"]) {
+  if (!headers.includes(h)) fail(`_headers 缺少 ${h}`);
+}
+
+/* ---------- 6. 首页卡片数 = 工具数 / 占位卡数 × 语言数 ---------- */
+const planned = JSON.parse(fs.readFileSync(path.join(ROOT, "data/planned.json"), "utf8"));
+for (const lang of LANGS) {
+  const f = outFile(lang, "index.html");
+  if (!fs.existsSync(f)) continue;
+  const html = fs.readFileSync(f, "utf8");
+  const cards = (html.match(/class="card"/g) || []).length;
+  if (cards !== tools.length) {
+    fail(`${path.relative(ROOT, f)} 的正式卡片数应为 ${tools.length}（tools.json 条目数），实际 ${cards}`);
+  }
+  const soon = (html.match(/class="card card-soon"/g) || []).length;
+  if (soon !== planned.length) {
+    fail(`${path.relative(ROOT, f)} 的路线图卡片数应为 ${planned.length}（planned.json 条目数），实际 ${soon}`);
+  }
+}
+
+/* ---------- 7. 每个工具页要有 WebApplication 结构化数据 ---------- */
+for (const tool of tools) {
+  for (const lang of LANGS) {
+    const f = outFile(lang, tool.file);
+    if (!fs.existsSync(f)) continue;
+    const html = fs.readFileSync(f, "utf8");
+    if (!html.includes('"@type": "WebApplication"')) {
+      fail(`${path.relative(ROOT, f)} 缺少 WebApplication JSON-LD`);
+    }
+  }
+}
+
+/* ---------- 8. dist 不得包含源文件 ---------- */
+const forbidden = ["scripts", "data", "site", "README.md", "build.sh", "package.json", ".gitignore"];
+for (const name of forbidden) {
+  if (fs.existsSync(path.join(DIST, name))) fail(`dist/ 里不应出现源文件或目录：${name}`);
+}
+
+/* ---------- 9. 内部链接可达 ---------- */
+for (const f of htmls) {
+  const html = fs.readFileSync(f, "utf8");
+  const rel = path.relative(ROOT, f);
+  const hrefs = [...html.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]);
+  for (const href of hrefs) {
+    if (href.startsWith("//")) continue;
+    const relPath = href.replace(/^\//, "");
+    const candidates = relPath === ""
+      ? [path.join(DIST, "index.html")]
+      : [
+          path.join(DIST, relPath),
+          path.join(DIST, relPath + ".html"),
+          path.join(DIST, relPath, "index.html")
+        ];
+    if (!candidates.some((c) => fs.existsSync(c))) {
+      fail(`${rel} 里的内部链接指向不存在的文件：${href}`);
+    }
+  }
+}
+
+/* ---------- 10. README 计数与实际一致 ---------- */
+const readmePath = path.join(ROOT, "README.md");
+if (fs.existsSync(readmePath)) {
+  const readme = fs.readFileSync(readmePath, "utf8");
+  const m = readme.match(/当前工具数：(\d+)/);
+  if (!m) {
+    fail('README.md 缺少「当前工具数：N」一行，check 无法核对计数');
+  } else if (Number(m[1]) !== tools.length) {
+    fail(`README.md 的「当前工具数：${m[1]}」应为「当前工具数：${tools.length}」`);
+  }
+}
+
+/* ---------- 结果 ---------- */
+if (errors.length) {
+  console.error(`\ncheck: ${errors.length} 项不通过\n`);
+  for (const e of errors) console.error("  ✗ " + e);
+  console.error("");
+  process.exit(1);
+}
+
+console.log(
+  `check: ok — ${htmls.length} 个 HTML，${PAGES.length} 页 × ${LANGS.length} 语言，sitemap ${locs.length} 条`
+);

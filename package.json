@@ -1,0 +1,14 @@
+{
+  "name": "loci-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Loci Lab — static, trilingual tools for building a memory palace",
+  "scripts": {
+    "build": "node scripts/build.js && node scripts/check.js",
+    "check": "node scripts/check.js",
+    "serve": "./build.sh --serve"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "brand": "Loci Lab",
+  "origin": "https://locilab.com",
+  "defaultLang": "en",
+  "languages": ["en", "zh", "es"],
+  "langPrefix": {
+    "en": "",
+    "zh": "zh/",
+    "es": "es/"
+  },
+  "hreflang": {
+    "en": "en",
+    "zh": "zh-Hans",
+    "es": "es"
+  },
+  "htmlLang": {
+    "en": "en",
+    "zh": "zh-Hans",
+    "es": "es"
+  },
+  "langButton": {
+    "en": "EN",
+    "zh": "中文",
+    "es": "ES"
+  },
+  "themeColor": "#14161f",
+  "ogImage": "/assets/og/home.png"
+}

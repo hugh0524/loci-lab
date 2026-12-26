@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Planificador de palacio de memoria: cuántas estaciones necesitas</title>
+<meta name="description" content="Indica cuántos elementos quieres memorizar y cuántas estaciones tiene cada sala. Obtén las salas necesarias y si tu palacio actual basta." />
+<meta name="theme-color" content="#14161f" />
+<link rel="canonical" href="https://locilab.com/es/tools/palace-planner" />
+<link rel="alternate" hreflang="en" href="https://locilab.com/tools/palace-planner" />
+<link rel="alternate" hreflang="zh-Hans" href="https://locilab.com/zh/tools/palace-planner" />
+<link rel="alternate" hreflang="es" href="https://locilab.com/es/tools/palace-planner" />
+<link rel="alternate" hreflang="x-default" href="https://locilab.com/tools/palace-planner" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Loci Lab" />
+<meta property="og:title" content="Planificador de palacio de memoria: cuántas estaciones necesitas" />
+<meta property="og:description" content="Indica cuántos elementos quieres memorizar y cuántas estaciones tiene cada sala. Obtén las salas necesarias y si tu palacio actual basta." />
+<meta property="og:url" content="https://locilab.com/es/tools/palace-planner" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2312141c'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23d9a35e' stroke-width='5'/><circle cx='50' cy='50' r='9' fill='%23d9a35e'/></svg>" />
+<link rel="stylesheet" href="/styles.css?v=25ced59f" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Planificador de palacio de memoria: cuántas estaciones necesitas",
+  "url": "https://locilab.com/es/tools/palace-planner",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Indica cuántos elementos quieres memorizar y cuántas estaciones tiene cada sala. Obtén las salas necesarias y si tu palacio actual basta."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuántas estaciones necesita un palacio de memoria?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Una estación por elemento, salvo que apiles varias imágenes en cada una. Para 50 elementos, prepara 50 estaciones: unas tres salas de 16 estaciones." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reutilizar un palacio para otro tema?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, pero no al mismo tiempo. Sobrescribir es rápido; mantener dos temas en un mismo palacio es cuando la gente empieza a mezclar imágenes." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Sirve para números?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Los números necesitan un código primero: cada par de dígitos se convierte en una imagen. Eso es lo que hace el sistema mayor, que llegará como herramienta aparte." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/es/"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/es/#tools">Herramientas</a>
+      <a href="/es/#method">Método</a>
+      <div class="lang-toggle" role="group" aria-label="Idioma">
+        <a href="/tools/palace-planner" hreflang="en" >EN</a>
+        <a href="/zh/tools/palace-planner" hreflang="zh-Hans" >中文</a>
+        <a href="/es/tools/palace-planner" hreflang="es" aria-current="true">ES</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="crumb wrap"><a href="/es/">Inicio</a> / Herramientas / Planificador de palacio de memoria: cuántas estaciones necesitas</div>
+
+  <div class="tool-head wrap">
+    <p class="kicker">Planificación</p>
+    <h1>¿Qué tamaño necesita tu palacio?</h1>
+    <p class="lede">Dile qué quieres recordar. Calcula cuántas estaciones necesitas, cuántas salas ocupa eso y si el espacio que ya tienes alcanza.</p>
+  </div>
+
+  <section class="wrap">
+    <div class="workbench">
+      <div class="panel">
+        <h2>Tu material</h2>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="items">Elementos a memorizar</label>
+            <output id="itemsOut" for="items">50</output>
+          </div>
+          <input id="items" type="range" min="1" max="500" step="1" value="50" />
+          <p class="hint">Una palabra, un par de dígitos o un dato cuentan como un elemento.</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="perLocus">Imágenes por estación</label>
+            <output id="perLocusOut" for="perLocus">1</output>
+          </div>
+          <input id="perLocus" type="range" min="1" max="3" step="1" value="1" />
+          <p class="hint">Una es lo estándar. Dos acelera la construcción pero frena el recuerdo.</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="lociPerRoom">Estaciones por sala</label>
+            <output id="lociPerRoomOut" for="lociPerRoom">16</output>
+          </div>
+          <input id="lociPerRoom" type="range" min="5" max="30" step="1" value="16" />
+          <p class="hint">En el deporte de la memoria suelen usarse de 10 a 20.</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="rooms">Salas de las que dispones</label>
+            <output id="roomsOut" for="rooms">3</output>
+          </div>
+          <input id="rooms" type="range" min="1" max="20" step="1" value="3" />
+          <p class="hint">Cuenta solo salas que conozcas lo bastante para recorrerlas a ciegas.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Lo que necesitas</h2>
+        <div class="readouts" aria-live="polite">
+          <div class="readout">
+            <span class="label">Elementos por sala</span>
+            <span class="value"><span id="perRoom">16</span><small>elementos</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">Salas necesarias</span>
+            <span class="value"><span id="needed">4</span><small>salas</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">Capacidad de tu palacio</span>
+            <span class="value"><span id="capacity">48</span><small>elementos</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">Capacidad libre</span>
+            <span class="value"><span id="spare">-2</span><small>elementos</small></span>
+          </div>
+        </div>
+
+        <div class="verdict is-short" id="verdict" role="status">
+          <strong id="verdictTitle" data-ok-text="Tu palacio alcanza." data-short-text="Necesitas más salas.">Necesitas más salas.</strong>
+          <p id="verdictBody" data-ok-text="Te sobra espacio. Deja las estaciones libres para una ruta de repaso o resérvalas para un segundo tema." data-short-text="Añade salas o coloca dos imágenes por estación. Dos imágenes por estación te cuestan velocidad después, así que si puedes, añade salas primero.">Añade salas o coloca dos imágenes por estación. Dos imágenes por estación te cuestan velocidad después, así que si puedes, añade salas primero.</p>
+        </div>
+
+        <p class="formula" id="formula">ceil(50 / 16) = 4</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="prose">
+      <h2>De dónde salen estos números</h2>
+      <p>En el deporte de la memoria se suelen mantener de 10 a 20 estaciones por sala. Menos se siente apretado al recorrerlo; más, y las imágenes empiezan a confundirse entre sí.</p>
+      <p>Una imagen por estación es lo predeterminado porque el recuerdo es más rápido cuando cada parada lleva una sola escena vívida. Apilar imágenes funciona, pero cada imagen extra casi duplica el tiempo de colocarla.</p>
+      <p>Son convenciones, no leyes. Cada número del formulario es una entrada y el resultado cambia con ella.</p>
+
+      <h2>Preguntas</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Cuántas estaciones necesita un palacio de memoria?</summary>
+          <p>Una estación por elemento, salvo que apiles varias imágenes en cada una. Para 50 elementos, prepara 50 estaciones: unas tres salas de 16 estaciones.</p>
+        </details>
+        <details>
+          <summary>¿Puedo reutilizar un palacio para otro tema?</summary>
+          <p>Sí, pero no al mismo tiempo. Sobrescribir es rápido; mantener dos temas en un mismo palacio es cuando la gente empieza a mezclar imágenes.</p>
+        </details>
+        <details>
+          <summary>¿Sirve para números?</summary>
+          <p>Los números necesitan un código primero: cada par de dígitos se convierte en una imagen. Eso es lo que hace el sistema mayor, que llegará como herramienta aparte.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Loci Lab</span>
+    <span><a href="/es/privacy">Privacidad</a></span>
+    <span>Sitio estático, sin rastreo</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var ids = ["items", "perLocus", "lociPerRoom", "rooms"];
+  var el = {};
+  ids.forEach(function (id) {
+    el[id] = document.getElementById(id);
+    el[id + "Out"] = document.getElementById(id + "Out");
+  });
+  var out = {
+    perRoom: document.getElementById("perRoom"),
+    needed: document.getElementById("needed"),
+    capacity: document.getElementById("capacity"),
+    spare: document.getElementById("spare"),
+    verdict: document.getElementById("verdict"),
+    verdictTitle: document.getElementById("verdictTitle"),
+    verdictBody: document.getElementById("verdictBody"),
+    formula: document.getElementById("formula")
+  };
+
+  function render() {
+    var items = Number(el.items.value);
+    var perLocus = Number(el.perLocus.value);
+    var lociPerRoom = Number(el.lociPerRoom.value);
+    var rooms = Number(el.rooms.value);
+
+    el.itemsOut.textContent = items;
+    el.perLocusOut.textContent = perLocus;
+    el.lociPerRoomOut.textContent = lociPerRoom;
+    el.roomsOut.textContent = rooms;
+
+    var perRoom = lociPerRoom * perLocus;
+    var needed = Math.ceil(items / perRoom);
+    var capacity = rooms * perRoom;
+    var spare = capacity - items;
+
+    out.perRoom.textContent = perRoom;
+    out.needed.textContent = needed;
+    out.capacity.textContent = capacity;
+    out.spare.textContent = spare;
+
+    out.spare.style.color = spare < 0 ? "var(--danger)" : "";
+
+    var ok = spare >= 0;
+    out.verdict.classList.toggle("is-ok", ok);
+    out.verdict.classList.toggle("is-short", !ok);
+    out.verdictTitle.textContent = ok
+      ? el.verdictTitle.getAttribute("data-ok-text")
+      : el.verdictTitle.getAttribute("data-short-text");
+    out.verdictBody.textContent = ok
+      ? el.verdictBody.getAttribute("data-ok-text")
+      : el.verdictBody.getAttribute("data-short-text");
+
+    out.formula.textContent =
+      "ceil(" + items + " / " + perRoom + ") = " + needed +
+      "   ·   " + rooms + " x " + perRoom + " = " + capacity;
+  }
+
+  ids.forEach(function (id) {
+    el[id].addEventListener("input", render);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

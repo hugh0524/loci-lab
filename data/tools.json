@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "palace-planner",
+    "file": "tools/palace-planner.html",
+    "url": "/tools/palace-planner",
+    "group": "plan",
+    "status": "live",
+    "updated": "2026-12-26",
+    "en": {
+      "title": "Memory Palace Planner",
+      "excerpt": "Enter what you want to memorize and get the number of stations and rooms you need, plus whether the palace you already have is big enough.",
+      "tags": ["Stations", "Rooms", "Capacity"]
+    },
+    "zh": {
+      "title": "记忆宫殿规划器",
+      "excerpt": "填进要记的条目，算出你需要多少个站点、多少个房间，以及你现在的宫殿够不够用。",
+      "tags": ["站点", "房间", "容量"]
+    },
+    "es": {
+      "title": "Planificador de palacio de memoria",
+      "excerpt": "Indica lo que quieres memorizar y obtén cuántas estaciones y salas necesitas, además de si tu palacio actual es suficiente.",
+      "tags": ["Estaciones", "Salas", "Capacidad"]
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "major-system",
+    "en": {
+      "title": "Major System Converter",
+      "excerpt": "Turn any number into a picture-able word, and back, using the digit-to-consonant code."
+    },
+    "zh": {
+      "title": "主系统数字转换器",
+      "excerpt": "用「数字→辅音」编码把任意数字换成能成像的词，也能反向还原。"
+    },
+    "es": {
+      "title": "Conversor del sistema mayor",
+      "excerpt": "Convierte cualquier número en una palabra imaginable, y al revés, con el código de dígitos a consonantes."
+    }
+  },
+  {
+    "slug": "peg-list",
+    "en": {
+      "title": "Peg List Generator",
+      "excerpt": "Build a 1–100 number-to-image list you can drill until it is automatic."
+    },
+    "zh": {
+      "title": "数字桩生成器",
+      "excerpt": "生成 1–100 的数字桩表，练到条件反射为止。"
+    },
+    "es": {
+      "title": "Generador de lista de anclas",
+      "excerpt": "Crea una lista de 1 a 100 de números a imágenes y practícala hasta que sea automática."
+    }
+  }
+]

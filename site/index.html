@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{t.home.title}}</title>
+<meta name="description" content="{{t.home.desc}}" />
+<meta name="theme-color" content="#14161f" />
+<link rel="canonical" href="{{canonical}}" />
+<link rel="alternate" hreflang="en" href="{{alt.en}}" />
+<link rel="alternate" hreflang="zh-Hans" href="{{alt.zh}}" />
+<link rel="alternate" hreflang="es" href="{{alt.es}}" />
+<link rel="alternate" hreflang="x-default" href="{{alt.x}}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Loci Lab" />
+<meta property="og:title" content="{{t.home.title}}" />
+<meta property="og:description" content="{{t.home.desc}}" />
+<meta property="og:url" content="{{canonical}}" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2312141c'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23d9a35e' stroke-width='5'/><circle cx='50' cy='50' r='9' fill='%23d9a35e'/></svg>" />
+<link rel="stylesheet" href="/styles.css?v={{csshash}}" />
+</head>
+<body>
+<a class="skip-link" href="#main">{{t.skip}}</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{home}}"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#tools">{{t.nav.tools}}</a>
+      <a href="#method">{{t.nav.method}}</a>
+      <div class="lang-toggle" role="group" aria-label="{{t.nav.langAria}}">
+        <a href="{{switch.en}}" hreflang="en" {{cur.en}}>EN</a>
+        <a href="{{switch.zh}}" hreflang="zh-Hans" {{cur.zh}}>中文</a>
+        <a href="{{switch.es}}" hreflang="es" {{cur.es}}>ES</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <p class="kicker">{{t.home.kicker}}</p>
+    <h1><span>{{t.home.h1a}}</span> <em>{{t.home.h1em}}</em>{{t.home.h1b}}</h1>
+    <p class="sub">{{t.home.sub}}</p>
+    <a class="hero-cta" href="{{tool.palace-planner}}">{{t.home.cta}} →</a>
+  </section>
+
+  <section class="section wrap" id="tools">
+    <div class="section-head">
+      <h2>{{t.home.toolsH}}</h2>
+      <p class="note">{{t.home.toolsNote}}</p>
+    </div>
+    <div class="cards">
+<!-- cards:start -->
+<!-- cards:end -->
+    </div>
+  </section>
+
+  <section class="section wrap" id="method">
+    <div class="prose">
+      <h2>{{t.home.methodH}}</h2>
+      <p>{{t.home.methodP1}}</p>
+      <p>{{t.home.methodP2}}</p>
+      <p>{{t.home.methodP3}}</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© {{year}} Loci Lab</span>
+    <span><a href="{{privacy}}">{{t.footer.privacy}}</a></span>
+    <span>{{t.footer.static}}</span>
+  </div>
+</footer>
+</body>
+</html>

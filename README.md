@@ -1,0 +1,72 @@
+# Loci Lab — 记忆宫殿工具站（Cloudflare Pages）
+
+纯静态、零依赖、无运行时框架的三语（en / zh / es）工具站，主题是记忆宫殿（method of loci）。
+每个工具一个独立页面，原生 JS，全部计算在浏览器里完成；站点由 Node 在本地渲染成静态 HTML，
+Cloudflare Pages 只发布 `dist/`。
+
+当前工具数：1
+
+## 目录结构
+
+| 路径 | 作用 |
+|---|---|
+| `data/site.json` | 站点配置：品牌、origin、语言列表、语言前缀、hreflang 映射 |
+| `data/i18n.json` | 三语词典，页面里的 `{{t.xxx}}` 全部来自这里 |
+| `data/tools.json` | 工具元数据（三语标题/简介/标签），首页卡片与 sitemap 都由它派生 |
+| `site/*.html` | **英文源页面**，文本写成 `{{t.key}}` 占位符 |
+| `site/styles.css` | 唯一样式表，无外部字体 |
+| `site/_headers` / `_redirects` / `robots.txt` | 原样拷贝到 dist |
+| `scripts/build.js` | 渲染三语页面、生成 sitemap、收拢 dist |
+| `scripts/check.js` | 构建末尾自检，任何一条不通过就 exit 1 |
+| `dist/` | 产物，**要一起提交**（CF Pages 不构建，只发这个目录） |
+
+## 语言与 URL 约定
+
+- 默认英文：`/`、`/privacy`、`/tools/palace-planner`
+- 中文：`/zh/`、`/zh/privacy`、`/zh/tools/palace-planner`
+- 西语：`/es/`、`/es/privacy`、`/es/tools/palace-planner`
+- URL 不带 `.html`：CF Pages 的 HTML 处理会把 `/x.html` 308 到 `/x`，所以 canonical 和
+  sitemap 一律用无扩展形式，构建出的文件仍是 `*.html`。
+- 每页都带 `hreflang` 的 en / zh-Hans / es / x-default 四条，canonical 指向自己。
+- **新增工具必须三语齐全**：`data/tools.json` 里 `en` / `zh` / `es` 三个块都要有，
+  `data/i18n.json` 三个语言的键都要补齐；缺一个 check 直接失败。
+
+## 构建
+
+```bash
+./build.sh            # 渲染 + 自检
+./build.sh --serve    # 构建后本地预览 http://localhost:8080
+npm run check         # 只跑自检
+```
+
+换机器只需要 Node ≥ 18（`.nvmrc` 写的是 22），没有 npm 依赖。
+
+## 新增一个工具的步骤
+
+1. 写 `site/tools/<slug>.html`，文本全部用 `{{t.<key>}}`；页面里带上
+   `canonical` / 四条 `hreflang` / `WebApplication` JSON-LD（照抄现有页的头）。
+2. `data/i18n.json` 补齐 en / zh / es 三份文案（title、desc、正文、FAQ）。
+3. `data/tools.json` 追加一条，含 `slug` / `file` / `url` / `group` / `updated` 和三个语言块。
+4. `./build.sh`。首页卡片、sitemap、面包屑会自动带上这个工具，不需要手改首页。
+5. 若页面文案里的数字口径变了，同步改 `check.js` 的断言而不是放宽它。
+
+## 自检覆盖什么
+
+`scripts/check.js` 在 dist 生成之后跑，覆盖：页面存在性、占位符是否全部替换、`<h1>` 唯一、
+title/description 长度、canonical 与文件位置一致、四条 hreflang、sitemap 条数与 loc 可达、
+robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.json 条目数、
+工具页的 JSON-LD、dist 里不得混入源文件、内部链接可达、README 的工具数。
+
+## 部署（Cloudflare Pages）
+
+- 构建命令留空，输出目录填 `dist`。
+- 只发布 `dist/`，所以每次改完要 `git add -A` 把 dist 一起提交。
+- 域名与项目名待定，`data/site.json` 的 `origin` 是唯一需要改的地方（改完重跑 `./build.sh`）。
+
+## 待办
+
+- [ ] 确定域名，替换 `data/site.json` 的 `origin`（现为占位 `https://locilab.com`）
+- [ ] 生成 `assets/og/home.png` 分享图并加回 og:image
+- [ ] 工具路线：palace-planner ✅ → major-system（数字转图像编码）→ peg-list（1-100 数字桩）
+      → review-schedule（间隔复习日历）→ palace-builder（房间→站点清单，可打印）
+- [ ] 接入 Cloudflare Web Analytics 后再补隐私页里的统计说明

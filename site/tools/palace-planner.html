@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{t.planner.title}}</title>
+<meta name="description" content="{{t.planner.desc}}" />
+<meta name="theme-color" content="#14161f" />
+<link rel="canonical" href="{{canonical}}" />
+<link rel="alternate" hreflang="en" href="{{alt.en}}" />
+<link rel="alternate" hreflang="zh-Hans" href="{{alt.zh}}" />
+<link rel="alternate" hreflang="es" href="{{alt.es}}" />
+<link rel="alternate" hreflang="x-default" href="{{alt.x}}" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Loci Lab" />
+<meta property="og:title" content="{{t.planner.title}}" />
+<meta property="og:description" content="{{t.planner.desc}}" />
+<meta property="og:url" content="{{canonical}}" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2312141c'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23d9a35e' stroke-width='5'/><circle cx='50' cy='50' r='9' fill='%23d9a35e'/></svg>" />
+<link rel="stylesheet" href="/styles.css?v={{csshash}}" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "{{t.planner.title}}",
+  "url": "{{canonical}}",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "{{t.planner.desc}}"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "{{t.planner.faqQ1}}",
+      "acceptedAnswer": { "@type": "Answer", "text": "{{t.planner.faqA1}}" }
+    },
+    {
+      "@type": "Question",
+      "name": "{{t.planner.faqQ2}}",
+      "acceptedAnswer": { "@type": "Answer", "text": "{{t.planner.faqA2}}" }
+    },
+    {
+      "@type": "Question",
+      "name": "{{t.planner.faqQ3}}",
+      "acceptedAnswer": { "@type": "Answer", "text": "{{t.planner.faqA3}}" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">{{t.skip}}</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{home}}"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="{{home}}#tools">{{t.nav.tools}}</a>
+      <a href="{{home}}#method">{{t.nav.method}}</a>
+      <div class="lang-toggle" role="group" aria-label="{{t.nav.langAria}}">
+        <a href="{{switch.en}}" hreflang="en" {{cur.en}}>EN</a>
+        <a href="{{switch.zh}}" hreflang="zh-Hans" {{cur.zh}}>中文</a>
+        <a href="{{switch.es}}" hreflang="es" {{cur.es}}>ES</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="crumb wrap"><a href="{{home}}">{{t.common.breadcrumbHome}}</a> / {{t.nav.tools}} / {{t.planner.title}}</div>
+
+  <div class="tool-head wrap">
+    <p class="kicker">{{t.planner.kicker}}</p>
+    <h1>{{t.planner.h1}}</h1>
+    <p class="lede">{{t.planner.lede}}</p>
+  </div>
+
+  <section class="wrap">
+    <div class="workbench">
+      <div class="panel">
+        <h2>{{t.planner.formH}}</h2>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="items">{{t.planner.items}}</label>
+            <output id="itemsOut" for="items">50</output>
+          </div>
+          <input id="items" type="range" min="1" max="500" step="1" value="50" />
+          <p class="hint">{{t.planner.itemsHint}}</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="perLocus">{{t.planner.perLocus}}</label>
+            <output id="perLocusOut" for="perLocus">1</output>
+          </div>
+          <input id="perLocus" type="range" min="1" max="3" step="1" value="1" />
+          <p class="hint">{{t.planner.perLocusHint}}</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="lociPerRoom">{{t.planner.lociPerRoom}}</label>
+            <output id="lociPerRoomOut" for="lociPerRoom">16</output>
+          </div>
+          <input id="lociPerRoom" type="range" min="5" max="30" step="1" value="16" />
+          <p class="hint">{{t.planner.lociPerRoomHint}}</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="rooms">{{t.planner.rooms}}</label>
+            <output id="roomsOut" for="rooms">3</output>
+          </div>
+          <input id="rooms" type="range" min="1" max="20" step="1" value="3" />
+          <p class="hint">{{t.planner.roomsHint}}</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>{{t.planner.outH}}</h2>
+        <div class="readouts" aria-live="polite">
+          <div class="readout">
+            <span class="label">{{t.planner.perRoom}}</span>
+            <span class="value"><span id="perRoom">16</span><small>{{t.planner.unitItems}}</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">{{t.planner.needed}}</span>
+            <span class="value"><span id="needed">4</span><small>{{t.planner.unitRooms}}</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">{{t.planner.capacity}}</span>
+            <span class="value"><span id="capacity">48</span><small>{{t.planner.unitItems}}</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">{{t.planner.spare}}</span>
+            <span class="value"><span id="spare">-2</span><small>{{t.planner.unitItems}}</small></span>
+          </div>
+        </div>
+
+        <div class="verdict is-short" id="verdict" role="status">
+          <strong id="verdictTitle" data-ok-text="{{t.planner.okTitle}}" data-short-text="{{t.planner.shortTitle}}">{{t.planner.shortTitle}}</strong>
+          <p id="verdictBody" data-ok-text="{{t.planner.okBody}}" data-short-text="{{t.planner.shortBody}}">{{t.planner.shortBody}}</p>
+        </div>
+
+        <p class="formula" id="formula">ceil(50 / 16) = 4</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="prose">
+      <h2>{{t.planner.rulesH}}</h2>
+      <p>{{t.planner.rulesP1}}</p>
+      <p>{{t.planner.rulesP2}}</p>
+      <p>{{t.planner.rulesP3}}</p>
+
+      <h2>{{t.planner.faqH}}</h2>
+      <div class="faq">
+        <details>
+          <summary>{{t.planner.faqQ1}}</summary>
+          <p>{{t.planner.faqA1}}</p>
+        </details>
+        <details>
+          <summary>{{t.planner.faqQ2}}</summary>
+          <p>{{t.planner.faqA2}}</p>
+        </details>
+        <details>
+          <summary>{{t.planner.faqQ3}}</summary>
+          <p>{{t.planner.faqA3}}</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© {{year}} Loci Lab</span>
+    <span><a href="{{privacy}}">{{t.footer.privacy}}</a></span>
+    <span>{{t.footer.static}}</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var ids = ["items", "perLocus", "lociPerRoom", "rooms"];
+  var el = {};
+  ids.forEach(function (id) {
+    el[id] = document.getElementById(id);
+    el[id + "Out"] = document.getElementById(id + "Out");
+  });
+  var out = {
+    perRoom: document.getElementById("perRoom"),
+    needed: document.getElementById("needed"),
+    capacity: document.getElementById("capacity"),
+    spare: document.getElementById("spare"),
+    verdict: document.getElementById("verdict"),
+    verdictTitle: document.getElementById("verdictTitle"),
+    verdictBody: document.getElementById("verdictBody"),
+    formula: document.getElementById("formula")
+  };
+
+  function render() {
+    var items = Number(el.items.value);
+    var perLocus = Number(el.perLocus.value);
+    var lociPerRoom = Number(el.lociPerRoom.value);
+    var rooms = Number(el.rooms.value);
+
+    el.itemsOut.textContent = items;
+    el.perLocusOut.textContent = perLocus;
+    el.lociPerRoomOut.textContent = lociPerRoom;
+    el.roomsOut.textContent = rooms;
+
+    var perRoom = lociPerRoom * perLocus;
+    var needed = Math.ceil(items / perRoom);
+    var capacity = rooms * perRoom;
+    var spare = capacity - items;
+
+    out.perRoom.textContent = perRoom;
+    out.needed.textContent = needed;
+    out.capacity.textContent = capacity;
+    out.spare.textContent = spare;
+
+    out.spare.style.color = spare < 0 ? "var(--danger)" : "";
+
+    var ok = spare >= 0;
+    out.verdict.classList.toggle("is-ok", ok);
+    out.verdict.classList.toggle("is-short", !ok);
+    out.verdictTitle.textContent = ok
+      ? el.verdictTitle.getAttribute("data-ok-text")
+      : el.verdictTitle.getAttribute("data-short-text");
+    out.verdictBody.textContent = ok
+      ? el.verdictBody.getAttribute("data-ok-text")
+      : el.verdictBody.getAttribute("data-short-text");
+
+    out.formula.textContent =
+      "ceil(" + items + " / " + perRoom + ") = " + needed +
+      "   ·   " + rooms + " x " + perRoom + " = " + capacity;
+  }
+
+  ids.forEach(function (id) {
+    el[id].addEventListener("input", render);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

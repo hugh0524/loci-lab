@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>记忆宫殿规划器 — 需要多少站点与房间</title>
+<meta name="description" content="填入要记的条目数、每个站点的图像数和每个房间的站点数，算出你需要几个房间，以及现在的宫殿够不够用。" />
+<meta name="theme-color" content="#14161f" />
+<link rel="canonical" href="https://locilab.com/zh/tools/palace-planner" />
+<link rel="alternate" hreflang="en" href="https://locilab.com/tools/palace-planner" />
+<link rel="alternate" hreflang="zh-Hans" href="https://locilab.com/zh/tools/palace-planner" />
+<link rel="alternate" hreflang="es" href="https://locilab.com/es/tools/palace-planner" />
+<link rel="alternate" hreflang="x-default" href="https://locilab.com/tools/palace-planner" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Loci Lab" />
+<meta property="og:title" content="记忆宫殿规划器 — 需要多少站点与房间" />
+<meta property="og:description" content="填入要记的条目数、每个站点的图像数和每个房间的站点数，算出你需要几个房间，以及现在的宫殿够不够用。" />
+<meta property="og:url" content="https://locilab.com/zh/tools/palace-planner" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2312141c'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23d9a35e' stroke-width='5'/><circle cx='50' cy='50' r='9' fill='%23d9a35e'/></svg>" />
+<link rel="stylesheet" href="/styles.css?v=25ced59f" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "记忆宫殿规划器 — 需要多少站点与房间",
+  "url": "https://locilab.com/zh/tools/palace-planner",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "填入要记的条目数、每个站点的图像数和每个房间的站点数，算出你需要几个房间，以及现在的宫殿够不够用。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "一个记忆宫殿需要多少站点？",
+      "acceptedAnswer": { "@type": "Answer", "text": "除非你在站点上叠放多个图像，否则一条内容一个站点。记 50 条就准备 50 个站点，大约三个房间、每间 16 个。" }
+    },
+    {
+      "@type": "Question",
+      "name": "同一个宫殿能换主题再用吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "可以，但不要同时用。覆盖旧内容很快；一个宫殿里同时存两个主题，图像就开始互相串。" }
+    },
+    {
+      "@type": "Question",
+      "name": "数字也能这么记吗？",
+      "acceptedAnswer": { "@type": "Answer", "text": "数字得先编码：每两位数字转成一个图像。这是主系统（Major system）在做的事，会作为独立工具上线。" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/zh/"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/zh/#tools">工具</a>
+      <a href="/zh/#method">方法</a>
+      <div class="lang-toggle" role="group" aria-label="语言">
+        <a href="/tools/palace-planner" hreflang="en" >EN</a>
+        <a href="/zh/tools/palace-planner" hreflang="zh-Hans" aria-current="true">中文</a>
+        <a href="/es/tools/palace-planner" hreflang="es" >ES</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="crumb wrap"><a href="/zh/">首页</a> / 工具 / 记忆宫殿规划器 — 需要多少站点与房间</div>
+
+  <div class="tool-head wrap">
+    <p class="kicker">规划</p>
+    <h1>你的宫殿需要多大？</h1>
+    <p class="lede">告诉它你要记什么，它算出需要多少站点、占几个房间，以及你手上的空间够不够。</p>
+  </div>
+
+  <section class="wrap">
+    <div class="workbench">
+      <div class="panel">
+        <h2>你要记的材料</h2>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="items">要记的条目数</label>
+            <output id="itemsOut" for="items">50</output>
+          </div>
+          <input id="items" type="range" min="1" max="500" step="1" value="50" />
+          <p class="hint">一个单词、一组数字或一个事实算一条。</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="perLocus">每个站点的图像数</label>
+            <output id="perLocusOut" for="perLocus">1</output>
+          </div>
+          <input id="perLocus" type="range" min="1" max="3" step="1" value="1" />
+          <p class="hint">标准做法是 1 个。放 2 个建得快，但回忆会变慢。</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="lociPerRoom">每个房间的站点数</label>
+            <output id="lociPerRoomOut" for="lociPerRoom">16</output>
+          </div>
+          <input id="lociPerRoom" type="range" min="5" max="30" step="1" value="16" />
+          <p class="hint">记忆竞技选手通常用 10 到 20 个。</p>
+        </div>
+
+        <div class="ctrl">
+          <div class="ctrl-row">
+            <label for="rooms">你能用的房间数</label>
+            <output id="roomsOut" for="rooms">3</output>
+          </div>
+          <input id="rooms" type="range" min="1" max="20" step="1" value="3" />
+          <p class="hint">只算你闭着眼也能走完的房间。</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>你需要多少</h2>
+        <div class="readouts" aria-live="polite">
+          <div class="readout">
+            <span class="label">每房间可放</span>
+            <span class="value"><span id="perRoom">16</span><small>条</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">需要房间数</span>
+            <span class="value"><span id="needed">4</span><small>个房间</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">你的宫殿容量</span>
+            <span class="value"><span id="capacity">48</span><small>条</small></span>
+          </div>
+          <div class="readout">
+            <span class="label">剩余容量</span>
+            <span class="value"><span id="spare">-2</span><small>条</small></span>
+          </div>
+        </div>
+
+        <div class="verdict is-short" id="verdict" role="status">
+          <strong id="verdictTitle" data-ok-text="你的宫殿够用。" data-short-text="你需要更多房间。">你需要更多房间。</strong>
+          <p id="verdictBody" data-ok-text="还有富余。多出来的站点可以留作复习路线，或者留给第二个主题。" data-short-text="要么加房间，要么每个站点放两个图像。两个图像会让后期回忆变慢，能加房间就先加房间。">要么加房间，要么每个站点放两个图像。两个图像会让后期回忆变慢，能加房间就先加房间。</p>
+        </div>
+
+        <p class="formula" id="formula">ceil(50 / 16) = 4</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="prose">
+      <h2>这些数字是从哪来的</h2>
+      <p>记忆竞技选手通常每个房间放 10 到 20 个站点。再少，走起来会觉得挤；再多，图像之间会开始混。</p>
+      <p>默认一个站点一个图像，因为每站只承载一个鲜明场景时回忆更快。叠放也能用，但每多一个图像，放置时间大约翻一倍。</p>
+      <p>这些都是约定，不是定律。表单里每个数字都是输入项，结果会跟着变。</p>
+
+      <h2>常见问题</h2>
+      <div class="faq">
+        <details>
+          <summary>一个记忆宫殿需要多少站点？</summary>
+          <p>除非你在站点上叠放多个图像，否则一条内容一个站点。记 50 条就准备 50 个站点，大约三个房间、每间 16 个。</p>
+        </details>
+        <details>
+          <summary>同一个宫殿能换主题再用吗？</summary>
+          <p>可以，但不要同时用。覆盖旧内容很快；一个宫殿里同时存两个主题，图像就开始互相串。</p>
+        </details>
+        <details>
+          <summary>数字也能这么记吗？</summary>
+          <p>数字得先编码：每两位数字转成一个图像。这是主系统（Major system）在做的事，会作为独立工具上线。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Loci Lab</span>
+    <span><a href="/zh/privacy">隐私</a></span>
+    <span>纯静态站点，不做追踪</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var ids = ["items", "perLocus", "lociPerRoom", "rooms"];
+  var el = {};
+  ids.forEach(function (id) {
+    el[id] = document.getElementById(id);
+    el[id + "Out"] = document.getElementById(id + "Out");
+  });
+  var out = {
+    perRoom: document.getElementById("perRoom"),
+    needed: document.getElementById("needed"),
+    capacity: document.getElementById("capacity"),
+    spare: document.getElementById("spare"),
+    verdict: document.getElementById("verdict"),
+    verdictTitle: document.getElementById("verdictTitle"),
+    verdictBody: document.getElementById("verdictBody"),
+    formula: document.getElementById("formula")
+  };
+
+  function render() {
+    var items = Number(el.items.value);
+    var perLocus = Number(el.perLocus.value);
+    var lociPerRoom = Number(el.lociPerRoom.value);
+    var rooms = Number(el.rooms.value);
+
+    el.itemsOut.textContent = items;
+    el.perLocusOut.textContent = perLocus;
+    el.lociPerRoomOut.textContent = lociPerRoom;
+    el.roomsOut.textContent = rooms;
+
+    var perRoom = lociPerRoom * perLocus;
+    var needed = Math.ceil(items / perRoom);
+    var capacity = rooms * perRoom;
+    var spare = capacity - items;
+
+    out.perRoom.textContent = perRoom;
+    out.needed.textContent = needed;
+    out.capacity.textContent = capacity;
+    out.spare.textContent = spare;
+
+    out.spare.style.color = spare < 0 ? "var(--danger)" : "";
+
+    var ok = spare >= 0;
+    out.verdict.classList.toggle("is-ok", ok);
+    out.verdict.classList.toggle("is-short", !ok);
+    out.verdictTitle.textContent = ok
+      ? el.verdictTitle.getAttribute("data-ok-text")
+      : el.verdictTitle.getAttribute("data-short-text");
+    out.verdictBody.textContent = ok
+      ? el.verdictBody.getAttribute("data-ok-text")
+      : el.verdictBody.getAttribute("data-short-text");
+
+    out.formula.textContent =
+      "ceil(" + items + " / " + perRoom + ") = " + needed +
+      "   ·   " + rooms + " x " + perRoom + " = " + capacity;
+  }
+
+  ids.forEach(function (id) {
+    el[id].addEventListener("input", render);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
