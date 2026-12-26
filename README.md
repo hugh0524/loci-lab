@@ -1,10 +1,11 @@
 # Loci Lab — 记忆宫殿工具站（Cloudflare Pages）
 
-纯静态、零依赖、无运行时框架的三语（en / zh / es）工具站，主题是记忆宫殿（method of loci）。
-每个工具一个独立页面，原生 JS，全部计算在浏览器里完成；站点由 Node 在本地渲染成静态 HTML，
+纯静态、零依赖、无运行时框架的三语（en / zh / es）工具与方法指南站，主题是记忆方法、数字编码和有效复习。
+每个工具一个独立页面，原生 JS，全部计算在浏览器里完成；指南由结构化 JSON 渲染；站点由 Node 在本地生成静态 HTML，
 Cloudflare Pages 只发布 `dist/`。
 
 当前工具数：1
+当前指南数：10
 
 ## 目录结构
 
@@ -13,6 +14,7 @@ Cloudflare Pages 只发布 `dist/`。
 | `data/site.json` | 站点配置：品牌、origin、语言列表、语言前缀、hreflang 映射 |
 | `data/i18n.json` | 三语词典，页面里的 `{{t.xxx}}` 全部来自这里 |
 | `data/tools.json` | 工具元数据（三语标题/简介/标签），首页卡片与 sitemap 都由它派生 |
+| `data/guides/*.json` | 方法指南：三语标题、描述、正文块、FAQ、相关阅读和工具关联；每篇生成 3 个语言页 |
 | `site/*.html` | **英文源页面**，文本写成 `{{t.key}}` 占位符 |
 | `site/styles.css` | 唯一样式表，无外部字体 |
 | `site/_headers` / `_redirects` / `robots.txt` | 原样拷贝到 dist |
@@ -22,14 +24,25 @@ Cloudflare Pages 只发布 `dist/`。
 
 ## 语言与 URL 约定
 
-- 默认英文：`/`、`/privacy`、`/tools/palace-planner`
-- 中文：`/zh/`、`/zh/privacy`、`/zh/tools/palace-planner`
-- 西语：`/es/`、`/es/privacy`、`/es/tools/palace-planner`
+- 默认英文：`/`、`/privacy`、`/tools/palace-planner`、`/guides/<slug>`
+- 中文：`/zh/`、`/zh/privacy`、`/zh/tools/palace-planner`、`/zh/guides/<slug>`
+- 西语：`/es/`、`/es/privacy`、`/es/tools/palace-planner`、`/es/guides/<slug>`
 - URL 不带 `.html`：CF Pages 的 HTML 处理会把 `/x.html` 308 到 `/x`，所以 canonical 和
   sitemap 一律用无扩展形式，构建出的文件仍是 `*.html`。
 - 每页都带 `hreflang` 的 en / zh-Hans / es / x-default 四条，canonical 指向自己。
 - **新增工具必须三语齐全**：`data/tools.json` 里 `en` / `zh` / `es` 三个块都要有，
   `data/i18n.json` 三个语言的键都要补齐；缺一个 check 直接失败。
+
+## 中文小程序 CTA
+
+`data/cta.json` 统一维护小程序名称、目标页面、URL Link 和二维码：
+
+- `enabledLocales` 当前只有 `zh`；`en` / `es` 页面中的 CTA 占位符会渲染为空，保持纯内容与工具体验。
+- `targets.<tool>.page` 必须是小程序真实页面路径，仅用于构建和排查，不会自动生成可访问的 Web 链接。
+- `urlLink` 为空时不显示跳转按钮，只显示微信搜索与操作步骤；配置后才出现“打开微信小程序”。
+- `qrImage` 可填 `/assets/qr/xxx.png`，图片放到 `site/assets/qr/`；构建会检查文件是否存在。
+- 二维码和 URL Link 都可按 target 单独覆盖；未配置时使用顶层默认值。
+- 不要放未经验证的占位链接或假二维码。
 
 ## 构建
 
@@ -50,12 +63,26 @@ npm run check         # 只跑自检
 4. `./build.sh`。首页卡片、sitemap、面包屑会自动带上这个工具，不需要手改首页。
 5. 若页面文案里的数字口径变了，同步改 `check.js` 的断言而不是放宽它。
 
+## 新增一篇方法指南
+
+1. 在 `data/guides/` 新建 `<order>-<slug>.json`，字段参照现有指南：`slug` / `order` / `cluster` /
+   `updated` / `related`，以及 `en` / `zh` / `es` 三个语言块。
+2. 每个语言块包含 `title` / `description` / `h1` / `lede` / `body` / `faqs`。`body` 支持
+   `p`、`h2`、`h3`、`ul`、`ol`、`callout`、`table` 七种块。
+3. 正文可用 `**粗体**`、`[文字](guide:另一篇slug)`、`[文字](tool:palace-planner)` 和
+   `[文字](https://example.com)`；构建会检查指南和工具内链是否存在。
+4. `related` 填写 3 个相关指南 slug；`tool` 可选，目前只应填已经上线的 `palace-planner`。
+5. 同步更新 README 的「当前指南数」，运行 `./build.sh`。首页指南卡片、目录、FAQ 结构化数据、
+   canonical/hreflang、sitemap 和相关阅读会自动生成。
+
+海外 `en` / `es` 指南保持纯资源内容，不渲染微信 CTA；中文页的小程序承接仍由 `data/cta.json` 控制。
+
 ## 自检覆盖什么
 
 `scripts/check.js` 在 dist 生成之后跑，覆盖：页面存在性、占位符是否全部替换、`<h1>` 唯一、
 title/description 长度、canonical 与文件位置一致、四条 hreflang、sitemap 条数与 loc 可达、
-robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.json 条目数、
-工具页的 JSON-LD、dist 里不得混入源文件、内部链接可达、README 的工具数。
+robots 的 sitemap 声明、`_headers` 的安全头、首页工具/指南卡片数、工具页的 WebApplication JSON-LD、
+指南页的 Article/FAQPage JSON-LD、dist 里不得混入源文件、内部链接可达、README 的工具数与指南数。
 
 ## 部署（Cloudflare Pages）
 

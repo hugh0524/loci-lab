@@ -23,7 +23,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://loci.uproject.cn/assets/og/home.png" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2312141c'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23d9a35e' stroke-width='5'/><circle cx='50' cy='50' r='9' fill='%23d9a35e'/></svg>" />
-<link rel="stylesheet" href="/styles.css?v=25ced59f" />
+<link rel="stylesheet" href="/styles.css?v=afd0db63" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,6 +70,7 @@
     <a class="brand" href="/"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
     <nav class="nav" aria-label="Primary">
       <a href="/#tools">Tools</a>
+      <a href="/#guides">Guides</a>
       <a href="/#method">Method</a>
       <div class="lang-toggle" role="group" aria-label="Language">
         <a href="/tools/palace-planner" hreflang="en" aria-current="true">EN</a>
@@ -160,6 +161,8 @@
         <p class="formula" id="formula">ceil(50 / 16) = 4</p>
       </div>
     </div>
+
+
   </section>
 
   <section class="section wrap">
@@ -242,11 +245,11 @@
     out.verdict.classList.toggle("is-ok", ok);
     out.verdict.classList.toggle("is-short", !ok);
     out.verdictTitle.textContent = ok
-      ? el.verdictTitle.getAttribute("data-ok-text")
-      : el.verdictTitle.getAttribute("data-short-text");
+      ? out.verdictTitle.getAttribute("data-ok-text")
+      : out.verdictTitle.getAttribute("data-short-text");
     out.verdictBody.textContent = ok
-      ? el.verdictBody.getAttribute("data-ok-text")
-      : el.verdictBody.getAttribute("data-short-text");
+      ? out.verdictBody.getAttribute("data-ok-text")
+      : out.verdictBody.getAttribute("data-short-text");
 
     out.formula.textContent =
       "ceil(" + items + " / " + perRoom + ") = " + needed +

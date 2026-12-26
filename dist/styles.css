@@ -406,11 +406,83 @@ p {
   align-items: start;
 }
 
+.mini-cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 1.4rem;
+  margin-top: 1.2rem;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 38%, var(--line));
+  border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(217, 163, 94, 0.13), transparent 42%),
+    var(--card);
+}
+
+.mini-cta h2 {
+  margin: 0.15rem 0 0.55rem;
+  font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+}
+
+.mini-cta-copy > p:last-of-type {
+  max-width: 38rem;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.mini-cta-open {
+  display: inline-flex;
+  margin-top: 0.55rem;
+  padding: 0.62rem 1rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #1a1305;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.mini-cta-guide {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid var(--line);
+}
+
+.mini-cta-qr {
+  flex: 0 0 156px;
+  width: 156px;
+  height: 156px;
+  padding: 6px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.mini-cta ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+
+.mini-cta li + li {
+  margin-top: 0.45rem;
+}
+
 @media (max-width: 860px) {
   .workbench {
     /* 用 minmax(0,1fr) 而不是 1fr：1fr 的 auto 最小值会被内部不可断行的
        长内容（公式条、读数）撑宽，导致整页横向溢出 */
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mini-cta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mini-cta-guide {
+    padding-left: 0;
+    border-left: 0;
   }
 }
 
@@ -692,5 +764,208 @@ html {
 
   .readout .value {
     font-size: 1.1rem;
+  }
+
+  .mini-cta {
+    padding: 1.1rem;
+  }
+
+  .mini-cta-guide {
+    flex-direction: column;
+  }
+}
+
+/* ---------- guides ---------- */
+
+.guide-head {
+  padding-block: 1.4rem 1.6rem;
+}
+
+.guide-head h1 {
+  max-width: 52rem;
+  font-size: clamp(2rem, 4.6vw, 3.25rem);
+  line-height: 1.12;
+  margin-bottom: 0.7rem;
+}
+
+.guide-head .lede {
+  max-width: 46rem;
+  color: var(--ink-2);
+  font-size: 1.08rem;
+}
+
+.guide-updated {
+  margin: 0.8rem 0 0;
+  color: var(--ink-3);
+  font-size: 0.8rem;
+}
+
+.guide-layout {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 46rem);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
+  padding-bottom: 1rem;
+}
+
+.guide-sidebar {
+  position: sticky;
+  top: 1.25rem;
+  padding-top: 0.4rem;
+}
+
+.guide-toc-title {
+  margin: 0 0 0.65rem;
+  color: var(--ink-3);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guide-toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 1px solid var(--line);
+}
+
+.guide-toc li {
+  margin: 0;
+}
+
+.guide-toc a {
+  display: block;
+  padding: 0.35rem 0 0.35rem 0.8rem;
+  color: var(--ink-3);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.guide-toc a:hover {
+  color: var(--gold);
+}
+
+.guide-article {
+  max-width: 46rem;
+}
+
+.guide-article h2 {
+  scroll-margin-top: 1rem;
+  margin-top: 2.6rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+
+.guide-article h3 {
+  margin-top: 1.8rem;
+  font-size: 1.1rem;
+}
+
+.guide-article p,
+.guide-article li {
+  line-height: 1.78;
+}
+
+.guide-article a {
+  color: var(--gold);
+  text-underline-offset: 0.18em;
+}
+
+.guide-article li + li {
+  margin-top: 0.5rem;
+}
+
+.guide-article table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table-scroll {
+  margin: 1.2rem 0;
+  overflow-x: auto;
+}
+
+.guide-article th,
+.guide-article td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.guide-article th {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.callout {
+  margin: 1.4rem 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 2px solid var(--gold-dim);
+  background: rgba(217, 163, 94, 0.06);
+  border-radius: 0 8px 8px 0;
+}
+
+.callout p {
+  margin: 0;
+}
+
+.guide-tool {
+  margin-top: 2.4rem;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 35%, var(--line));
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.guide-tool h2 {
+  margin: 0.1rem 0 0.45rem;
+  font-size: 1.3rem;
+}
+
+.guide-tool p:not(.kicker) {
+  color: var(--ink-2);
+}
+
+.guide-tool .hero-cta {
+  margin-top: 0.55rem;
+}
+
+.related-guides {
+  margin-top: 3rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line-soft);
+}
+
+.related-guides > h2 {
+  margin-top: 0;
+}
+
+.related-guides .card {
+  flex-basis: 16rem;
+}
+
+@media (max-width: 900px) {
+  .guide-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-sidebar {
+    position: static;
+    order: -1;
+  }
+
+  .guide-toc ol {
+    border-left: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .guide-toc a {
+    padding: 0.35rem 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
   }
 }

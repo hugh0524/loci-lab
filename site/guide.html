@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{guide.title}}</title>
+<meta name="description" content="{{guide.description}}" />
+<meta name="theme-color" content="#14161f" />
+<link rel="canonical" href="{{canonical}}" />
+<link rel="alternate" hreflang="en" href="{{alt.en}}" />
+<link rel="alternate" hreflang="zh-Hans" href="{{alt.zh}}" />
+<link rel="alternate" hreflang="es" href="{{alt.es}}" />
+<link rel="alternate" hreflang="x-default" href="{{alt.x}}" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Loci Lab" />
+<meta property="og:title" content="{{guide.title}}" />
+<meta property="og:description" content="{{guide.description}}" />
+<meta property="og:url" content="{{canonical}}" />
+<meta property="og:image" content="{{ogImage}}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="{{guide.title}}" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{{ogImage}}" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2312141c'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23d9a35e' stroke-width='5'/><circle cx='50' cy='50' r='9' fill='%23d9a35e'/></svg>" />
+<link rel="stylesheet" href="/styles.css?v={{csshash}}" />
+<script type="application/ld+json">{{guide.articleSchema}}</script>
+<script type="application/ld+json">{{guide.faqSchema}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">{{t.skip}}</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{home}}"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="{{home}}#tools">{{t.nav.tools}}</a>
+      <a href="{{guidesHome}}">{{t.nav.guides}}</a>
+      <a href="{{home}}#method">{{t.nav.method}}</a>
+      <div class="lang-toggle" role="group" aria-label="{{t.nav.langAria}}">
+        <a href="{{switch.en}}" hreflang="en" {{cur.en}}>EN</a>
+        <a href="{{switch.zh}}" hreflang="zh-Hans" {{cur.zh}}>中文</a>
+        <a href="{{switch.es}}" hreflang="es" {{cur.es}}>ES</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="crumb wrap"><a href="{{home}}">{{t.common.breadcrumbHome}}</a> / <a href="{{guidesHome}}">{{t.nav.guides}}</a> / {{guide.cluster}}</div>
+
+  <header class="guide-head wrap">
+    <p class="kicker">{{guide.cluster}}</p>
+    <h1>{{guide.h1}}</h1>
+    <p class="lede">{{guide.lede}}</p>
+    <p class="guide-updated">{{t.guide.updated}} <time datetime="{{guide.updated}}">{{guide.updated}}</time></p>
+  </header>
+
+  <div class="guide-layout wrap">
+    <aside class="guide-sidebar">
+      <p class="guide-toc-title">{{t.guide.toc}}</p>
+      <!-- guide:toc -->
+    </aside>
+
+    <article class="prose guide-article">
+      <!-- guide:body -->
+      <!-- guide:tool -->
+      <!-- guide:faq -->
+      <!-- guide:related -->
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© {{year}} Loci Lab</span>
+    <span><a href="{{privacy}}">{{t.footer.privacy}}</a></span>
+    <span>{{t.footer.static}}</span>
+  </div>
+</footer>
+</body>
+</html>

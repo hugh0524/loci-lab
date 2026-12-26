@@ -1,0 +1,202 @@
+{
+  "slug": "active-recall",
+  "order": 9,
+  "cluster": "review",
+  "updated": "2026-12-27",
+  "related": ["spaced-repetition", "memory-palace-for-studying", "how-to-memorize-vocabulary"],
+  "en": {
+    "title": "Active Recall: How to Test Yourself While Studying | Loci Lab",
+    "description": "Active recall means producing answers from memory instead of rereading. Learn practical techniques, a 20-minute routine and how to use feedback correctly.",
+    "h1": "Active recall: study by retrieving, not just rereading",
+    "lede": "Active recall is the practice of pulling information out of memory. A closed-book question, blank-page summary or attempted explanation exposes what you actually know.",
+    "body": [
+      { "type": "p", "text": "Reading a highlighted passage can make the material feel familiar, but recognition is not the same as being able to answer a question in an exam. Retrieval practice turns studying into repeated attempts to produce the knowledge you need." },
+      { "type": "h2", "text": "What active recall looks like" },
+      { "type": "ul", "items": [
+        "Answer a question with the book closed.",
+        "Write everything you remember on a blank page, then check the source.",
+        "Explain a concept aloud without looking at your notes.",
+        "Solve a new problem without following a worked example.",
+        "Use flashcards where the prompt comes first and the answer is hidden.",
+        "Walk through a memorized palace and decode each station before checking."
+      ] },
+      { "type": "h2", "text": "Why it can feel harder—and useful" },
+      { "type": "p", "text": "Retrieval often requires more effort than rereading. That difficulty can be useful because it reveals weak connections and gives your brain a chance to reconstruct the answer. However, struggle without feedback is not automatically productive. Always check the result and correct errors." },
+      { "type": "h2", "text": "A simple closed-book workflow" },
+      { "type": "ol", "items": [
+        "Read one small section carefully and mark anything unclear.",
+        "Close the book and write 3–5 questions about the main points.",
+        "Answer them from memory in full sentences or a structured outline.",
+        "Open the source and mark omissions, distortions and false statements.",
+        "Reanswer only the weak parts without looking, then test the whole section later.",
+        "Schedule another attempt with [spaced repetition](guide:spaced-repetition)."
+      ] },
+      { "type": "h2", "text": "Turn notes into prompts" },
+      { "type": "p", "text": "Avoid prompts that can be answered just by recognizing a heading. Use questions that require the exact relationship you need:" },
+      { "type": "table", "headers": ["Passive note", "Active prompt"], "rows": [
+        ["The causes of inflation", "List four causes and explain how two of them interact."],
+        ["Vocabulary: reluctant", "Define reluctant, give one collocation and use it in a sentence."],
+        ["Memory palace steps", "Without notes, describe the seven steps and the purpose of each."],
+        ["A worked math solution", "Solve a similar problem with the example hidden, then compare the steps."]
+      ] },
+      { "type": "h2", "text": "A 20-minute retrieval routine" },
+      { "type": "ol", "items": [
+        "2 minutes: preview the section and write the questions you want to answer.",
+        "6 minutes: read and understand the material.",
+        "5 minutes: close the book and answer on blank paper.",
+        "4 minutes: check and correct with a different colour.",
+        "3 minutes: close the book again and retry the weakest answers."
+      ] },
+      { "type": "callout", "text": "Do not peek at the answer after two seconds of discomfort. Give yourself a real attempt, but do not spend minutes guessing when you have no relevant knowledge; review the source and return to the prompt soon." },
+      { "type": "h2", "text": "How to use a memory palace for retrieval" },
+      { "type": "p", "text": "A palace gives you ordered cues, but the recall test should include decoding and explanation. Walk the route, name each image, decode the item and then answer the associated question. If you can recall the images but not their meaning, add a comprehension prompt rather than more bizarre imagery." },
+      { "type": "p", "text": "This is where mnemonics and retrieval complement each other: the palace helps you access the outline, while question practice builds the fuller answer. See [using a palace for study](guide:memory-palace-for-studying) for a subject-level workflow." },
+      { "type": "h2", "text": "Common mistakes" },
+      { "type": "ul", "items": [
+        "Rereading the answer before making a genuine retrieval attempt.",
+        "Treating “I recognize it” as proof that you can recall it.",
+        "Using only multiple-choice recognition when the exam requires essays or problem solving.",
+        "Checking answers too quickly and not correcting the underlying misconception.",
+        "Testing the same five easy cards while ignoring difficult material."
+      ] },
+      { "type": "h2", "text": "Evidence and further reading" },
+      { "type": "p", "text": "Roediger and Karpicke reported that testing can improve long-term retention compared with repeated study in their 2006 paper ([DOI](https://doi.org/10.1111/j.1467-9280.2006.01693.x)). Dunlosky and colleagues later rated practice testing as a high-utility learning technique in a broad review ([DOI](https://doi.org/10.1177/1529100612453266)). The practical conclusion is not that every quiz is perfect, but that retrieval with feedback should be a regular part of study." },
+      { "type": "p", "text": "Next, choose a review schedule so the retrieval attempts happen at useful intervals. For language study, adapt the same process to [vocabulary cards and sentence use](guide:how-to-memorize-vocabulary)." }
+    ],
+    "faqs": [
+      { "q": "What is the difference between active recall and spaced repetition?", "a": "Active recall is the act of retrieving an answer from memory. Spaced repetition is the scheduling of those retrieval attempts over increasing intervals. They work well together but are not the same thing." },
+      { "q": "Is testing yourself better than rereading?", "a": "For many learning goals, retrieval practice with feedback produces better long-term retention than repeated reading. The exact benefit depends on the material, prior knowledge and how well the test matches the desired skill." },
+      { "q": "How often should I test myself?", "a": "Test after studying a section and revisit it at spaced intervals. Add more frequent tests for weak material and fewer for material you can retrieve accurately and use in new questions." }
+    ]
+  },
+  "zh": {
+    "title": "主动回忆是什么？附闭卷自测方法与流程 | Loci Lab",
+    "description": "主动回忆是不看资料、从脑中提取答案。学习闭卷问答、白纸复述、费曼式解释和练习题等方法，并正确使用反馈。",
+    "h1": "主动回忆：用“提取”代替反复阅读",
+    "lede": "主动回忆就是把信息从脑中取出来。闭卷回答、白纸复述或不看笔记解释概念，都能暴露你真正掌握了什么。",
+    "body": [
+      { "type": "p", "text": "阅读划线段落会让材料显得熟悉，但“认得”不等于考试时能答出来。提取练习把学习变成反复产出所需知识的过程。" },
+      { "type": "h2", "text": "主动回忆长什么样" },
+      { "type": "ul", "items": [
+        "合上书回答问题。",
+        "在白纸上写下记得的全部内容，再打开资料核对。",
+        "不看笔记，把一个概念大声解释出来。",
+        "不跟着例题步骤，独立解一道新题。",
+        "使用先显示问题、答案隐藏在背面的卡片。",
+        "在脑中走过记忆宫殿，先解码每个站点，再查看答案。"
+      ] },
+      { "type": "h2", "text": "为什么它更费力，也更有用" },
+      { "type": "p", "text": "提取通常比重读更费脑。这种难度有价值，因为它能暴露薄弱连接，让大脑有机会重建答案。但没有反馈的“痛苦思考”并不一定有效，结束后必须核对并纠正。" },
+      { "type": "h2", "text": "一个简单的闭卷流程" },
+      { "type": "ol", "items": [
+        "仔细读一小节，标记不清楚的地方。",
+        "合上书，围绕要点写出 3–5 个问题。",
+        "用完整句子或结构化提纲，凭记忆回答。",
+        "打开原文，标出遗漏、扭曲和错误内容。",
+        "不看资料，只重答薄弱部分，稍后再测整节。",
+        "用[间隔重复](guide:spaced-repetition)安排下一次提取。"
+      ] },
+      { "type": "h2", "text": "把笔记变成问题" },
+      { "type": "p", "text": "问题不要只要求认出标题，而要考你真正需要的关系：" },
+      { "type": "table", "headers": ["被动笔记", "主动问题"], "rows": [
+        ["通货膨胀的原因", "列出四个原因，并解释其中两个如何相互作用。"],
+        ["词汇：reluctant", "解释词义，给出一个常用搭配，并用它造句。"],
+        ["记忆宫殿步骤", "不看资料说出七个步骤，并解释每一步的目的。"],
+        ["一道数学题的解法", "遮住例题，独立解一道相似题，再比较步骤。"]
+      ] },
+      { "type": "h2", "text": "20 分钟提取练习" },
+      { "type": "ol", "items": [
+        "2 分钟：预览小节，写下想回答的问题。",
+        "6 分钟：阅读并理解材料。",
+        "5 分钟：合上书，在白纸上作答。",
+        "4 分钟：核对，用另一种颜色纠正。",
+        "3 分钟：再次合上书，重答最薄弱的部分。"
+      ] },
+      { "type": "callout", "text": "不要刚感到两秒困难就偷看答案，先做一次真实尝试；但如果缺少相关知识、继续猜也没有意义，就回到资料，理解后很快再测。" },
+      { "type": "h2", "text": "如何用记忆宫殿做提取" },
+      { "type": "p", "text": "宫殿提供有顺序的线索，但回忆不应只停留在“看见图像”。走完路线后，说出每个图像、解码对应内容，再回答相关问题。如果图像都能想起，却无法解释意义，应增加理解型问题，而不是继续堆叠更离奇的画面。" },
+      { "type": "p", "text": "记忆术与提取在这里互补：宫殿帮助你访问提纲，问题练习帮助你组织更完整的答案。具体学科流程见[用宫殿辅助学习](guide:memory-palace-for-studying)。" },
+      { "type": "h2", "text": "常见错误" },
+      { "type": "ul", "items": [
+        "还没认真回忆，就先重读答案。",
+        "把“我看着眼熟”当成“我能回忆”。",
+        "考试需要论述或解题，却只做选择题式辨认。",
+        "核对答案太快，没有纠正背后的错误理解。",
+        "反复测试最容易的五张卡，回避困难内容。"
+      ] },
+      { "type": "h2", "text": "研究与延伸阅读" },
+      { "type": "p", "text": "Roediger 与 Karpicke 在 2006 年的研究中报告，与重复学习相比，测试可以改善长期保持（[DOI](https://doi.org/10.1111/j.1467-9280.2006.01693.x)）。Dunlosky 等人随后在广泛综述中把练习测试评为高效用学习技术（[DOI](https://doi.org/10.1177/1529100612453266)）。实际结论不是“所有测验都完美”，而是带反馈的提取练习应成为学习的常规部分。" },
+      { "type": "p", "text": "接下来，用复习时间表把这些提取尝试安排在合适的间隔。学习语言时，也可以把同样流程用于[词汇卡片和句子运用](guide:how-to-memorize-vocabulary)。" }
+    ],
+    "faqs": [
+      { "q": "主动回忆和间隔重复有什么区别？", "a": "主动回忆是从脑中提取答案的动作；间隔重复是安排这些提取尝试的时间。两者经常一起使用，但不是同一个概念。" },
+      { "q": "自测比重读更好吗？", "a": "对许多学习目标，带反馈的提取练习比重复阅读更有利于长期保持。具体效果取决于材料、已有知识，以及测试是否贴近最终需要的能力。" },
+      { "q": "应该多久自测一次？", "a": "学完一节后就测，并在之后按间隔复习。薄弱内容增加频率；能准确提取并用于新问题的内容可以减少频率。" }
+    ]
+  },
+  "es": {
+    "title": "Recuperación activa: cómo autoevaluarte al estudiar | Loci Lab",
+    "description": "La recuperación activa consiste en producir respuestas desde la memoria. Aprende técnicas, una rutina de 20 minutos y cómo usar la retroalimentación.",
+    "h1": "Recuperación activa: estudia extrayendo, no solo releyendo",
+    "lede": "La recuperación activa consiste en sacar información de la memoria. Una pregunta con el libro cerrado, un resumen en blanco o una explicación sin notas revelan lo que realmente sabes.",
+    "body": [
+      { "type": "p", "text": "Leer un pasaje subrayado puede hacer que el material resulte familiar, pero reconocer no equivale a responder en un examen. La práctica de recuperación convierte el estudio en intentos repetidos de producir el conocimiento necesario." },
+      { "type": "h2", "text": "Cómo se ve la recuperación activa" },
+      { "type": "ul", "items": [
+        "Responder preguntas con el libro cerrado.",
+        "Escribir todo lo que recuerdas en una página en blanco y luego comprobarlo.",
+        "Explicar un concepto en voz alta sin mirar las notas.",
+        "Resolver un problema nuevo sin seguir un ejemplo resuelto.",
+        "Usar tarjetas con la pregunta primero y la respuesta oculta.",
+        "Recorrer un palacio memorizado y decodificar cada estación antes de comprobar."
+      ] },
+      { "type": "h2", "text": "Por qué cuesta más y puede ser útil" },
+      { "type": "p", "text": "Recuperar suele exigir más esfuerzo que releer. Esa dificultad puede ser útil porque revela conexiones débiles y permite reconstruir la respuesta. Sin embargo, esforzarse sin retroalimentación no siempre es productivo: después hay que comprobar y corregir." },
+      { "type": "h2", "text": "Un flujo sencillo con el libro cerrado" },
+      { "type": "ol", "items": [
+        "Lee una sección pequeña con atención y marca lo poco claro.",
+        "Cierra el libro y escribe 3–5 preguntas sobre los puntos principales.",
+        "Responde de memoria con frases completas o un esquema estructurado.",
+        "Abre la fuente y marca omisiones, distorsiones y afirmaciones falsas.",
+        "Vuelve a responder sin mirar solo las partes débiles y prueba toda la sección después.",
+        "Programa otro intento con [repetición espaciada](guide:spaced-repetition)."
+      ] },
+      { "type": "h2", "text": "Convierte tus notas en preguntas" },
+      { "type": "p", "text": "Evita preguntas que solo permitan reconocer un título. Plantea las relaciones exactas que necesitas:" },
+      { "type": "table", "headers": ["Nota pasiva", "Pregunta activa"], "rows": [
+        ["Causas de la inflación", "Enumera cuatro causas y explica cómo interactúan dos de ellas."],
+        ["Vocabulario: reluctant", "Define reluctant, da una colocación y úsalo en una frase."],
+        ["Pasos del palacio de memoria", "Sin notas, describe los siete pasos y el propósito de cada uno."],
+        ["Una solución matemática", "Resuelve un problema similar con el ejemplo oculto y compara los pasos."]
+      ] },
+      { "type": "h2", "text": "Una rutina de recuperación de 20 minutos" },
+      { "type": "ol", "items": [
+        "2 minutos: revisa la sección y escribe las preguntas que quieres responder.",
+        "6 minutos: lee y comprende el material.",
+        "5 minutos: cierra el libro y responde en papel en blanco.",
+        "4 minutos: comprueba y corrige con otro color.",
+        "3 minutos: cierra el libro otra vez y reintenta las respuestas más débiles."
+      ] },
+      { "type": "callout", "text": "No mires la respuesta a los dos segundos de sentir dificultad. Haz un intento real, pero no adivines durante minutos si no tienes conocimientos relevantes: revisa la fuente y vuelve pronto a la pregunta." },
+      { "type": "h2", "text": "Cómo usar un palacio para la recuperación" },
+      { "type": "p", "text": "Un palacio ofrece claves ordenadas, pero la prueba debe incluir decodificación y explicación. Recorre la ruta, nombra cada imagen, decodifica el elemento y responde la pregunta asociada. Si recuerdas las imágenes pero no su significado, añade una pregunta de comprensión en lugar de imágenes todavía más extrañas." },
+      { "type": "p", "text": "Aquí la mnemotecnia y la recuperación se complementan: el palacio ayuda a acceder al esquema y la práctica de preguntas construye una respuesta más completa. Consulta [cómo usar un palacio para estudiar](guide:memory-palace-for-studying)." },
+      { "type": "h2", "text": "Errores frecuentes" },
+      { "type": "ul", "items": [
+        "Releer la respuesta antes de hacer un intento real de recuperación.",
+        "Creer que “me resulta familiar” demuestra que puedes recordarlo.",
+        "Usar solo reconocimiento múltiple cuando el examen exige redactar o resolver problemas.",
+        "Comprobar las respuestas demasiado rápido sin corregir la idea equivocada.",
+        "Repetir las cinco tarjetas fáciles mientras ignoras el material difícil."
+      ] },
+      { "type": "h2", "text": "Evidencia y lecturas" },
+      { "type": "p", "text": "Roediger y Karpicke observaron en su estudio de 2006 que las pruebas pueden mejorar la retención a largo plazo frente al estudio repetido ([DOI](https://doi.org/10.1111/j.1467-9280.2006.01693.x)). Dunlosky y sus colegas calificaron después la práctica de recuperación como una técnica de alta utilidad en una revisión amplia ([DOI](https://doi.org/10.1177/1529100612453266)). La conclusión práctica no es que cualquier examen sea perfecto, sino que la recuperación con retroalimentación debe formar parte habitual del estudio." },
+      { "type": "p", "text": "Después, elige un calendario de repaso para que los intentos se produzcan en intervalos útiles. En idiomas, adapta el mismo proceso a [tarjetas de vocabulario y uso en frases](guide:how-to-memorize-vocabulary)." }
+    ],
+    "faqs": [
+      { "q": "¿Qué diferencia hay entre recuperación activa y repetición espaciada?", "a": "La recuperación activa es el acto de sacar una respuesta de la memoria. La repetición espaciada programa esos intentos en intervalos crecientes. Funcionan juntas, pero no son lo mismo." },
+      { "q": "¿Autoevaluarse es mejor que releer?", "a": "Para muchos objetivos de aprendizaje, la recuperación con retroalimentación mejora la retención a largo plazo más que la lectura repetida. El efecto depende del material, los conocimientos previos y la semejanza entre la prueba y la habilidad deseada." },
+      { "q": "¿Con qué frecuencia debo evaluarme?", "a": "Después de estudiar una sección y en repasos espaciados. Aumenta la frecuencia del material débil y reduce la de aquel que recuperas con precisión y puedes usar en preguntas nuevas." }
+    ]
+  }
+}

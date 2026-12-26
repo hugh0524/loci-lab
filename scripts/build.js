@@ -25,8 +25,16 @@ const site = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site.json"), "utf8
 const tools = JSON.parse(fs.readFileSync(path.join(ROOT, "data/tools.json"), "utf8"));
 const planned = JSON.parse(fs.readFileSync(path.join(ROOT, "data/planned.json"), "utf8"));
 const dict = JSON.parse(fs.readFileSync(path.join(ROOT, "data/i18n.json"), "utf8"));
+const cta = JSON.parse(fs.readFileSync(path.join(ROOT, "data/cta.json"), "utf8"));
+const GUIDES_DIR = path.join(ROOT, "data/guides");
+const guides = fs.readdirSync(GUIDES_DIR)
+  .filter((name) => name.endsWith(".json"))
+  .map((name) => JSON.parse(fs.readFileSync(path.join(GUIDES_DIR, name), "utf8")))
+  .sort((a, b) => a.order - b.order);
+const guideBySlug = new Map(guides.map((guide) => [guide.slug, guide]));
 
 const LANGS = site.languages;
+const CTA_LOCALES = cta.enabledLocales || LANGS;
 const DEFAULT = site.defaultLang;
 const ORIGIN = site.origin.replace(/\/$/, "");
 const YEAR = String(new Date().getFullYear());
@@ -35,7 +43,14 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const PAGES = [
   { src: "index.html", out: "index.html", url: "/", isHome: true },
   { src: "privacy.html", out: "privacy.html", url: "/privacy" },
-  ...tools.map((t) => ({ src: t.file, out: t.file, url: t.url, tool: t }))
+  ...tools.map((t) => ({ src: t.file, out: t.file, url: t.url, tool: t })),
+  ...guides.map((guide) => ({
+    src: "guide.html",
+    out: `guides/${guide.slug}.html`,
+    url: `/guides/${guide.slug}`,
+    guide,
+    updated: guide.updated
+  }))
 ];
 
 /* 404 只有一份（Cloudflare Pages 只认根目录的 404.html） */
@@ -114,6 +129,206 @@ function cardsHtml(lang) {
   return live.concat(soon).join("\n        ");
 }
 
+function guidesHtml(lang) {
+  return guides.map((guide) => {
+    const meta = guide[lang];
+    const cluster = t(lang, `cluster.${guide.cluster}`);
+    return [
+      `<a class="card guide-card" href="${langPath(lang, `/guides/${guide.slug}`)}">`,
+      `<div class="tags"><span class="tag">${esc(cluster)}</span></div>`,
+      `<h3>${esc(meta.h1)}</h3>`,
+      `<p>${esc(meta.lede)}</p>`,
+      `<div class="meta"><span>${esc(t(lang, "common.updated"))} ${esc(guide.updated)}</span><span>${esc(t(lang, "home.guidesCta"))} →</span></div>`,
+      `</a>`
+    ].join("");
+  }).join("\n        ");
+}
+
+/* ---------- 指南正文 ---------- */
+
+function inlineHtml(text, lang) {
+  let html = esc(text);
+  html = html.replace(
+    /\[([^\]]+)\]\((guide:[a-z0-9-]+|tool:[a-z0-9-]+|https:\/\/[^)\s]+)\)/g,
+    (_, label, target) => {
+      let href;
+      let external = false;
+      if (target.startsWith("guide:")) {
+        const slug = target.slice(6);
+        if (!guideBySlug.has(slug)) throw new Error(`指南内链指向不存在的 guide:${slug}`);
+        href = langPath(lang, `/guides/${slug}`);
+      } else if (target.startsWith("tool:")) {
+        const slug = target.slice(5);
+        const tool = tools.find((item) => item.slug === slug);
+        if (!tool) throw new Error(`指南内链指向不存在的 tool:${slug}`);
+        href = langPath(lang, tool.url);
+      } else {
+        href = target;
+        external = true;
+      }
+      const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
+      return `<a href="${esc(href)}"${attrs}>${label}</a>`;
+    }
+  );
+  return html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+}
+
+function renderGuideBlocks(blocks, lang) {
+  return blocks.map((block, index) => {
+    if (block.type === "p") return `<p>${inlineHtml(block.text, lang)}</p>`;
+    if (block.type === "h2") {
+      return `<h2 id="section-${index + 1}">${inlineHtml(block.text, lang)}</h2>`;
+    }
+    if (block.type === "h3") return `<h3>${inlineHtml(block.text, lang)}</h3>`;
+    if (block.type === "ul" || block.type === "ol") {
+      const tag = block.type;
+      const items = block.items.map((item) => `<li>${inlineHtml(item, lang)}</li>`).join("");
+      return `<${tag}>${items}</${tag}>`;
+    }
+    if (block.type === "callout") {
+      return `<aside class="callout"><p>${inlineHtml(block.text, lang)}</p></aside>`;
+    }
+    if (block.type === "table") {
+      const head = block.headers.map((cell) => `<th scope="col">${inlineHtml(cell, lang)}</th>`).join("");
+      const rows = block.rows.map((row) =>
+        `<tr>${row.map((cell) => `<td>${inlineHtml(cell, lang)}</td>`).join("")}</tr>`
+      ).join("");
+      return `<div class="table-scroll"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+    throw new Error(`未知指南 block 类型：${block.type}`);
+  }).join("\n");
+}
+
+function guideTocHtml(meta, lang) {
+  const items = meta.body
+    .map((block, index) => ({ block, index }))
+    .filter(({ block }) => block.type === "h2");
+  if (!items.length) return "";
+  return `<nav class="guide-toc" aria-label="${esc(t(lang, "guide.toc"))}">
+    <ol>${items.map(({ block, index }) =>
+      `<li><a href="#section-${index + 1}">${esc(block.text)}</a></li>`
+    ).join("")}</ol>
+  </nav>`;
+}
+
+function guideFaqHtml(meta, lang) {
+  if (!meta.faqs || !meta.faqs.length) return "";
+  return `<section class="faq" id="faq">
+    <h2>${esc(t(lang, "guide.faqH"))}</h2>
+    ${meta.faqs.map((faq) => `<details>
+      <summary>${inlineHtml(faq.q, lang)}</summary>
+      <p>${inlineHtml(faq.a, lang)}</p>
+    </details>`).join("")}
+  </section>`;
+}
+
+function guideRelatedHtml(guide, lang) {
+  if (!guide.related || !guide.related.length) return "";
+  const cards = guide.related.map((slug) => {
+    const related = guideBySlug.get(slug);
+    if (!related) throw new Error(`${guide.slug} 的 related 指向不存在的指南：${slug}`);
+    const meta = related[lang];
+    return `<a class="card guide-card" href="${langPath(lang, `/guides/${slug}`)}">
+      <div class="tags"><span class="tag">${esc(t(lang, `cluster.${related.cluster}`))}</span></div>
+      <h3>${esc(meta.h1)}</h3>
+      <p>${esc(meta.lede)}</p>
+    </a>`;
+  }).join("");
+  return `<section class="related-guides">
+    <h2>${esc(t(lang, "guide.relatedH"))}</h2>
+    <div class="cards">${cards}</div>
+  </section>`;
+}
+
+function guideToolHtml(guide, lang) {
+  if (!guide.tool) return "";
+  const tool = tools.find((item) => item.slug === guide.tool);
+  if (!tool) throw new Error(`${guide.slug} 指向不存在的工具：${guide.tool}`);
+  const meta = tool[lang];
+  return `<aside class="guide-tool">
+    <p class="kicker">${esc(t(lang, "guide.freeTool"))}</p>
+    <h2>${esc(meta.title)}</h2>
+    <p>${esc(meta.excerpt)}</p>
+    <a class="hero-cta" href="${langPath(lang, tool.url)}">${esc(t(lang, "guide.openTool"))} →</a>
+  </aside>`;
+}
+
+function guideSchema(guide, meta, lang, page) {
+  const url = langUrl(lang, page.url);
+  const article = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: meta.h1,
+    description: meta.description,
+    image: ORIGIN + site.ogImage,
+    datePublished: guide.updated,
+    dateModified: guide.updated,
+    mainEntityOfPage: url,
+    author: { "@type": "Organization", name: "Loci Lab" },
+    publisher: { "@type": "Organization", name: "Loci Lab" }
+  };
+  const faq = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: (meta.faqs || []).map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a }
+    }))
+  };
+  const safeJson = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
+  return { article: safeJson(article), faq: safeJson(faq) };
+}
+
+/* ---------- 微信小程序 CTA ----------
+   没有 URL Link / 小程序码时只显示真实的搜索路径，不渲染空链接或假二维码。 */
+function ctaHtml(lang, targetKey) {
+  const target = cta.targets && cta.targets[targetKey];
+  if (!target) throw new Error(`cta.json 缺少目标：${targetKey}`);
+  // 海外英文/西语页先做纯资源站，不出现微信码、深链或留资入口。
+  if (!CTA_LOCALES.includes(lang)) return "";
+
+  const name = esc(cta.miniProgramName);
+  const translate = (key) => t(lang, key).replace(/\{name\}/g, name);
+  const qrImage = target.qrImage || cta.qrImage || "";
+  const urlLink = target.urlLink || cta.urlLink || "";
+  const step2Key = target.step2Key || "cta.genericStep2";
+
+  if (qrImage) {
+    const qrPath = path.join(SITE_DIR, qrImage.replace(/^\//, ""));
+    if (!fs.existsSync(qrPath)) throw new Error(`CTA 二维码不存在：${qrImage}`);
+  }
+  if (urlLink && !/^https:\/\//.test(urlLink)) {
+    throw new Error(`CTA URL Link 必须是 https 地址：${targetKey}`);
+  }
+
+  const openLink = urlLink
+    ? `<a class="mini-cta-open" href="${esc(urlLink)}" target="_blank" rel="noopener noreferrer">${translate("cta.open")} →</a>`
+    : "";
+  const qr = qrImage
+    ? `<img class="mini-cta-qr" src="${esc(qrImage)}" width="156" height="156" loading="lazy" alt="${translate("cta.qrAlt")}" />`
+    : "";
+
+  return [
+    `<aside class="mini-cta" data-cta-target="${esc(targetKey)}" data-cta-platform="${esc(cta.platform)}" data-mini-page="${esc(target.page)}">`,
+    `<div class="mini-cta-copy">`,
+    `<p class="kicker">${translate("cta.kicker")}</p>`,
+    `<h2>${translate("cta.title")}</h2>`,
+    `<p>${translate("cta.body")}</p>`,
+    openLink,
+    `</div>`,
+    `<div class="mini-cta-guide">`,
+    qr,
+    `<ol>`,
+    `<li>${translate("cta.step1")}</li>`,
+    `<li>${translate(step2Key)}</li>`,
+    `<li>${translate("cta.step3")}</li>`,
+    `</ol>`,
+    `</div>`,
+    `</aside>`
+  ].join("\n");
+}
+
 /* ---------- Cloudflare Web Analytics ----------
    只在本站域名下上报，不注入到别处；token 为空则整段不出现（本地开发不放）。
    放在 </body> 前，defer/module 都不阻塞首屏。 */
@@ -150,6 +365,10 @@ function render(srcHtml, lang, page) {
       /<!-- cards:start -->[\s\S]*?<!-- cards:end -->/,
       `<!-- cards:start -->\n        ${cardsHtml(lang)}\n        <!-- cards:end -->`
     );
+    html = html.replace(
+      /<!-- guides:start -->[\s\S]*?<!-- guides:end -->/,
+      `<!-- guides:start -->\n        ${guidesHtml(lang)}\n        <!-- guides:end -->`
+    );
   }
 
   const vars = {
@@ -165,6 +384,7 @@ function render(srcHtml, lang, page) {
     "switch.zh": langPath("zh", page.url),
     "switch.es": langPath("es", page.url),
     ogImage: ORIGIN + site.ogImage,
+    guidesHome: langPath(lang, "/") + "#guides",
     year: YEAR
   };
 
@@ -175,6 +395,38 @@ function render(srcHtml, lang, page) {
     vars["tool." + tool.slug] = langPath(lang, tool.url);
   }
 
+  if (page.guide) {
+    const guide = page.guide;
+    const meta = guide[lang];
+    if (!meta) throw new Error(`${guide.slug} 缺少语言：${lang}`);
+    const schema = guideSchema(guide, meta, lang, page);
+    vars["guide.title"] = esc(meta.title);
+    vars["guide.description"] = esc(meta.description);
+    vars["guide.h1"] = esc(meta.h1);
+    vars["guide.lede"] = esc(meta.lede);
+    vars["guide.cluster"] = esc(t(lang, `cluster.${guide.cluster}`));
+    vars["guide.updated"] = esc(guide.updated);
+    vars["guide.articleSchema"] = schema.article;
+    vars["guide.faqSchema"] = schema.faq;
+    const slots = {
+      toc: guideTocHtml(meta, lang),
+      body: renderGuideBlocks(meta.body, lang),
+      faq: guideFaqHtml(meta, lang),
+      tool: guideToolHtml(guide, lang),
+      related: guideRelatedHtml(guide, lang)
+    };
+    for (const [slot, value] of Object.entries(slots)) {
+      // 空槽位也要吃掉整行缩进，否则会在产物里留下纯空白行。
+      html = html.replace(
+        new RegExp(`^[ \\t]*<!-- guide:${slot} -->[ \\t]*$`, "m"),
+        () => value
+      );
+    }
+  }
+
+  // 连占位符所在行的缩进一起替换，避免关闭某语言 CTA 后留下行尾空白。
+  html = html.replace(/^[ \t]*<!-- cta:([a-z0-9-]+) -->[ \t]*$/gm, (_, target) => ctaHtml(lang, target));
+
   /* {{t.key}} */
   html = html.replace(/\{\{t\.([a-zA-Z0-9_.-]+)\}\}/g, (_, key) => t(lang, key));
 
@@ -183,6 +435,8 @@ function render(srcHtml, lang, page) {
     if (Object.prototype.hasOwnProperty.call(vars, key)) return vars[key];
     return whole; /* 留给 check.js 报错 */
   });
+
+  if (html.includes("<!-- cta:")) throw new Error(`${page.src} 有未替换的 CTA 占位符`);
 
   /* Search Console 验证标记：进 </head> 前 */
   const vmeta = verificationMeta();
@@ -219,7 +473,7 @@ function sitemapXml() {
         [
           "  <url>",
           `    <loc>${loc}</loc>`,
-          `    <lastmod>${page.tool ? page.tool.updated : TODAY}</lastmod>`,
+          `    <lastmod>${page.updated || (page.tool && page.tool.updated) || TODAY}</lastmod>`,
           ...alts,
           "  </url>"
         ].join("\n")

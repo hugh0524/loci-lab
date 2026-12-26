@@ -69,6 +69,7 @@
     <a class="brand" href="{{home}}"><span class="mark" aria-hidden="true"></span><span>Loci Lab</span></a>
     <nav class="nav" aria-label="Primary">
       <a href="{{home}}#tools">{{t.nav.tools}}</a>
+      <a href="{{home}}#guides">{{t.nav.guides}}</a>
       <a href="{{home}}#method">{{t.nav.method}}</a>
       <div class="lang-toggle" role="group" aria-label="{{t.nav.langAria}}">
         <a href="{{switch.en}}" hreflang="en" {{cur.en}}>EN</a>
@@ -159,6 +160,8 @@
         <p class="formula" id="formula">ceil(50 / 16) = 4</p>
       </div>
     </div>
+
+    <!-- cta:palace-planner -->
   </section>
 
   <section class="section wrap">
@@ -241,11 +244,11 @@
     out.verdict.classList.toggle("is-ok", ok);
     out.verdict.classList.toggle("is-short", !ok);
     out.verdictTitle.textContent = ok
-      ? el.verdictTitle.getAttribute("data-ok-text")
-      : el.verdictTitle.getAttribute("data-short-text");
+      ? out.verdictTitle.getAttribute("data-ok-text")
+      : out.verdictTitle.getAttribute("data-short-text");
     out.verdictBody.textContent = ok
-      ? el.verdictBody.getAttribute("data-ok-text")
-      : el.verdictBody.getAttribute("data-short-text");
+      ? out.verdictBody.getAttribute("data-ok-text")
+      : out.verdictBody.getAttribute("data-short-text");
 
     out.formula.textContent =
       "ceil(" + items + " / " + perRoom + ") = " + needed +

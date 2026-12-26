@@ -1,0 +1,180 @@
+{
+  "slug": "major-system",
+  "order": 6,
+  "cluster": "numbers",
+  "updated": "2026-12-27",
+  "related": ["how-to-memorize-numbers", "number-peg-system", "memory-palace-examples"],
+  "en": {
+    "title": "The Major System: Digit-to-Consonant Mapping and Examples | Loci Lab",
+    "description": "Learn the major system digits 0–9, with consonant sounds, decoding examples and a simple practice routine for turning numbers into images.",
+    "h1": "The major system: turn numbers into words and images",
+    "lede": "The major system maps each digit to a consonant sound. Vowels have no value, so a string of digits can become a word you can picture and place in a memory palace.",
+    "body": [
+      { "type": "p", "text": "There are minor variations in how teachers group a few sounds. The table below is a common version; choose one convention and stay consistent. The mapping is based on **sounds**, not spelling." },
+      { "type": "h2", "text": "The 0–9 mapping" },
+      { "type": "table", "headers": ["Digit", "Consonant sounds", "Memory hook"], "rows": [
+        ["0", "s, z, soft c", "Zero starts with a z/s sound."],
+        ["1", "t, d", "A written 1 resembles a t or d stroke."],
+        ["2", "n", "The letter n has two vertical strokes."],
+        ["3", "m", "The letter m has three downward strokes."],
+        ["4", "r", "Four ends with an r sound."],
+        ["5", "l", "Five can be linked to the shape of an L."],
+        ["6", "ch, j, sh, soft g", "Six uses a soft ch/j/sh-type group."],
+        ["7", "k, hard c, hard g, q", "A 7 can resemble a k-like angle."],
+        ["8", "f, v, ph", "A handwritten 8 can loop like an f/v shape."],
+        ["9", "p, b", "9 and p/b share similar loops and stems."]
+      ] },
+      { "type": "h2", "text": "The rules that matter at first" },
+      { "type": "ul", "items": [
+        "Vowels a, e, i, o, u have no digit value.",
+        "In the common version, w, h and y have no value unless they are part of a consonant sound such as sh or ch.",
+        "Ignore silent letters. In “knife”, the k is silent, so the n and f sounds drive the code.",
+        "Double letters are usually counted once when they produce one consonant sound.",
+        "Do not try to settle every edge case on day one. Practise simple words with clear consonants."
+      ] },
+      { "type": "h2", "text": "Decoding examples" },
+      { "type": "p", "text": "Read the consonant sounds left to right and ignore vowels. The same number can have more than one possible word; choose the image that is easiest to picture consistently." },
+      { "type": "table", "headers": ["Number", "Word", "Consonant skeleton", "Why"], "rows": [
+        ["92", "pen", "p–n", "p = 9, n = 2"],
+        ["32", "moon", "m–n", "m = 3, n = 2"],
+        ["17", "deck", "d–k", "d = 1, k = 7"],
+        ["45", "roll", "r–l", "r = 4, l = 5"]
+      ] },
+      { "type": "p", "text": "For a longer number such as **1492**, you can build the skeleton **t–r–b–n**, which gives “turban” in this convention: t = 1, r = 4, b = 9, n = 2. That example only demonstrates decoding; always use an image and association that make sense for your own material." },
+      { "type": "h2", "text": "Encoding a number into an image" },
+      { "type": "ol", "items": [
+        "Split the number into pairs or triples according to the system you are practising.",
+        "Convert each group into its consonant skeleton.",
+        "Insert vowels to make a concrete word. For 92, p–n can become “pen”.",
+        "Use that same word or object for 92 every time.",
+        "Place the images in order at palace stations or link them into a short story.",
+        "Recall the word, strip the vowels and decode the consonants back to digits."
+      ] },
+      { "type": "callout", "text": "Consistency matters more than cleverness. If 92 is a pen one day and a piano the next, you will spend extra time deciding which image to decode." },
+      { "type": "h2", "text": "A 10-minute practice routine" },
+      { "type": "p", "text": "For the first few sessions, practise only 0–9 and simple two-digit words. Decode five words into numbers, then encode five numbers into words. Keep a personal table of the images you choose. Once the mappings feel automatic, expand to three-digit groups and short sequences." },
+      { "type": "p", "text": "The major system complements rather than replaces a [number peg list](guide:number-peg-system): you can use major words as your permanent pegs or generate images for arbitrary digit chunks. For complete sequences, combine them with an ordered [memory palace](guide:what-is-a-memory-palace)." }
+    ],
+    "faqs": [
+      { "q": "Is the major system worth learning?", "a": "It is worth learning if you regularly need to memorize long numbers, dates or card sequences. For an occasional short code, chunking is usually enough because the major system requires practice before it becomes fast." },
+      { "q": "Why does 6 sometimes include different letters?", "a": "Teachers use slightly different consonant groups for similar sounds such as sh, ch, j and soft g. Learn one published convention and avoid mixing mappings from different systems." },
+      { "q": "Do vowels count as zero?", "a": "No. Vowels usually have no value at all; they are used to insert pronounceable sounds between the numbered consonants. This is different from assigning every letter a digit." }
+    ]
+  },
+  "zh": {
+    "title": "Major 数字编码系统：0–9 对照与例子 | Loci Lab",
+    "description": "学习 Major 系统的数字—辅音映射、拼写与发音规则、两位数编码例子，以及每天 10 分钟的练习方法。",
+    "h1": "Major 系统：把数字转成单词和图像",
+    "lede": "Major 系统把每个数字映射到一个辅音发音。元音不编码，因此一串数字可以变成能想象、能放进记忆宫殿的词语。",
+    "body": [
+      { "type": "p", "text": "不同教程对少数相近发音的归类略有差异。下表是常见版本；选定一套后保持一致即可。映射依据是**发音**，不是字母拼写。" },
+      { "type": "h2", "text": "0–9 对照表" },
+      { "type": "table", "headers": ["数字", "辅音发音", "辅助联想"], "rows": [
+        ["0", "s、z、软音 c", "zero 以 z/s 音开头"],
+        ["1", "t、d", "数字 1 的笔画可联想 t/d"],
+        ["2", "n", "字母 n 有两条竖线"],
+        ["3", "m", "字母 m 有三个向下笔画"],
+        ["4", "r", "four 以 r 音收尾"],
+        ["5", "l", "可把 5 与 L 的形状联系"],
+        ["6", "ch、j、sh、软音 g", "6 对应一组相近的 ch/j/sh 音"],
+        ["7", "k、硬音 c、硬音 g、q", "7 的折角可联想 k"],
+        ["8", "f、v、ph", "8 的圆环可联想 f/v 的形状"],
+        ["9", "p、b", "9 与 p/b 都有圆环和竖线"]
+      ] },
+      { "type": "h2", "text": "入门时先掌握这些规则" },
+      { "type": "ul", "items": [
+        "元音 a、e、i、o、u 不对应数字。",
+        "中文可以按拼音声母建立自己的词表，忽略韵母和声调；zh、ch、sh、r 等音要在同一套规则里固定归类，不要和英语音标混用。",
+        "常见版本中，w、h、y 单独出现时不编码；但 sh、ch 等辅音组合要按实际发音处理。",
+        "不发音的字母忽略。例如 knife 中的 k 不发音，由 n 和 f 的发音决定编码。",
+        "双字母如果只发一个辅音，通常只算一次。",
+        "第一天不必解决所有边界情况，先练辅音清晰的简单词。"
+      ] },
+      { "type": "h2", "text": "解码例子" },
+      { "type": "p", "text": "从左到右读辅音，忽略元音。同一个数字可能有多个单词可选，优先使用最容易稳定成像的那个。" },
+      { "type": "table", "headers": ["数字", "词语示例", "辅音骨架", "对应关系"], "rows": [
+        ["92", "半（bàn）", "b–n", "b = 9，n = 2"],
+        ["32", "门（mén）", "m–n", "m = 3，n = 2"],
+        ["17", "大哥（dà gē）", "d–g", "d = 1，g = 7"],
+        ["45", "日历（rì lì）", "r–l", "r = 4，l = 5"]
+      ] },
+      { "type": "p", "text": "以英语词为例，更长的 **1492** 可以得到辅音骨架 **t–r–b–n**，按这套规则可组成 turban：t = 1、r = 4、b = 9、n = 2。中文使用者不必硬套英文单词，可以按同样的声母规则建立自己的词表；实际使用时选择容易成像、容易联想的词。" },
+      { "type": "h2", "text": "把数字编码成图像" },
+      { "type": "ol", "items": [
+        "按当前练习的分组方式，把数字拆成两位或三位一组。",
+        "把每组转成辅音骨架。",
+        "插入元音，组成具体单词。例如 92 的 p–n 可以变成 pen。",
+        "以后每次看到 92 都使用同一个词或物体。",
+        "把图像按顺序放到宫殿站点，或连成一个短故事。",
+        "回忆单词，去掉元音，再把辅音还原成数字。"
+      ] },
+      { "type": "callout", "text": "一致性比自作聪明更重要。如果 92 今天是钢笔、明天是钢琴，每次解码都会额外浪费时间。" },
+      { "type": "h2", "text": "每天 10 分钟的练法" },
+      { "type": "p", "text": "前几次只练 0–9 和简单的两位数单词：把 5 个词解码成数字，再把 5 个数字编码成词。把选定的图像整理成个人对照表。映射接近自动化后，再扩展到三位组和短数字串。" },
+      { "type": "p", "text": "Major 系统与[数字桩清单](guide:number-peg-system)可以互补：既可以把 Major 单词作为固定数字桩，也可以用它给任意数字块生成图像。记完整序列时，再配合有顺序的[记忆宫殿](guide:what-is-a-memory-palace)。" }
+    ],
+    "faqs": [
+      { "q": "Major 系统值得学吗？", "a": "如果你经常需要记长数字、年代或牌序，就值得。若只是偶尔记一个短验证码，分组通常更划算，因为 Major 系统需要练习才能变快。" },
+      { "q": "为什么不同资料里 6 对应的字母不完全一样？", "a": "不同教程对 sh、ch、j、软音 g 等相近发音的分组略有差异。选定一种常见体系后不要混用，否则同一个数字可能得到冲突的编码。" },
+      { "q": "元音算 0 吗？", "a": "不算。元音通常完全没有数值，只用于在数字辅音之间插入可发音的音节，这与“每个字母都对应一个数字”的方法不同。" }
+    ]
+  },
+  "es": {
+    "title": "Sistema mayor: tabla de dígitos y ejemplos | Loci Lab",
+    "description": "Aprende la correspondencia del sistema mayor entre números y sonidos consonánticos, con ejemplos, reglas y una rutina de práctica.",
+    "h1": "El sistema mayor: convierte números en palabras e imágenes",
+    "lede": "El sistema mayor asigna cada dígito a un sonido consonántico. Las vocales no tienen valor, así que una cadena de dígitos puede convertirse en una palabra imaginable.",
+    "body": [
+      { "type": "p", "text": "Hay pequeñas variaciones en cómo se agrupan algunos sonidos. La tabla siguiente es una versión común; elige una convención y mantenla. La correspondencia se basa en **sonidos**, no en la ortografía." },
+      { "type": "h2", "text": "La tabla del 0 al 9" },
+      { "type": "table", "headers": ["Dígito", "Sonidos consonánticos", "Ayuda de memoria"], "rows": [
+        ["0", "s, z, c suave", "Zero empieza con sonido z/s."],
+        ["1", "t, d", "El trazo del 1 puede recordar a t/d."],
+        ["2", "n", "La n tiene dos trazos verticales."],
+        ["3", "m", "La m tiene tres trazos descendentes."],
+        ["4", "r", "Four termina en sonido r."],
+        ["5", "l", "El 5 puede asociarse con la forma de una L."],
+        ["6", "ch, j, sh, g suave", "Agrupa sonidos suaves tipo ch/j/sh."],
+        ["7", "k, c fuerte, g fuerte, q", "El ángulo del 7 puede recordar a k."],
+        ["8", "f, v, ph", "Los bucles del 8 sugieren f/v."],
+        ["9", "p, b", "9 y p/b comparten bucle y trazo."]
+      ] },
+      { "type": "h2", "text": "Reglas importantes al empezar" },
+      { "type": "ul", "items": [
+        "Las vocales a, e, i, o, u no tienen valor numérico.",
+        "En español, parte de los sonidos reales: según tu pronunciación, c, z y s pueden compartir el grupo 0. No mezcles asignaciones del inglés y del español en la misma lista.",
+        "En la versión común, w, h e y no cuentan por sí solas, salvo que formen parte de un sonido como sh o ch.",
+        "Ignora las letras mudas. En “knife”, la k no se pronuncia y mandan los sonidos n y f.",
+        "Las letras dobles suelen contarse una vez cuando producen un solo sonido consonántico.",
+        "No intentes resolver todos los casos especiales el primer día; practica palabras simples con consonantes claras."
+      ] },
+      { "type": "h2", "text": "Ejemplos de decodificación" },
+      { "type": "p", "text": "Lee los sonidos consonánticos de izquierda a derecha e ignora las vocales. Un mismo número puede tener varias palabras; elige la imagen que puedas recordar con más coherencia." },
+      { "type": "table", "headers": ["Número", "Palabra", "Esqueleto", "Por qué"], "rows": [
+        ["92", "pan", "p–n", "p = 9, n = 2"],
+        ["32", "mano", "m–n", "m = 3, n = 2"],
+        ["17", "toque", "t–k", "t = 1, k = 7"],
+        ["45", "real", "r–l", "r = 4, l = 5"]
+      ] },
+      { "type": "p", "text": "Como ejemplo en inglés, un número más largo como **1492** forma el esqueleto **t–r–b–n**, que en esta convención da “turban”: t = 1, r = 4, b = 9, n = 2. No hace falta copiar palabras inglesas: puedes crear tu propia lista en español con la misma lógica. Usa siempre imágenes y asociaciones que tengan sentido para tu material." },
+      { "type": "h2", "text": "Cómo codificar un número en una imagen" },
+      { "type": "ol", "items": [
+        "Divide el número en pares o tríos según estés practicando.",
+        "Convierte cada grupo en su esqueleto consonántico.",
+        "Añade vocales para formar una palabra concreta. Para 92, p–n puede ser “pen”.",
+        "Usa siempre esa misma palabra u objeto para 92.",
+        "Coloca las imágenes en orden en las estaciones de un palacio o únelas en una historia breve.",
+        "Recuerda la palabra, elimina las vocales y decodifica las consonantes hasta los dígitos."
+      ] },
+      { "type": "callout", "text": "La coherencia importa más que la ingeniosidad. Si 92 es un bolígrafo un día y un piano al siguiente, perderás tiempo decidiendo qué imagen decodificar." },
+      { "type": "h2", "text": "Una rutina de 10 minutos" },
+      { "type": "p", "text": "En las primeras sesiones, practica solo el 0–9 y palabras simples de dos dígitos. Decodifica cinco palabras en números y luego codifica cinco números en palabras. Mantén una tabla personal con las imágenes elegidas. Cuando la tabla sea automática, pasa a grupos de tres dígitos y secuencias cortas." },
+      { "type": "p", "text": "El sistema mayor complementa una [lista de anclas numéricas](guide:number-peg-system): puedes usar sus palabras como anclas fijas o generar imágenes para bloques arbitrarios. Para secuencias completas, combínalo con un [palacio de memoria ordenado](guide:what-is-a-memory-palace)." }
+    ],
+    "faqs": [
+      { "q": "¿Merece la pena aprender el sistema mayor?", "a": "Sí si necesitas memorizar números largos, fechas o secuencias de cartas con frecuencia. Para un código corto ocasional, suele bastar la fragmentación, porque el sistema requiere práctica para ser rápido." },
+      { "q": "¿Por qué el 6 aparece con letras distintas en algunas tablas?", "a": "Los profesores agrupan de forma ligeramente diferente sonidos parecidos como sh, ch, j y g suave. Aprende una convención y no mezcles asignaciones de varios sistemas." },
+      { "q": "¿Las vocales valen cero?", "a": "No. Normalmente no tienen ningún valor; sirven para formar sílabas pronunciables entre las consonantes numeradas. Es distinto de asignar un número a cada letra." }
+    ]
+  }
+}

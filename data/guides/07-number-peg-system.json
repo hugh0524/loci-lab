@@ -1,0 +1,223 @@
+{
+  "slug": "number-peg-system",
+  "order": 7,
+  "cluster": "numbers",
+  "updated": "2026-12-27",
+  "related": ["major-system", "how-to-memorize-numbers", "memory-palace-examples"],
+  "en": {
+    "title": "Number Peg System: Build a 1–100 Memory Peg List | Loci Lab",
+    "description": "Learn what a number peg system is, how to choose memorable images for 1–10, and how to expand to a 1–100 list without confusion.",
+    "h1": "Number peg systems: attach memories to numbered hooks",
+    "lede": "A number peg list is a fixed set of images linked to numbers. Once learned, each number gives you a place to attach a new item and a direct way to retrieve it.",
+    "body": [
+      { "type": "p", "text": "A memory palace is excellent for sequences, but a peg list has a different advantage: if you ask for item 7, you can go directly to peg 7 without walking through every earlier station." },
+      { "type": "h2", "text": "What a peg is" },
+      { "type": "p", "text": "A peg is a permanent association between a number and an image. The image should be concrete, easy to visualize and different from the other pegs. You memorize the peg list first; then you attach new material to those same images." },
+      { "type": "h2", "text": "Four common ways to create pegs" },
+      { "type": "ul", "items": [
+        "**Rhyme:** one–sun, two–shoe, three–tree. This works well in English but changes by language.",
+        "**Shape:** 1 as a candle, 2 as a swan, 8 as a snowman.",
+        "**Number meaning:** 5 as a hand with five fingers, 8 as an octopus with eight arms.",
+        "**Major system:** use digit-to-consonant mappings to create a consistent word for each number, such as 92 = pen."
+      ] },
+      { "type": "p", "text": "You can mix methods while learning the first ten, but do not change a peg after it has become your standard. For a 1–100 list, the Major system is usually easier to scale than inventing unrelated rhymes." },
+      { "type": "h2", "text": "A sample 1–10 peg set" },
+      { "type": "p", "text": "These are examples, not a mandatory standard. If an image does not come to mind quickly, replace it with one that does and keep your personal list stable." },
+      { "type": "table", "headers": ["Number", "Example peg", "Association"], "rows": [
+        ["1", "Sun", "Rhymes with one in many accents"],
+        ["2", "Shoe", "Rhymes with two"],
+        ["3", "Tree", "Rhymes with three"],
+        ["4", "Door", "Rhymes with four"],
+        ["5", "Hive", "Rhymes with five"],
+        ["6", "Sticks", "Rhymes with six"],
+        ["7", "Heaven / cloud", "Rhymes with seven; use a cloud gate if heaven is too abstract"],
+        ["8", "Gate", "Rhymes with eight"],
+        ["9", "Vine", "Rhymes with nine"],
+        ["10", "Hen", "Rhymes with ten"]
+      ] },
+      { "type": "h2", "text": "How to attach a new item" },
+      { "type": "p", "text": "Imagine you want to remember the first three shopping items: **milk, bread, apples** using the pegs above. Combine each item with its peg through action:" },
+      { "type": "ol", "items": [
+        "1–sun: milk pours over the sun and turns it white.",
+        "2–shoe: a loaf of bread is stuffed inside a shoe.",
+        "3–tree: apples hang from every branch of the tree."
+      ] },
+      { "type": "p", "text": "To recall item 2, think of 2 → shoe → bread. To recall the whole list, run through 1–10 or only the pegs you used. The unusual interaction makes the association easier to retrieve, but the list still requires an actual recall test." },
+      { "type": "h2", "text": "How to expand to 1–100" },
+      { "type": "ol", "items": [
+        "Master 1–10 first. Aim for instant number-to-image recall in both directions.",
+        "Add 11–20 in a separate practice block and review 1–20 mixed.",
+        "Continue in groups of ten rather than memorizing all 100 in one sitting.",
+        "Use the Major system or another fixed rule for later numbers to reduce duplicate images.",
+        "Test backwards and at random: 7, 42, 19, 83. Sequential recitation alone can hide weak pegs.",
+        "After a delay, retrieve both the peg and a sample item attached to it."
+      ] },
+      { "type": "h2", "text": "Peg list versus memory palace" },
+      { "type": "table", "headers": ["Use case", "Better choice"], "rows": [
+        ["Remember the exact order of a long list", "Memory palace or a sequential peg story"],
+        ["Jump directly to item 7 or 23", "Number peg list"],
+        ["Remember a short numbered set of facts", "1–10 or 1–20 pegs"],
+        ["Store many separate lists without interference", "Distinct palaces or context-specific peg variants"]
+      ] },
+      { "type": "callout", "text": "Reusing the same pegs for many lists can cause interference. If two lists must remain separate at the same time, use different palace routes or add a clear context cue." },
+      { "type": "h2", "text": "Common problems" },
+      { "type": "ul", "items": [
+        "Two pegs look or sound too similar, so the wrong number triggers the wrong image.",
+        "The peg list was memorized only in order and cannot be accessed randomly.",
+        "The new item merely sits next to the peg instead of interacting with it.",
+        "The learner changes images frequently and never builds automaticity.",
+        "All 100 pegs are introduced before the first 20 are reliable."
+      ] },
+      { "type": "p", "text": "For a scalable way to generate permanent peg words, learn the [major system](guide:major-system). For more ways to handle digit strings and dates, see [how to memorize numbers](guide:how-to-memorize-numbers)." }
+    ],
+    "faqs": [
+      { "q": "Do I need all 100 number pegs?", "a": "No. A stable 1–10 or 1–20 list is enough for many everyday and study uses. Expand to 1–100 only if you regularly need longer numbered lists or compete in memory sports." },
+      { "q": "Can I create my own peg images?", "a": "Yes, and you usually should. Rhymes, shapes and associations differ by language and personal experience. The best peg is one you can visualize instantly and consistently." },
+      { "q": "How is a peg list different from a memory palace?", "a": "A peg list connects each item to a numbered image, making direct number lookup easier. A palace connects items to locations along a route, which is often better for long sequential lists." }
+    ]
+  },
+  "zh": {
+    "title": "数字桩是什么？从 1–10 扩展到 1–100 | Loci Lab",
+    "description": "了解数字桩的原理、常见构造方式和 1–10 示例，并学习如何分组扩展到 1–100、随机抽查以及避免图像混淆。",
+    "h1": "数字桩：把记忆挂到编号图像上",
+    "lede": "数字桩是一组数字与图像的固定对应。熟练以后，每个数字都能提供一个挂载新内容的位置，也能按编号直接提取。",
+    "body": [
+      { "type": "p", "text": "记忆宫殿适合按顺序回忆，数字桩则有另一个优势：如果要找第 7 项，可以直接想到 7 号桩，不必从第一个站点一路走完。" },
+      { "type": "h2", "text": "什么是“桩”" },
+      { "type": "p", "text": "桩是数字与图像之间的固定联结。图像要具体、容易想象，并与其他桩有明显区别。先熟练记住桩表，再把需要记的新内容与这些图像绑定。" },
+      { "type": "h2", "text": "四种常见造桩方式" },
+      { "type": "ul", "items": [
+        "**谐音**：例如 9 对应“酒”。这种方式依赖语言，不同语言不能直接照搬。",
+        "**形状**：1 像笔或蜡烛，2 像鹅，8 像葫芦。",
+        "**数量意义**：5 对应五指手，8 对应八条腿的章鱼。",
+        "**Major 系统**：用数字—辅音映射生成固定词语，例如 92 对应 pen。"
+      ] },
+      { "type": "p", "text": "前 10 个桩可以混合使用不同方法，但一旦成为自己的标准，就不要随意更换。若要扩展到 1–100，固定规则通常比临时编一堆互不相关的谐音更可持续。" },
+      { "type": "h2", "text": "一组 1–10 中文示例" },
+      { "type": "p", "text": "下面只是示例，不是唯一标准。某个图像如果不能迅速出现在脑中，就换成更适合自己的，并保持个人桩表稳定。" },
+      { "type": "table", "headers": ["数字", "示例桩", "联想方式"], "rows": [
+        ["1", "笔", "外形像 1，可用来书写"],
+        ["2", "鹅", "谐音与轮廓联想"],
+        ["3", "山", "谐音"],
+        ["4", "旗", "谐音与形状联想"],
+        ["5", "秤钩", "形状联想"],
+        ["6", "勺子", "形状联想"],
+        ["7", "拐杖", "形状联想"],
+        ["8", "葫芦", "外形像 8"],
+        ["9", "酒", "谐音"],
+        ["10", "棒球和球棒", "组合外形联想"]
+      ] },
+      { "type": "h2", "text": "如何挂载新内容" },
+      { "type": "p", "text": "假设要用前三个桩记购物清单 **牛奶、面包、苹果**，让新内容与桩发生动作：" },
+      { "type": "ol", "items": [
+        "1–笔：牛奶从笔尖泼出来，在纸上形成白色水洼。",
+        "2–鹅：鹅的翅膀夹着一条面包，走路时面包不断晃动。",
+        "3–山：苹果从山顶一排排滚下来。"
+      ] },
+      { "type": "p", "text": "回忆第 2 项时，按 2 → 鹅 → 面包提取；回忆整张清单时，依次走过使用过的桩。夸张动作能加强联系，但仍需真正做回忆测试。" },
+      { "type": "h2", "text": "如何扩展到 1–100" },
+      { "type": "ol", "items": [
+        "先掌握 1–10，做到数字到图像、图像到数字都能迅速反应。",
+        "单独练习 11–20，再把 1–20 混合复习。",
+        "每 10 个一组扩展，不要一次硬背 100 个。",
+        "后续数字可使用 Major 系统或其他固定规则，减少重复图像。",
+        "倒序和随机抽查：7、42、19、83。只按顺序背诵会掩盖薄弱桩。",
+        "隔一段时间，同时测试桩本身和曾经挂在上面的内容。"
+      ] },
+      { "type": "h2", "text": "数字桩与记忆宫殿怎么选" },
+      { "type": "table", "headers": ["使用场景", "更合适的方法"], "rows": [
+        ["记住长清单的准确顺序", "记忆宫殿或按顺序串联的数字桩故事"],
+        ["直接跳到第 7 或第 23 项", "数字桩"],
+        ["少量带编号的事实", "1–10 或 1–20 数字桩"],
+        ["同时保存多张容易混淆的清单", "不同宫殿路线，或带明确上下文的桩变体"]
+      ] },
+      { "type": "callout", "text": "同一组桩反复挂不同清单可能产生干扰。如果两组内容需要同时保持清晰，应使用不同宫殿路线，或加入明确的场景上下文。" },
+      { "type": "h2", "text": "常见问题" },
+      { "type": "ul", "items": [
+        "两个桩的图像或发音太像，导致错误数字触发错误内容。",
+        "只会按顺序背桩表，随机问某个数字时无法提取。",
+        "新内容只是放在桩旁边，没有发生互动。",
+        "经常更换图像，始终无法形成自动化反应。",
+        "前 20 个桩还没用熟，就急于背完 100 个。"
+      ] },
+      { "type": "p", "text": "如果需要可扩展的固定桩词生成规则，可以学习 [Major 系统](guide:major-system)。更多长数字和年代的处理方式，见[如何记数字](guide:how-to-memorize-numbers)。" }
+    ],
+    "faqs": [
+      { "q": "必须背完 100 个数字桩吗？", "a": "不必。稳定的 1–10 或 1–20 桩已经能覆盖很多日常和学习场景。只有经常记较长编号清单或进行记忆训练时，才需要扩展到 1–100。" },
+      { "q": "可以自己设计数字桩吗？", "a": "可以，而且通常应该自己调整。谐音、形状和经验联想因语言和个人经历而异，最好选择能立刻想象并长期固定的图像。" },
+      { "q": "数字桩和记忆宫殿有什么区别？", "a": "数字桩把内容绑定到编号图像，适合按编号直接查找；记忆宫殿把内容绑定到路线上的位置，通常更适合长序列和空间化记忆。" }
+    ]
+  },
+  "es": {
+    "title": "Sistema de anclas numéricas: del 1 al 100 | Loci Lab",
+    "description": "Aprende qué es un sistema de anclas numéricas, cómo crear imágenes para el 1–10 y cómo ampliar hasta el 1–100 sin confusiones.",
+    "h1": "Anclas numéricas: recuerda información enganchada a números",
+    "lede": "Una lista de anclas numéricas asocia cada número con una imagen fija. Una vez aprendida, cada número ofrece un lugar donde colgar información y una vía directa para recuperarla.",
+    "body": [
+      { "type": "p", "text": "Un palacio de memoria es excelente para secuencias, pero una lista de anclas tiene otra ventaja: si buscas el elemento 7, puedes ir directamente al ancla 7 sin recorrer todas las estaciones anteriores." },
+      { "type": "h2", "text": "Qué es un ancla" },
+      { "type": "p", "text": "Un ancla es una asociación permanente entre un número y una imagen. La imagen debe ser concreta, fácil de visualizar y distinta de las demás. Primero se memoriza la lista de anclas; después se engancha el material nuevo a esas mismas imágenes." },
+      { "type": "h2", "text": "Cuatro formas habituales de crearlas" },
+      { "type": "ul", "items": [
+        "**Rima:** uno puede asociarse con una cuna, dos con una luz, según las palabras que te resulten naturales en tu idioma.",
+        "**Forma:** 1 como una vela, 2 como un cisne y 8 como un muñeco de nieve.",
+        "**Significado numérico:** 5 como una mano con cinco dedos y 8 como un pulpo con ocho brazos.",
+        "**Sistema mayor:** usa la correspondencia entre dígitos y consonantes para crear una palabra fija para cada número."
+      ] },
+      { "type": "p", "text": "Puedes mezclar métodos para las primeras diez anclas, pero no las cambies cuando ya sean tu referencia. Para llegar al 1–100, una regla fija como el sistema mayor suele escalar mejor que inventar rimas distintas." },
+      { "type": "h2", "text": "Un ejemplo de anclas del 1 al 10" },
+      { "type": "p", "text": "Son solo ejemplos, no un estándar obligatorio. Si una imagen no aparece rápido en tu mente, cámbiala por otra y mantén estable tu lista personal." },
+      { "type": "table", "headers": ["Número", "Ancla de ejemplo", "Asociación"], "rows": [
+        ["1", "Vela", "Forma vertical similar al 1"],
+        ["2", "Cisne", "Curva del cuello similar al 2"],
+        ["3", "Trébol de tres hojas", "Tres elementos visibles"],
+        ["4", "Mesa de cuatro patas", "Cuatro patas"],
+        ["5", "Mano abierta", "Cinco dedos"],
+        ["6", "Guitarra", "Seis cuerdas"],
+        ["7", "Arcoíris", "Siete colores en la tradición común"],
+        ["8", "Pulpo", "Ocho brazos"],
+        ["9", "Gato", "Asociación cultural con nueve vidas"],
+        ["10", "Dos manos", "Diez dedos"]
+      ] },
+      { "type": "h2", "text": "Cómo enganchar un elemento nuevo" },
+      { "type": "p", "text": "Imagina que quieres recordar los tres primeros elementos de la compra: **leche, pan y manzanas**, usando estas anclas. Combina cada elemento con su ancla mediante acción:" },
+      { "type": "ol", "items": [
+        "1–vela: la vela derrama leche en lugar de cera.",
+        "2–cisne: el cisne lleva una barra de pan bajo el ala.",
+        "3–trébol: las manzanas crecen entre las tres hojas gigantes."
+      ] },
+      { "type": "p", "text": "Para recuperar el elemento 2, piensa en 2 → cisne → pan. Para recordar toda la lista, recorre las anclas usadas. La interacción extraña facilita la asociación, pero sigue siendo necesario hacer una prueba de recuerdo real." },
+      { "type": "h2", "text": "Cómo ampliar hasta el 1–100" },
+      { "type": "ol", "items": [
+        "Domina primero el 1–10. Busca una respuesta instantánea en ambos sentidos: número a imagen e imagen a número.",
+        "Añade el 11–20 en un bloque separado y repasa el 1–20 mezclado.",
+        "Continúa en grupos de diez, sin intentar memorizar los 100 de una vez.",
+        "Usa el sistema mayor u otra regla fija para los números siguientes y evita imágenes duplicadas.",
+        "Practica al revés y al azar: 7, 42, 19, 83. Recitar siempre en orden puede ocultar anclas débiles.",
+        "Después de un intervalo, recupera tanto el ancla como un elemento de ejemplo asociado."
+      ] },
+      { "type": "h2", "text": "Anclas frente a palacio de memoria" },
+      { "type": "table", "headers": ["Caso", "Mejor opción"], "rows": [
+        ["Recordar el orden exacto de una lista larga", "Palacio de memoria o historia secuencial con anclas"],
+        ["Saltar directamente al elemento 7 o 23", "Lista de anclas numéricas"],
+        ["Recordar un grupo corto de hechos numerados", "Anclas del 1–10 o 1–20"],
+        ["Guardar varias listas que pueden confundirse", "Palacios distintos o variantes con contexto"]
+      ] },
+      { "type": "callout", "text": "Reutilizar las mismas anclas para muchas listas puede crear interferencia. Si dos listas deben mantenerse separadas al mismo tiempo, usa rutas de palacio distintas o añade una clave de contexto clara." },
+      { "type": "h2", "text": "Problemas frecuentes" },
+      { "type": "ul", "items": [
+        "Dos anclas se parecen demasiado y el número equivocado activa la imagen incorrecta.",
+        "La lista solo se recuerda en orden y no se puede consultar un número al azar.",
+        "El elemento nuevo aparece junto al ancla, pero no interactúa con ella.",
+        "Se cambian las imágenes con frecuencia y nunca se vuelven automáticas.",
+        "Se presentan las 100 anclas antes de dominar las primeras 20."
+      ] },
+      { "type": "p", "text": "Para generar palabras ancla permanentes con una regla escalable, aprende el [sistema mayor](guide:major-system). Para más métodos con cadenas de dígitos y fechas, consulta [cómo memorizar números](guide:how-to-memorize-numbers)." }
+    ],
+    "faqs": [
+      { "q": "¿Necesito las 100 anclas numéricas?", "a": "No. Una lista estable del 1–10 o 1–20 basta para muchos usos cotidianos y de estudio. Amplía hasta el 1–100 solo si necesitas listas numeradas largas con frecuencia o entrenas memoria competitiva." },
+      { "q": "¿Puedo crear mis propias imágenes?", "a": "Sí, y normalmente conviene hacerlo. Las rimas, formas y asociaciones cambian según el idioma y la experiencia personal. La mejor ancla es la que puedes visualizar al instante y mantener fija." },
+      { "q": "¿En qué se diferencia una lista de anclas de un palacio?", "a": "La lista de anclas conecta cada elemento con una imagen numerada y facilita la consulta directa por número. El palacio conecta elementos con lugares de una ruta y suele funcionar mejor para secuencias largas." }
+    ]
+  }
+}

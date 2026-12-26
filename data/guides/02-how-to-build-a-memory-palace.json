@@ -1,0 +1,140 @@
+{
+  "slug": "how-to-build-a-memory-palace",
+  "order": 2,
+  "cluster": "palace",
+  "updated": "2026-12-27",
+  "tool": "palace-planner",
+  "related": ["what-is-a-memory-palace", "memory-palace-examples", "memory-palace-for-studying"],
+  "en": {
+    "title": "How to Build a Memory Palace: 7 Steps for Beginners | Loci Lab",
+    "description": "Build your first memory palace from a route you already know. Choose reliable stations, create vivid images and rehearse the route with a simple test.",
+    "h1": "How to build a memory palace: a beginner’s walkthrough",
+    "lede": "The easiest first palace is not an imaginary castle. Use a small real route you can walk without thinking, then add one clear image to each station.",
+    "body": [
+      { "type": "p", "text": "A good palace should be easy to navigate before you put any information in it. Spend a few minutes on the route itself; this prevents most beginner frustration." },
+      { "type": "h2", "text": "1. Choose a route you know automatically" },
+      { "type": "p", "text": "Your home, a short commute or a familiar corridor all work. For a first attempt, choose **5–10 stations** in one coherent space. Avoid a route that jumps between cities or depends on directions you often forget." },
+      { "type": "h2", "text": "2. Fix the direction and order" },
+      { "type": "p", "text": "Decide whether you move from the entrance inward or from the first room to the last. Always use the same direction. If you reverse the route during recall, the sequence may become harder to reconstruct." },
+      { "type": "h2", "text": "3. Select distinct stations" },
+      { "type": "p", "text": "A station should be a specific place where an image can interact with the environment: a doormat, coat hook, sink, chair or window. Avoid similar stations such as “wall” repeated five times. Distinct objects make better retrieval cues." },
+      { "type": "table", "headers": ["Weak station", "Better station"], "rows": [
+        ["Bedroom wall", "The pillow on the bed"],
+        ["Kitchen", "The kitchen sink"],
+        ["Hallway", "The front-door lock"],
+        ["Sofa area", "The left sofa cushion"]
+      ] },
+      { "type": "h2", "text": "4. Convert each item into one image" },
+      { "type": "p", "text": "Concrete words can often be pictured directly. Abstract words need a substitute image or a small scene. For example, “supply” might become a delivery box, while “freedom” might become an open gate. Keep one consistent encoding for repeated abstract terms." },
+      { "type": "h2", "text": "5. Place the images with action" },
+      { "type": "p", "text": "Make each image interact with its station. Milk might pour across the doormat; a loaf of bread might burst from the sofa cushion. Add motion, size or sound only where it makes the image easier to distinguish. Do not spend more time decorating the scene than encoding the item." },
+      { "type": "h2", "text": "6. Recall the route once immediately" },
+      { "type": "p", "text": "Walk through the palace mentally from start to finish. At each station, try to retrieve the image before “seeing” it again. If a station is blank, check whether the location is too similar to another or the image was too vague. Repair that station rather than repeating the whole list indefinitely." },
+      { "type": "h2", "text": "7. Test again after a delay" },
+      { "type": "p", "text": "Repeat the route later the same day and then on subsequent days. Each successful retrieval strengthens the route and the item association. Combine this with [spaced repetition](guide:spaced-repetition) when the material must stay available for an exam or long-term project." },
+      { "type": "callout", "text": "First-palace exercise: use five stations at home and remember a five-item shopping list. Close your eyes, walk the route, write down what you retrieve, then check the list. One retrieval test is more useful than passive re-reading." },
+      { "type": "h2", "text": "Common mistakes to avoid" },
+      { "type": "ul", "items": [
+        "Starting with 100 stations before the first 10 are reliable.",
+        "Using duplicate locations, such as several identical chairs in different rooms, without distinct context.",
+        "Placing multiple unrelated ideas at one station and hoping to unpack them later.",
+        "Making images so complicated that the original word disappears.",
+        "Only admiring the imagined scenes instead of testing recall."
+      ] },
+      { "type": "p", "text": "Once your route works, use the [memory palace planner](tool:palace-planner) to estimate how many stations and rooms a larger list needs. For concrete encoding ideas, see these [memory palace examples](guide:memory-palace-examples)." }
+    ],
+    "faqs": [
+      { "q": "How many stations should a beginner use?", "a": "Start with 5–10 stations in a single familiar route. Add more only after you can recall the route and its images without hesitation." },
+      { "q": "Can I build a palace for a completely imaginary building?", "a": "Yes, but a real and familiar place is usually easier for beginners. Imaginary spaces require you to memorize the layout as well as the new material." },
+      { "q": "What if I forget a station?", "a": "Check whether the route order is clear and whether nearby stations are too similar. Make the missing location more distinctive or merge redundant stations, then test the route again." }
+    ]
+  },
+  "zh": {
+    "title": "如何搭建记忆宫殿？新手 7 步教程 | Loci Lab",
+    "description": "用熟悉路线搭建第一座记忆宫殿：选择可靠站点、生成清晰图像、按顺序放置，并通过回忆测试和间隔复习巩固。",
+    "h1": "如何搭建记忆宫殿？新手分步教程",
+    "lede": "第一座宫殿不必是想象中的城堡。选一条可以不假思索走完的真实小路线，给每个站点放一个清晰画面即可。",
+    "body": [
+      { "type": "p", "text": "在放入任何信息之前，宫殿本身应该足够容易导航。先花几分钟熟悉路线，能避免大多数新手挫败感。" },
+      { "type": "h2", "text": "1. 选择一条已经自动化的路线" },
+      { "type": "p", "text": "自己的家、一小段通勤路或熟悉的走廊都可以。第一次建议在一个连贯空间里选择 **5–10 个站点**，不要选择需要在多个城市间跳跃、或你经常迷路的路线。" },
+      { "type": "h2", "text": "2. 固定方向和顺序" },
+      { "type": "p", "text": "确定是从门口向里走，还是从第一个房间走到最后一个。每次都使用同一方向。如果回忆时随意反向，顺序可能更难重建。" },
+      { "type": "h2", "text": "3. 选择彼此不同的站点" },
+      { "type": "p", "text": "站点应是可以与画面互动的具体位置，例如门垫、挂钩、水槽、椅子或窗户。不要连续使用五次“墙面”。不同的物体会提供更清晰的提取线索。" },
+      { "type": "table", "headers": ["较弱的站点", "更好的站点"], "rows": [
+        ["卧室墙面", "床上的枕头"],
+        ["厨房", "厨房水槽"],
+        ["走廊", "门锁"],
+        ["沙发区域", "左侧沙发垫"]
+      ] },
+      { "type": "h2", "text": "4. 把每条信息转换成一个图像" },
+      { "type": "p", "text": "具体名词通常可以直接想象。抽象词需要替代图像或一个小场景，例如“供应”可以变成快递箱，“自由”可以变成打开的大门。重复出现的抽象术语尽量使用固定编码。" },
+      { "type": "h2", "text": "5. 用动作把图像放到站点上" },
+      { "type": "p", "text": "让图像与位置发生互动：牛奶泼在门垫上，面包从沙发垫里弹出来。动作、大小或声音只要能帮助区分即可，不要把时间都花在装饰场景上。" },
+      { "type": "h2", "text": "6. 立即完整回忆一次" },
+      { "type": "p", "text": "从起点到终点在脑中走一遍。到每个站点时，先尝试提取图像，再“看”它。如果某个站点空白，检查位置是否与其他站点太像，或图像是否太模糊。单独修复这个站点，而不是无限重复整张清单。" },
+      { "type": "h2", "text": "7. 隔一段时间再测试" },
+      { "type": "p", "text": "当天晚些时候、之后几天再走几次。每次成功提取都会加强路线与内容之间的联系。如果材料需要长期应对考试或项目，可以配合[间隔复习](guide:spaced-repetition)。" },
+      { "type": "callout", "text": "第一次练习：用家里的 5 个站点记一张 5 项购物清单。闭眼走完路线，写下记住的内容，再对照清单。一次主动提取比反复阅读更有价值。" },
+      { "type": "h2", "text": "常见错误" },
+      { "type": "ul", "items": [
+        "前 10 个站点还没用熟，就直接追求 100 个站点。",
+        "使用重复位置，例如不同房间里几乎一样的椅子，却没有额外背景区分。",
+        "在一个站点塞入多个互不相关的想法，之后难以拆解。",
+        "把画面编得过于复杂，反而丢失原始词义。",
+        "只在脑中“欣赏场景”，却不做回忆测试。"
+      ] },
+      { "type": "p", "text": "路线稳定后，可以用[记忆宫殿规划器](tool:palace-planner)估算较大清单需要多少站点和房间。具体编码方式可继续看这些[记忆宫殿例子](guide:memory-palace-examples)。" }
+    ],
+    "faqs": [
+      { "q": "新手应该用多少个站点？", "a": "先在一条熟悉路线中使用 5–10 个站点。等你能毫不犹豫地回忆路线和图像后，再继续增加。" },
+      { "q": "可以用完全虚构的建筑建宫殿吗？", "a": "可以，但真实熟悉的地点通常更适合新手。虚构空间还需要额外记布局，会同时增加记忆负担。" },
+      { "q": "如果想不起某个站点怎么办？", "a": "检查路线顺序是否清楚、相邻站点是否过于相似。可以把缺失位置改得更有辨识度，或合并重复站点，然后重新测试整条路线。" }
+    ]
+  },
+  "es": {
+    "title": "Cómo construir un palacio de memoria: 7 pasos | Loci Lab",
+    "description": "Crea tu primer palacio de memoria con una ruta conocida: elige estaciones claras, codifica imágenes vívidas y practica el recuerdo con pruebas.",
+    "h1": "Cómo construir un palacio de memoria: guía para principiantes",
+    "lede": "El primer palacio no necesita ser un castillo imaginario. Usa una ruta real y pequeña que puedas recorrer sin pensar y coloca una imagen clara en cada estación.",
+    "body": [
+      { "type": "p", "text": "Antes de guardar información, el palacio debe ser fácil de recorrer. Dedica unos minutos a la ruta; así evitarás muchas frustraciones iniciales." },
+      { "type": "h2", "text": "1. Elige una ruta que conozcas automáticamente" },
+      { "type": "p", "text": "Tu casa, un trayecto corto o un pasillo familiar funcionan bien. Para el primer intento, elige **5–10 estaciones** en un espacio coherente. Evita una ruta que salte entre ciudades o dependa de direcciones que sueles olvidar." },
+      { "type": "h2", "text": "2. Fija la dirección y el orden" },
+      { "type": "p", "text": "Decide si avanzas desde la entrada hacia dentro o desde la primera habitación hasta la última. Usa siempre la misma dirección. Si inviertes la ruta durante el recuerdo, puede costar más reconstruir la secuencia." },
+      { "type": "h2", "text": "3. Selecciona estaciones distintas" },
+      { "type": "p", "text": "Cada estación debe ser un lugar específico donde una imagen pueda interactuar con el entorno: un felpudo, un perchero, el fregadero, una silla o una ventana. Evita repetir “pared” cinco veces. Los objetos distintos ofrecen mejores claves de recuperación." },
+      { "type": "table", "headers": ["Estación débil", "Mejor estación"], "rows": [
+        ["Pared del dormitorio", "La almohada de la cama"],
+        ["Cocina", "El fregadero"],
+        ["Pasillo", "La cerradura de la puerta"],
+        ["Zona del sofá", "El cojín izquierdo"]
+      ] },
+      { "type": "h2", "text": "4. Convierte cada elemento en una imagen" },
+      { "type": "p", "text": "Las palabras concretas suelen poder imaginarse directamente. Las abstractas necesitan una imagen sustituta o una pequeña escena: “suministro” puede ser una caja de reparto y “libertad”, una verja abierta. Mantén una codificación coherente para los términos abstractos repetidos." },
+      { "type": "h2", "text": "5. Coloca las imágenes con acción" },
+      { "type": "p", "text": "Haz que cada imagen interactúe con su estación. La leche puede derramarse sobre el felpudo; el pan puede saltar del cojín. Añade movimiento, tamaño o sonido solo cuando ayude a distinguir la imagen. No dediques más tiempo a decorar la escena que a codificar el elemento." },
+      { "type": "h2", "text": "6. Recuerda la ruta una vez de inmediato" },
+      { "type": "p", "text": "Recorre el palacio mentalmente de principio a fin. En cada estación, intenta recuperar la imagen antes de “verla”. Si una estación aparece en blanco, comprueba si el lugar se parece demasiado a otro o si la imagen era vaga. Repara esa estación en lugar de repetir toda la lista indefinidamente." },
+      { "type": "h2", "text": "7. Haz otra prueba después de un intervalo" },
+      { "type": "p", "text": "Repite la ruta más tarde ese mismo día y en los días siguientes. Cada recuperación correcta refuerza la ruta y la asociación. Combina este método con la [repetición espaciada](guide:spaced-repetition) cuando el material deba mantenerse disponible para un examen o un proyecto largo." },
+      { "type": "callout", "text": "Ejercicio para el primer palacio: usa cinco estaciones de tu casa y recuerda una lista de compra de cinco elementos. Cierra los ojos, recorre la ruta, escribe lo recuperado y compruébalo. Una prueba de recuerdo vale más que releer pasivamente." },
+      { "type": "h2", "text": "Errores frecuentes" },
+      { "type": "ul", "items": [
+        "Empezar con 100 estaciones antes de dominar las primeras 10.",
+        "Usar lugares duplicados, como varias sillas idénticas en habitaciones distintas, sin contexto adicional.",
+        "Colocar varias ideas no relacionadas en una sola estación.",
+        "Crear imágenes tan complejas que se pierde la palabra original.",
+        "Limitarse a imaginar escenas sin comprobar el recuerdo."
+      ] },
+      { "type": "p", "text": "Cuando la ruta funcione, usa el [planificador de palacios](tool:palace-planner) para estimar cuántas estaciones y salas necesita una lista mayor. Para ver codificaciones concretas, consulta estos [ejemplos de palacio de memoria](guide:memory-palace-examples)." }
+    ],
+    "faqs": [
+      { "q": "¿Cuántas estaciones debe usar un principiante?", "a": "Empieza con 5–10 estaciones en una ruta conocida. Amplía el número cuando puedas recordar la ruta y sus imágenes sin dudar." },
+      { "q": "¿Se puede crear un palacio en un edificio totalmente imaginario?", "a": "Sí, pero un lugar real y familiar suele ser más fácil para empezar. Los espacios imaginarios exigen memorizar también la distribución." },
+      { "q": "¿Qué hago si olvido una estación?", "a": "Comprueba si el orden de la ruta está claro y si hay estaciones demasiado parecidas. Haz más distintiva la ubicación perdida o combina estaciones redundantes y vuelve a probar la ruta." }
+    ]
+  }
+}

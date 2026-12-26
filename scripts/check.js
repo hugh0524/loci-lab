@@ -15,6 +15,9 @@ const DIST = path.join(ROOT, "dist");
 
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site.json"), "utf8"));
 const tools = JSON.parse(fs.readFileSync(path.join(ROOT, "data/tools.json"), "utf8"));
+const guides = fs.readdirSync(path.join(ROOT, "data/guides"))
+  .filter((name) => name.endsWith(".json"))
+  .map((name) => JSON.parse(fs.readFileSync(path.join(ROOT, "data/guides", name), "utf8")));
 
 const LANGS = site.languages;
 const DEFAULT = site.defaultLang;
@@ -23,7 +26,8 @@ const ORIGIN = site.origin.replace(/\/$/, "");
 const PAGES = [
   { out: "index.html", url: "/" },
   { out: "privacy.html", url: "/privacy" },
-  ...tools.map((t) => ({ out: t.file, url: t.url }))
+  ...tools.map((t) => ({ out: t.file, url: t.url })),
+  ...guides.map((guide) => ({ out: `guides/${guide.slug}.html`, url: `/guides/${guide.slug}` }))
 ];
 
 const errors = [];
@@ -75,6 +79,10 @@ for (const f of htmls) {
   if (html.includes("{{")) {
     const m = html.match(/\{\{[^}]*\}\}/);
     fail(`未替换的占位符：${rel} 中残留 ${m ? m[0] : "{{"}`);
+  }
+
+  if (/[ \t]+$/m.test(html)) {
+    fail(`${rel} 存在行尾空白`);
   }
 
   const h1 = (html.match(/<h1[\s>]/g) || []).length;
@@ -152,6 +160,10 @@ for (const lang of LANGS) {
   if (soon !== planned.length) {
     fail(`${path.relative(ROOT, f)} 的路线图卡片数应为 ${planned.length}（planned.json 条目数），实际 ${soon}`);
   }
+  const guideCards = (html.match(/class="card guide-card"/g) || []).length;
+  if (guideCards !== guides.length) {
+    fail(`${path.relative(ROOT, f)} 的指南卡片数应为 ${guides.length}（data/guides 条目数），实际 ${guideCards}`);
+  }
 }
 
 /* ---------- 7. 每个工具页要有 WebApplication 结构化数据 ---------- */
@@ -162,6 +174,29 @@ for (const tool of tools) {
     const html = fs.readFileSync(f, "utf8");
     if (!html.includes('"@type": "WebApplication"')) {
       fail(`${path.relative(ROOT, f)} 缺少 WebApplication JSON-LD`);
+    }
+  }
+}
+
+/* ---------- 7b. 每篇指南要有 Article / FAQ 结构化数据 ---------- */
+for (const guide of guides) {
+  for (const lang of LANGS) {
+    const f = outFile(lang, `guides/${guide.slug}.html`);
+    if (!fs.existsSync(f)) continue;
+    const html = fs.readFileSync(f, "utf8");
+    const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map((match) => {
+        try { return JSON.parse(match[1]); } catch { return null; }
+      })
+      .filter(Boolean);
+    if (!schemas.some((schema) => schema["@type"] === "Article")) {
+      fail(`${path.relative(ROOT, f)} 缺少 Article JSON-LD`);
+    }
+    if (!schemas.some((schema) => schema["@type"] === "FAQPage")) {
+      fail(`${path.relative(ROOT, f)} 缺少 FAQPage JSON-LD`);
+    }
+    if (!html.includes(`<time datetime="${guide.updated}">`)) {
+      fail(`${path.relative(ROOT, f)} 缺少更新日期或日期与 data/guides 不一致`);
     }
   }
 }
@@ -202,6 +237,12 @@ if (fs.existsSync(readmePath)) {
     fail('README.md 缺少「当前工具数：N」一行，check 无法核对计数');
   } else if (Number(m[1]) !== tools.length) {
     fail(`README.md 的「当前工具数：${m[1]}」应为「当前工具数：${tools.length}」`);
+  }
+  const guideCount = readme.match(/当前指南数：(\d+)/);
+  if (!guideCount) {
+    fail('README.md 缺少「当前指南数：N」一行，check 无法核对计数');
+  } else if (Number(guideCount[1]) !== guides.length) {
+    fail(`README.md 的「当前指南数：${guideCount[1]}」应为「当前指南数：${guides.length}」`);
   }
 }
 

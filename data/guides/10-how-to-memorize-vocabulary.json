@@ -1,0 +1,190 @@
+{
+  "slug": "how-to-memorize-vocabulary",
+  "order": 10,
+  "cluster": "language",
+  "updated": "2026-12-27",
+  "related": ["active-recall", "spaced-repetition", "memory-palace-for-studying"],
+  "en": {
+    "title": "How to Memorize Vocabulary Without Forgetting How to Use It | Loci Lab",
+    "description": "Build vocabulary that stays usable: combine retrieval, spaced review, context, collocations and selective mnemonic images without relying on translation lists alone.",
+    "h1": "How to memorize vocabulary and actually use it",
+    "lede": "Knowing a native-language translation is only one part of word knowledge. Durable vocabulary also includes pronunciation, common word partners, context and the ability to produce the word when speaking or writing.",
+    "body": [
+      { "type": "p", "text": "A long bilingual list can create recognition without giving you a word you can use. A better workflow is to learn a small set of words in context, retrieve both meaning and form, and return to them over time." },
+      { "type": "h2", "text": "Decide what “knowing a word” means" },
+      { "type": "ul", "items": [
+        "**Form:** spelling and, when relevant, pronunciation.",
+        "**Meaning:** the core sense and important nuances.",
+        "**Use:** common collocations, grammar patterns and register.",
+        "**Context:** situations where the word naturally appears.",
+        "**Production:** ability to recall and use it in your own sentence."
+      ] },
+      { "type": "p", "text": "You do not need every detail for every word. High-frequency words deserve deeper knowledge; rare words may only require recognition unless you need them for a specific subject." },
+      { "type": "h2", "text": "1. Start with a meaningful sentence" },
+      { "type": "p", "text": "Instead of copying `reluctant = 不情愿的`, start with a sentence such as “She was reluctant to leave the warm room.” Notice who is reluctant, what they are reluctant to do and the pattern `reluctant to + verb`. That gives you more retrieval cues than an isolated translation." },
+      { "type": "h2", "text": "2. Encode difficult words with a short image" },
+      { "type": "p", "text": "If a word will not stick, add a concrete scene connected to its meaning or sound. For **reluctant**, you might picture someone physically pulling back from an open door. For a sound-based keyword, choose a word or syllable that resembles the target and then link it to the meaning in one clear interaction." },
+      { "type": "p", "text": "Use mnemonic images selectively. They are useful for stubborn words, but every image should eventually lead back to the correct pronunciation, meaning and usage—not just a vague story." },
+      { "type": "h2", "text": "3. Test direction in both ways" },
+      { "type": "table", "headers": ["Prompt", "What it trains", "Example"], "rows": [
+        ["Target word", "Meaning and recognition", "What does reluctant mean, and what follows it?"],
+        ["Meaning plus context", "Form and production", "What word means “unwilling” and fits “___ to leave”?"],
+        ["Native-language prompt", "Translation and retrieval", "Say the target word and use it in a sentence."],
+        ["Sentence with a gap", "Collocation and grammar", "She was reluctant ___ leave."]
+      ] },
+      { "type": "p", "text": "If your goal is speaking, include aloud retrieval. If your goal is writing, produce a full sentence rather than only naming the translation." },
+      { "type": "h2", "text": "4. Keep collocations with the word" },
+      { "type": "p", "text": "A collocation is a natural word partnership: **reluctant to agree**, **reluctant to admit**, **a reluctant smile**. Learning one or two partners helps you choose the word correctly and makes it easier to retrieve in real sentences." },
+      { "type": "h2", "text": "5. Space reviews and change the context" },
+      { "type": "p", "text": "Review each word after a short delay, then at increasing intervals. Do not use exactly the same example every time: read a new sentence, hear it in a video or write your own. Varied contexts make the word more flexible, while [spaced repetition](guide:spaced-repetition) prevents the review from becoming same-day cramming." },
+      { "type": "ol", "items": [
+        "Day 0: learn the word in one clear sentence and create a personal example.",
+        "Day 1: retrieve meaning, form and one collocation without notes.",
+        "Day 3: encounter or use the word in a new context.",
+        "Day 7: produce your own sentence and correct grammar or word choice.",
+        "Later: extend the interval when retrieval is accurate; bring difficult words back sooner."
+      ] },
+      { "type": "h2", "text": "A simple card format" },
+      { "type": "p", "text": "Front: the target word plus a gapped sentence. Back: the meaning, pronunciation if needed, one collocation and the full example. For production practice, add a second card that gives the meaning and asks you to produce the word. Keep cards short enough to review quickly." },
+      { "type": "callout", "text": "Do not create a card for every word you meet. Prioritize high-frequency words, words relevant to your goals and words you have failed to retrieve more than once." },
+      { "type": "h2", "text": "Can a memory palace hold vocabulary?" },
+      { "type": "p", "text": "Yes. Place one vivid word-image at each station and use the route to recall a ordered set. This can help with a themed word list or exam vocabulary. After the route, use the words in new sentences and retrieval questions; otherwise you may remember the images without gaining fluent use. The [study palace workflow](guide:memory-palace-for-studying) explains how to combine ordered cues with fuller answers." },
+      { "type": "h2", "text": "Common mistakes" },
+      { "type": "ul", "items": [
+        "Learning only native-language equivalents with no pronunciation or context.",
+        "Reviewing by recognizing cards instead of producing the word.",
+        "Adding dozens of new words daily while old cards pile up.",
+        "Using a mnemonic story so complicated that the target word itself is lost.",
+        "Never using the words in speaking or writing."
+      ] },
+      { "type": "p", "text": "The most reliable system is simple: meaningful input, active retrieval, feedback and spaced review. Use [active recall](guide:active-recall) during each session and let the schedule adapt to words you repeatedly confuse." }
+    ],
+    "faqs": [
+      { "q": "How many vocabulary words should I learn per day?", "a": "There is no universal number. Choose a new-word load that leaves time for review and sentence use. If old words are piling up or retrieval is often inaccurate, reduce new words rather than increasing the daily backlog." },
+      { "q": "Are mnemonics good for language vocabulary?", "a": "They can be useful for difficult or abstract words, especially when a sound or meaning association creates a clear image. They should supplement context, pronunciation and retrieval practice rather than replace them." },
+      { "q": "Is it better to learn words in lists or sentences?", "a": "Sentences and meaningful contexts usually provide better cues for use, while short lists can help with initial exposure or an ordered set. Combine both: learn a word in context, then retrieve it through varied prompts." }
+    ]
+  },
+  "zh": {
+    "title": "如何背单词不容易忘，还会用？ | Loci Lab",
+    "description": "让词汇真正可用：用语境、搭配、主动回忆和间隔复习记住词义、发音与用法，而不是只背中英对照列表。",
+    "h1": "如何背单词，才能真正记住并会用？",
+    "lede": "记住母语译文只是词汇学习的一部分。真正稳定的词汇能力还包括发音、常见搭配、语境，以及在口语或写作中主动提取。",
+    "body": [
+      { "type": "p", "text": "长长一张双语单词表可能让你“看着认识”，却无法在表达时调用。更有效的流程是：先在语境中学少量词，同时提取意义和词形，再在不同时间反复见面。" },
+      { "type": "h2", "text": "先明确“认识一个词”包括什么" },
+      { "type": "ul", "items": [
+        "**词形**：拼写，以及需要时的发音。",
+        "**意义**：核心含义和重要差别。",
+        "**用法**：常见搭配、语法结构和语体。",
+        "**语境**：这个词通常出现在什么场景。",
+        "**产出**：能在自己的句子中主动想起并使用。"
+      ] },
+      { "type": "p", "text": "不是每个词都需要掌握全部细节。高频词值得学得更深；冷僻词如果只是阅读需要，可能先做到认识即可。" },
+      { "type": "h2", "text": "1. 从一个有意义的句子开始" },
+      { "type": "p", "text": "不要只抄 `reluctant = 不情愿的`，可以先看句子：“She was reluctant to leave the warm room.” 观察谁不情愿、不情愿做什么，以及 `reluctant to + 动词` 的结构。这比孤立译文提供更多提取线索。" },
+      { "type": "h2", "text": "2. 给顽固单词加一个简短图像" },
+      { "type": "p", "text": "如果某个词总是记不住，可以给它加一个与意义或发音相连的具体场景。记 **reluctant** 时，可以想象一个人身体向后躲、不愿打开门。使用谐音关键词时，选择与目标词发音相近的词或音节，再用一个清晰动作把它和词义连起来。" },
+      { "type": "p", "text": "图像编码要有选择地使用。它适合难词，但每个图像最终都应能回到正确的发音、词义和用法，而不是只留下一个模糊故事。" },
+      { "type": "h2", "text": "3. 练习两个方向的提取" },
+      { "type": "table", "headers": ["提示", "训练内容", "示例"], "rows": [
+        ["目标词", "词义和识别", "reluctant 是什么意思？后面常接什么？"],
+        ["词义加语境", "词形和产出", "哪个词表示“不情愿的”，并能填入 “___ to leave”？"],
+        ["母语提示", "翻译和提取", "说出目标词，并用它造一个句子。"],
+        ["挖空句子", "搭配和语法", "She was reluctant ___ leave."]
+      ] },
+      { "type": "p", "text": "如果目标是口语，就要加入开口提取；如果目标是写作，就应写出完整句子，而不只是说出中文意思。" },
+      { "type": "h2", "text": "4. 把常见搭配一起记" },
+      { "type": "p", "text": "搭配是自然的词语组合，例如 **reluctant to agree**、**reluctant to admit**、**a reluctant smile**。记住一两个搭配，既能帮助正确选词，也能让这个词在真实句子中更容易被提取。" },
+      { "type": "h2", "text": "5. 间隔复习，并更换语境" },
+      { "type": "p", "text": "学完后先短间隔复习，再逐渐拉长。不要每次都用同一个例句：可以在新文章里遇见、在视频里听到，或自己造句。多样语境让词义更灵活，[间隔重复](guide:spaced-repetition)则避免复习变成同一天的临时突击。" },
+      { "type": "ol", "items": [
+        "第 0 天：通过一个清晰例句学习，并造一个与自己有关的句子。",
+        "第 1 天：不看资料，提取词义、词形和一个搭配。",
+        "第 3 天：在新语境中看见、听到或使用这个词。",
+        "第 7 天：自己造句，并纠正语法或选词问题。",
+        "之后：能准确提取就拉长间隔；反复混淆的词提前复习。"
+      ] },
+      { "type": "h2", "text": "一个简单的卡片格式" },
+      { "type": "p", "text": "正面放目标词和一个挖空句子；背面放词义、必要的发音、一个搭配和完整例句。若要练产出，可以再加一张卡：正面给词义和语境，要求说出目标词。卡片保持简短，才能控制复习成本。" },
+      { "type": "callout", "text": "不要给遇到的每个词都建卡。优先高频词、与当前目标相关的词，以及多次提取失败的词。" },
+      { "type": "h2", "text": "可以用记忆宫殿背单词吗？" },
+      { "type": "p", "text": "可以。把一个鲜明的词义或发音图像放在每个站点，用路线回忆一组主题词汇或考试词表。走完路线后，还要在新句子和问题中使用这些词，否则可能记得图像，却没有形成流利运用。[学习宫殿流程](guide:memory-palace-for-studying)说明了如何把顺序线索与完整答案结合。" },
+      { "type": "h2", "text": "常见错误" },
+      { "type": "ul", "items": [
+        "只记母语对应词，不学发音和语境。",
+        "复习时只认卡，不主动产出单词。",
+        "每天加入大量新词，旧词复习却不断堆积。",
+        "联想故事过于复杂，最后连目标词本身都想不起来。",
+        "从不在口语或写作中使用这些词。"
+      ] },
+      { "type": "p", "text": "最可靠的系统往往很简单：有意义的输入、主动提取、及时反馈和间隔复习。每次学习都使用[主动回忆](guide:active-recall)，并根据反复混淆的词调整复习频率。" }
+    ],
+    "faqs": [
+      { "q": "每天背多少个单词合适？", "a": "没有统一数量。新词量应给复习和造句留出时间。如果旧词不断堆积，或回忆错误很多，应减少新词，而不是继续增加每日欠账。" },
+      { "q": "记忆术对背单词有帮助吗？", "a": "对难记或抽象的词可能有帮助，尤其是发音或意义能形成清晰图像时。但它应补充语境、发音和提取练习，而不是替代这些环节。" },
+      { "q": "背单词应该用词表还是例句？", "a": "例句和有意义的语境通常更有利于实际使用，短词表则适合初次接触或组织有顺序的一组词。可以两者结合：在语境中学，再用不同提示主动提取。" }
+    ]
+  },
+  "es": {
+    "title": "Cómo memorizar vocabulario y no olvidar cómo usarlo | Loci Lab",
+    "description": "Aprende vocabulario que puedas usar: recuperación activa, repaso espaciado, contexto, colocaciones e imágenes mnemotécnicas selectivas.",
+    "h1": "Cómo memorizar vocabulario y utilizarlo de verdad",
+    "lede": "Conocer la traducción es solo una parte. El vocabulario duradero también incluye pronunciación, combinaciones frecuentes, contexto y capacidad de producir la palabra al hablar o escribir.",
+    "body": [
+      { "type": "p", "text": "Una lista bilingüe larga puede generar reconocimiento sin darte una palabra utilizable. Un flujo mejor consiste en aprender pocas palabras en contexto, recuperar significado y forma, y volver a ellas con el tiempo." },
+      { "type": "h2", "text": "Qué significa “conocer una palabra”" },
+      { "type": "ul", "items": [
+        "**Forma:** ortografía y, cuando importe, pronunciación.",
+        "**Significado:** sentido central y matices importantes.",
+        "**Uso:** colocaciones, estructuras gramaticales y registro frecuentes.",
+        "**Contexto:** situaciones donde aparece de forma natural.",
+        "**Producción:** capacidad de recordarla y usarla en una frase propia."
+      ] },
+      { "type": "p", "text": "No necesitas todos los detalles de cada palabra. Las palabras muy frecuentes merecen un conocimiento más profundo; las raras pueden bastar con reconocimiento si no las necesitas para un tema concreto." },
+      { "type": "h2", "text": "1. Empieza con una frase significativa" },
+      { "type": "p", "text": "En lugar de copiar `reluctant = reacio`, empieza con una frase como “She was reluctant to leave the warm room.” Observa quién se muestra reacio, a qué y la estructura `reluctant to + verbo`. Tendrás más claves de recuperación que con una traducción aislada." },
+      { "type": "h2", "text": "2. Codifica las palabras difíciles con una imagen breve" },
+      { "type": "p", "text": "Si una palabra se resiste, añade una escena concreta conectada con su significado o sonido. Para **reluctant**, puedes imaginar a una persona que retrocede ante una puerta abierta. Con una palabra clave por sonido, elige una palabra o sílaba parecida y únela al significado mediante una interacción clara." },
+      { "type": "p", "text": "Usa las imágenes de forma selectiva. Sirven para palabras obstinadas, pero cada imagen debe llevar de vuelta a la pronunciación, el significado y el uso correctos, no solo a una historia vaga." },
+      { "type": "h2", "text": "3. Practica la recuperación en ambas direcciones" },
+      { "type": "table", "headers": ["Pista", "Qué entrena", "Ejemplo"], "rows": [
+        ["Palabra objetivo", "Significado y reconocimiento", "¿Qué significa reluctant y qué construcción lo acompaña?"],
+        ["Significado y contexto", "Forma y producción", "¿Qué palabra significa “reacio” y encaja en “___ to leave”?"],
+        ["Pista en español", "Traducción y recuperación", "Di la palabra objetivo y úsala en una frase."],
+        ["Frase con hueco", "Colocación y gramática", "She was reluctant ___ leave."]
+      ] },
+      { "type": "p", "text": "Si tu objetivo es hablar, incluye recuperación en voz alta. Si es escribir, produce una frase completa en lugar de limitarte a decir la traducción." },
+      { "type": "h2", "text": "4. Aprende también sus colocaciones" },
+      { "type": "p", "text": "Una colocación es una combinación natural de palabras: **reluctant to agree**, **reluctant to admit**, **a reluctant smile**. Aprender uno o dos compañeros frecuentes te ayuda a elegir bien la palabra y a recuperarla en frases reales." },
+      { "type": "h2", "text": "5. Espacia los repasos y cambia el contexto" },
+      { "type": "p", "text": "Repasa cada palabra después de un intervalo corto y luego con intervalos crecientes. No uses siempre el mismo ejemplo: léela en otra frase, escúchala en un vídeo o escribe la tuya. Los contextos variados hacen que la palabra sea más flexible, mientras que la [repetición espaciada](guide:spaced-repetition) evita convertir el repaso en un atracón del mismo día." },
+      { "type": "ol", "items": [
+        "Día 0: aprende la palabra en una frase clara y crea un ejemplo personal.",
+        "Día 1: recupera significado, forma y una colocación sin notas.",
+        "Día 3: encuentra o usa la palabra en un contexto nuevo.",
+        "Día 7: produce tu propia frase y corrige gramática o elección de palabras.",
+        "Después: amplía el intervalo si la recuperación es precisa; acerca las palabras difíciles."
+      ] },
+      { "type": "h2", "text": "Un formato sencillo de tarjeta" },
+      { "type": "p", "text": "Anverso: la palabra objetivo y una frase con hueco. Reverso: significado, pronunciación si hace falta, una colocación y el ejemplo completo. Para practicar la producción, añade otra tarjeta con el significado y el contexto como pista. Mantén las tarjetas breves para poder repasarlas rápido." },
+      { "type": "callout", "text": "No crees una tarjeta para cada palabra que encuentres. Prioriza las frecuentes, las relevantes para tus objetivos y las que no has logrado recuperar varias veces." },
+      { "type": "h2", "text": "Se puede usar un palacio de memoria para vocabulario?" },
+      { "type": "p", "text": "Sí. Coloca una imagen vívida de cada palabra en una estación y usa la ruta para recordar un conjunto ordenado. Después, emplea las palabras en frases y preguntas nuevas; de lo contrario, puedes recordar las imágenes sin ganar fluidez. El [flujo de estudio con palacio](guide:memory-palace-for-studying) explica cómo combinar claves ordenadas con respuestas más completas." },
+      { "type": "h2", "text": "Errores frecuentes" },
+      { "type": "ul", "items": [
+        "Aprender solo equivalencias en la lengua materna, sin pronunciación ni contexto.",
+        "Repasar reconociendo tarjetas en lugar de producir la palabra.",
+        "Añadir decenas de palabras nuevas cada día mientras se acumulan los repasos.",
+        "Usar una historia mnemotécnica tan compleja que se pierde la palabra objetivo.",
+        "No usar nunca las palabras al hablar o escribir."
+      ] },
+      { "type": "p", "text": "El sistema más fiable es sencillo: entrada significativa, recuperación activa, retroalimentación y repaso espaciado. Usa la [recuperación activa](guide:active-recall) en cada sesión y adapta la frecuencia a las palabras que confundes repetidamente." }
+    ],
+    "faqs": [
+      { "q": "¿Cuántas palabras de vocabulario debo aprender al día?", "a": "No hay un número universal. Elige una carga de palabras nuevas que deje tiempo para repasar y crear frases. Si se acumulan las antiguas o fallas con frecuencia, reduce las nuevas en lugar de aumentar el atraso." },
+      { "q": "¿Los mnemotécnicos ayudan con el vocabulario?", "a": "Pueden ayudar con palabras difíciles o abstractas, sobre todo cuando el sonido o el significado crean una imagen clara. Deben complementar el contexto, la pronunciación y la recuperación, no sustituirlos." },
+      { "q": "¿Es mejor aprender palabras en listas o en frases?", "a": "Las frases y los contextos significativos suelen ofrecer mejores claves para el uso, mientras que las listas cortas ayudan al contacto inicial o a conjuntos ordenados. Combina ambos: aprende en contexto y recupera con pistas variadas." }
+    ]
+  }
+}

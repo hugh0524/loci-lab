@@ -1,0 +1,184 @@
+{
+  "slug": "spaced-repetition",
+  "order": 8,
+  "cluster": "review",
+  "updated": "2026-12-27",
+  "related": ["active-recall", "how-to-memorize-vocabulary", "memory-palace-for-studying"],
+  "en": {
+    "title": "Spaced Repetition: A Simple Review Schedule That Works | Loci Lab",
+    "description": "Learn how spaced repetition works, a practical review schedule to start with, and how to adjust intervals using recall performance rather than guessing.",
+    "h1": "Spaced repetition: review before memory fades",
+    "lede": "Spaced repetition spreads reviews over time instead of repeating material in one long session. The goal is not to see the same page again, but to retrieve it successfully after a delay.",
+    "body": [
+      { "type": "p", "text": "If you study a list once and never return, access to it often becomes slower and less reliable. Reviewing at spaced intervals gives you repeated opportunities to reconstruct the memory, and each successful retrieval can make later recall easier." },
+      { "type": "h2", "text": "What spaced repetition is—and is not" },
+      { "type": "p", "text": "It is a scheduling method, not a specific app or a magical fixed timetable. You can implement it with a calendar, a spreadsheet, paper cards or flashcard software. The essential decision is **when to test each item again**." },
+      { "type": "p", "text": "It also should not be passive rereading. A useful review usually starts with a prompt: a question, a blank page, a target word or a station in a memory palace. Only after attempting retrieval do you check the answer." },
+      { "type": "h2", "text": "A simple starting schedule" },
+      { "type": "p", "text": "For newly learned material, you might start with the intervals below. They are an example, not a universal optimum; adjust them to the difficulty of the material, your exam date and your retrieval results." },
+      { "type": "table", "headers": ["Review", "Example interval after previous review", "What to do"], "rows": [
+        ["1", "About 1 day", "Closed-book retrieval and correction"],
+        ["2", "3 days", "Test mixed topics, not only one section"],
+        ["3", "7 days", "Explain or apply the idea without notes"],
+        ["4", "16 days", "Retrieve again and use it in a question"],
+        ["5", "35 days", "Keep only if the material still matters"]
+      ] },
+      { "type": "p", "text": "For a high-stakes exam soon, compress the schedule to the available days. For material you need for months, use longer intervals. The exact numbers matter less than responding to actual recall." },
+      { "type": "h2", "text": "How to adjust intervals" },
+      { "type": "ul", "items": [
+        "**Easy and accurate:** increase the interval, often by roughly 1.5–2× as a starting heuristic.",
+        "**Slow or uncertain:** use a shorter interval and test the same idea in a different question.",
+        "**Wrong or blank:** relearn the answer, then bring it back soon; do not wait for the next long interval.",
+        "**Recognized but cannot explain:** treat it as weak, because familiarity is not the same as retrieval.",
+        "**Same mistake repeatedly:** rewrite the prompt, reduce its scope or repair the underlying understanding."
+      ] },
+      { "type": "h2", "text": "Build review items that are easy to test" },
+      { "type": "p", "text": "One card or question should target one retrievable unit. “Chapter 4” is too broad; “List the four causes of X and explain two relationships between them” is clearer. For vocabulary, include meaning and use, not only a native-language translation." },
+      { "type": "p", "text": "Keep prompts concise and answers checkable. If an answer has many parts, split it into multiple prompts or use an ordered outline. A [memory palace](guide:what-is-a-memory-palace) can preserve the sequence, while individual questions check the details." },
+      { "type": "h2", "text": "A low-tech weekly system" },
+      { "type": "ol", "items": [
+        "After a study session, write 5–10 retrieval questions on cards or in a list.",
+        "Mark each item with its next review date.",
+        "Each day, test the items due before opening the source material.",
+        "Check answers immediately and mark each as easy, shaky or wrong.",
+        "Move easy items farther out, bring shaky and wrong items closer.",
+        "Once a week, mix subjects and remove duplicate or poorly worded prompts."
+      ] },
+      { "type": "callout", "text": "Do not judge a review by how familiar the answer looks. Judge it by whether you could produce the answer before seeing it." },
+      { "type": "h2", "text": "What the research suggests" },
+      { "type": "p", "text": "Reviews of learning techniques have consistently distinguished practice testing and distributed practice from passive rereading. Dunlosky and colleagues rated practice testing and distributed practice as high-utility techniques in their 2013 review ([DOI](https://doi.org/10.1177/1529100612453266)). Cepeda and colleagues also reviewed the effects of distributed practice across verbal-recall studies ([DOI](https://doi.org/10.1037/0033-2909.132.3.354)). These findings support the general approach, not one exact interval for every learner." },
+      { "type": "h2", "text": "Common failure modes" },
+      { "type": "ul", "items": [
+        "Moving cards forward without actually attempting retrieval.",
+        "Reviewing only easy items because they feel rewarding.",
+        "Keeping intervals identical for every subject and difficulty level.",
+        "Adding hundreds of cards without a realistic daily review limit.",
+        "Using spacing to postpone understanding or problem practice."
+      ] },
+      { "type": "p", "text": "Spaced repetition works best when each review is an active test. Read the [active recall guide](guide:active-recall) for concrete retrieval methods, or apply the schedule to [vocabulary learning](guide:how-to-memorize-vocabulary)." }
+    ],
+    "faqs": [
+      { "q": "What is the best spaced repetition interval?", "a": "There is no single best interval for everyone. A practical start is roughly 1, 3, 7, 16 and 35 days, then shorten intervals for difficult items and lengthen them for items you retrieve accurately." },
+      { "q": "How many reviews do I need?", "a": "Enough to retrieve the material accurately at increasingly long intervals. The number varies with difficulty, prior knowledge and how long you need to retain it. A lapse usually means relearning and scheduling an earlier review." },
+      { "q": "Can I use spaced repetition without an app?", "a": "Yes. Paper cards, a spreadsheet or a calendar are enough. Write each question, record whether recall was easy, shaky or wrong, and set the next date accordingly." }
+    ]
+  },
+  "zh": {
+    "title": "间隔重复怎么做？附简单复习时间表 | Loci Lab",
+    "description": "了解间隔重复的原理、可直接起步的复习间隔，以及如何根据回忆成功率调整，而不是机械套用固定天数。",
+    "h1": "间隔重复：在遗忘之前安排复习",
+    "lede": "间隔重复把复习分散到不同时间，而不是在一次学习中反复看。目标不是重新看见同一页，而是隔一段时间后仍能主动提取。",
+    "body": [
+      { "type": "p", "text": "如果学完一张清单后再也不回顾，提取速度和准确性往往会下降。分散复习提供多次重建记忆的机会，而每次成功提取都可能让之后的回忆更容易。" },
+      { "type": "h2", "text": "间隔重复是什么，不是什么" },
+      { "type": "p", "text": "它是一种安排复习时间的方法，不是某个 App，也不是一张神奇的固定时间表。你可以用日历、表格、纸卡或记忆软件实现。真正重要的决定是：**每项内容什么时候再次测试**。" },
+      { "type": "p", "text": "它也不等于被动重读。有效复习通常先给出问题、白纸、目标词或宫殿站点等提示，尝试提取之后再核对答案。" },
+      { "type": "h2", "text": "一个简单的起步时间表" },
+      { "type": "p", "text": "新学内容可以从下面的间隔开始。它们只是示例，并非所有人的最优解；应根据材料难度、考试日期和实际回忆表现调整。" },
+      { "type": "table", "headers": ["复习", "距上次的示例间隔", "做什么"], "rows": [
+        ["1", "约 1 天", "闭卷提取并纠错"],
+        ["2", "3 天", "混合不同章节，而不只看一节"],
+        ["3", "7 天", "不看资料解释或应用"],
+        ["4", "16 天", "再次提取，并用于回答问题"],
+        ["5", "35 天", "只有仍需长期保留时才继续"]
+      ] },
+      { "type": "p", "text": "如果考试很近，可以把同样的节奏压缩到剩余天数；如果材料需要保留数月，就使用更长间隔。具体数字不如根据真实回忆结果调整重要。" },
+      { "type": "h2", "text": "怎样调整间隔" },
+      { "type": "ul", "items": [
+        "**轻松且准确**：拉长间隔，初期可尝试约 1.5–2 倍。",
+        "**缓慢或不确定**：缩短间隔，并换一个问题考查同一想法。",
+        "**答错或完全空白**：重新学习答案，尽快再次测试，不要等到下一个长间隔。",
+        "**看着眼熟却不会解释**：仍按薄弱处理，因为熟悉不等于能提取。",
+        "**反复犯同一个错**：改写提示、缩小问题范围，或先补上背后的理解。"
+      ] },
+      { "type": "h2", "text": "把复习项设计成可测试的问题" },
+      { "type": "p", "text": "一张卡或一个问题最好只针对一个可提取单元。“第 4 章”范围太大；“列出 X 的四个原因，并解释其中两个关系”就更清楚。词汇复习也应包含意义和用法，而不只是母语翻译。" },
+      { "type": "p", "text": "提示要简洁，答案要能核对。如果答案包含很多点，可以拆成多个问题，或使用有顺序的提纲。[记忆宫殿](guide:what-is-a-memory-palace)负责保存顺序，具体问题负责检查细节。" },
+      { "type": "h2", "text": "不用 App 的每周流程" },
+      { "type": "ol", "items": [
+        "学习结束后，把 5–10 个提取问题写成卡片或清单。",
+        "给每项标上下次复习日期。",
+        "每天先测试到期内容，再打开原始资料。",
+        "立即核对答案，标记为轻松、模糊或错误。",
+        "轻松项推迟，模糊和错误项提前。",
+        "每周混合一次学科，并删除重复或表述不清的问题。"
+      ] },
+      { "type": "callout", "text": "不要用“答案看起来很眼熟”判断复习效果；要看自己在看到答案之前能否把它说出来、写出来或用出来。" },
+      { "type": "h2", "text": "研究怎么说" },
+      { "type": "p", "text": "学习技术综述反复区分了练习测试、分散练习与被动重读。Dunlosky 等人在 2013 年综述中把练习测试和分散练习评为高效用技术（[DOI](https://doi.org/10.1177/1529100612453266)）；Cepeda 等人也综述了言语回忆任务中的分散练习效应（[DOI](https://doi.org/10.1037/0033-2909.132.3.354)）。这些研究支持总体原则，但不证明存在适合每个人的固定间隔。" },
+      { "type": "h2", "text": "常见失败方式" },
+      { "type": "ul", "items": [
+        "没有真正提取，就直接把卡片推到以后。",
+        "只复习轻松内容，因为感觉更好。",
+        "所有学科和难度都使用同一间隔。",
+        "一次加入几百张卡，每天的到期量却无法完成。",
+        "用“安排间隔”推迟理解和解题练习。"
+      ] },
+      { "type": "p", "text": "间隔重复只有配合主动测试才更有价值。具体方法见[主动回忆指南](guide:active-recall)，也可以直接把这套时间表用于[词汇学习](guide:how-to-memorize-vocabulary)。" }
+    ],
+    "faqs": [
+      { "q": "最佳间隔重复天数是多少？", "a": "没有适合所有人的唯一最佳值。可以先从约 1、3、7、16、35 天起步，难记内容缩短间隔，能准确提取的内容逐渐拉长。" },
+      { "q": "每个知识点要复习多少次？", "a": "直到你能在越来越长的间隔后准确提取。次数取决于难度、已有基础和需要保留的时间。如果发生遗忘，通常需要重新学习并提前安排下一次复习。" },
+      { "q": "不用 App 可以做间隔重复吗？", "a": "可以，纸卡、表格或日历都足够。写下问题，记录轻松、模糊或错误，再据此设置下次日期即可。" }
+    ]
+  },
+  "es": {
+    "title": "Repetición espaciada: calendario de repaso sencillo | Loci Lab",
+    "description": "Aprende cómo funciona la repetición espaciada, un calendario inicial práctico y cómo ajustar los intervalos según tu recuperación.",
+    "h1": "Repetición espaciada: repasa antes de que el recuerdo se desvanezca",
+    "lede": "La repetición espaciada distribuye los repasos en el tiempo en lugar de repetir el material en una sola sesión. El objetivo no es volver a ver una página, sino recuperarla después de un intervalo.",
+    "body": [
+      { "type": "p", "text": "Si estudias una lista una vez y nunca vuelves, el acceso a ella suele volverse más lento y menos fiable. Repasar en intervalos espaciados ofrece oportunidades repetidas de reconstruir el recuerdo, y cada recuperación correcta puede facilitar la siguiente." },
+      { "type": "h2", "text": "Qué es y qué no es" },
+      { "type": "p", "text": "Es un método para programar repasos, no una aplicación concreta ni un calendario mágico fijo. Puedes aplicarlo con un calendario, una hoja de cálculo, tarjetas de papel o software de tarjetas. La decisión esencial es **cuándo volver a evaluar cada elemento**." },
+      { "type": "p", "text": "Tampoco debe ser relectura pasiva. Un buen repaso suele empezar con una pista: una pregunta, una página en blanco, una palabra objetivo o una estación del palacio. Solo después de intentar recuperar compruebas la respuesta." },
+      { "type": "h2", "text": "Un calendario inicial sencillo" },
+      { "type": "p", "text": "Para material nuevo, puedes empezar con los intervalos siguientes. Son un ejemplo, no un óptimo universal; ajústalos a la dificultad, la fecha del examen y tus resultados." },
+      { "type": "table", "headers": ["Repaso", "Intervalo orientativo", "Qué hacer"], "rows": [
+        ["1", "Aprox. 1 día", "Recuperar sin mirar y corregir"],
+        ["2", "3 días", "Mezclar temas, no solo una sección"],
+        ["3", "7 días", "Explicar o aplicar la idea sin notas"],
+        ["4", "16 días", "Recuperarla y usarla en una pregunta"],
+        ["5", "35 días", "Continuar solo si el material sigue siendo necesario"]
+      ] },
+      { "type": "p", "text": "Si el examen está cerca, comprime el calendario a los días disponibles. Si necesitas el material durante meses, usa intervalos más largos. Los números exactos importan menos que responder al recuerdo real." },
+      { "type": "h2", "text": "Cómo ajustar los intervalos" },
+      { "type": "ul", "items": [
+        "**Fácil y correcto:** aumenta el intervalo; como referencia inicial, puedes multiplicarlo por 1,5–2.",
+        "**Lento o inseguro:** acorta el intervalo y prueba la misma idea con otra pregunta.",
+        "**Incorrecto o en blanco:** vuelve a aprender la respuesta y revísala pronto; no esperes al siguiente intervalo largo.",
+        "**La reconoces pero no puedes explicarla:** trátala como débil, porque familiaridad no equivale a recuperación.",
+        "**Mismo error repetido:** reescribe la pregunta, reduce su alcance o corrige la comprensión previa."
+      ] },
+      { "type": "h2", "text": "Crea elementos fáciles de evaluar" },
+      { "type": "p", "text": "Cada tarjeta o pregunta debe apuntar a una unidad recuperable. “Capítulo 4” es demasiado amplio; “Enumera cuatro causas de X y explica dos relaciones entre ellas” es más claro. En vocabulario, incluye significado y uso, no solo la traducción." },
+      { "type": "p", "text": "Mantén preguntas breves y respuestas comprobables. Si una respuesta tiene muchas partes, divídela en varias preguntas o usa un esquema ordenado. Un [palacio de memoria](guide:what-is-a-memory-palace) conserva la secuencia mientras las preguntas comprueban los detalles." },
+      { "type": "h2", "text": "Un sistema semanal sin aplicaciones" },
+      { "type": "ol", "items": [
+        "Después de estudiar, escribe 5–10 preguntas de recuperación en tarjetas o una lista.",
+        "Marca la próxima fecha de repaso de cada elemento.",
+        "Cada día, evalúa lo que toca antes de abrir el material.",
+        "Comprueba las respuestas y marca fácil, dudoso o incorrecto.",
+        "Aleja lo fácil y acerca lo dudoso o incorrecto.",
+        "Una vez por semana, mezcla asignaturas y elimina preguntas duplicadas o confusas."
+      ] },
+      { "type": "callout", "text": "No juzgues un repaso por lo familiar que parece la respuesta. Júzgalo por si pudiste producirla antes de verla." },
+      { "type": "h2", "text": "Qué sugiere la investigación" },
+      { "type": "p", "text": "Las revisiones sobre técnicas de aprendizaje distinguen la práctica de recuperación y la práctica distribuida de la relectura pasiva. Dunlosky y sus colegas valoraron ambas como técnicas de alta utilidad en su revisión de 2013 ([DOI](https://doi.org/10.1177/1529100612453266)). Cepeda y sus colegas también revisaron los efectos de la práctica distribuida en estudios de recuerdo verbal ([DOI](https://doi.org/10.1037/0033-2909.132.3.354)). Estos resultados apoyan el enfoque general, no un intervalo exacto para todas las personas." },
+      { "type": "h2", "text": "Errores frecuentes" },
+      { "type": "ul", "items": [
+        "Mover tarjetas hacia adelante sin intentar recuperar la respuesta.",
+        "Repasar solo lo fácil porque resulta más gratificante.",
+        "Mantener los mismos intervalos para todas las materias y dificultades.",
+        "Añadir cientos de tarjetas sin un límite diario realista.",
+        "Usar la espaciación para posponer la comprensión o la práctica de problemas."
+      ] },
+      { "type": "p", "text": "La repetición espaciada funciona mejor cuando cada repaso es una prueba activa. Lee la [guía de recuperación activa](guide:active-recall) para ver métodos concretos o aplica el calendario al [aprendizaje de vocabulario](guide:how-to-memorize-vocabulary)." }
+    ],
+    "faqs": [
+      { "q": "¿Cuál es el mejor intervalo de repetición espaciada?", "a": "No existe uno único para todos. Puedes empezar con aproximadamente 1, 3, 7, 16 y 35 días, acortar los intervalos del material difícil y alargar los que recuperas con precisión." },
+      { "q": "¿Cuántos repasos necesito?", "a": "Los necesarios para recuperar el material con precisión después de intervalos cada vez más largos. El número depende de la dificultad, los conocimientos previos y el tiempo de retención. Si olvidas, vuelve a aprender y programa un repaso pronto." },
+      { "q": "¿Se puede aplicar sin una aplicación?", "a": "Sí. Basta con tarjetas de papel, una hoja de cálculo o un calendario. Escribe cada pregunta, registra si el recuerdo fue fácil, dudoso o incorrecto y fija la siguiente fecha." }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "platform": "wechat",
+  "enabledLocales": ["zh"],
+  "miniProgramName": "知易记忆",
+  "qrImage": "",
+  "urlLink": "",
+  "targets": {
+    "home": {
+      "page": "pages/home/index",
+      "step2Key": "cta.genericStep2"
+    },
+    "palace-planner": {
+      "page": "package-second/pages/palace-tool/index",
+      "step2Key": "cta.palaceStep2"
+    },
+    "review-schedule": {
+      "page": "pages/schedule/index",
+      "step2Key": "cta.reviewStep2"
+    },
+    "awaken": {
+      "page": "package-awaken/pages/awaken/index",
+      "step2Key": "cta.awakenStep2"
+    }
+  }
+}
