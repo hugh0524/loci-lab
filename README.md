@@ -95,10 +95,24 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 
 新加子域时，CF 显示「停用（需要进行 DNS 设置）」属正常，权威 NS 能查到记录后点一次「检查 DNS 记录」，通常几十秒到几分钟变「活动」。
 
+## 访问统计（Cloudflare Web Analytics）
+
+免费、无 Cookie、不采集个人标识。本站域名是外部 CNAME，不属于 Cloudflare 的 zone，所以只能走**手动 JS 片段**，不能靠面板自动注入。
+
+| 项 | 值 |
+|---|---|
+| 面板位置 | 账号 → Web Analytics → 站点 `loci.uproject.cn` |
+| token | `data/site.json` → `analytics.token`（唯一配置点） |
+| 注入方式 | `build.js` 给每页 `</body>` 前挂 `<script type="module" src=".../beacon.min.js">`；token 为空则整段不出现 |
+| CSP | `site/_headers` 的 `script-src` 必须放行 `https://static.cloudflareinsights.com`，`connect-src` 必须放行 `https://cloudflareinsights.com`，否则脚本被拦或数据发不出去 |
+| 自检 | `check.js` 第 12 组：每页有脚本、token 与 site.json 一致、位置在 `</body>` 前、CSP 已放行；反例（有 token 没挂脚本 / 改了 CSP）都会构建失败 |
+
+换域或新建站点时，去面板加一条新主机名拿新 token，改这一处再 `./build.sh`。
+
 ## 待办
 
 - [x] 确定域名并绑定到 Pages 项目（`loci.uproject.cn` → CNAME `locilab.pages.dev`，已 Active）
 - [x] 生成 `assets/og/home.png` 分享图并加回 og:image（1200×630，check 会校尺寸与引用）
 - [ ] 工具路线：palace-planner ✅ → major-system（数字转图像编码）→ peg-list（1-100 数字桩）
       → review-schedule（间隔复习日历）→ palace-builder（房间→站点清单，可打印）
-- [ ] 接入 Cloudflare Web Analytics 后再补隐私页里的统计说明
+- [x] 接入 Cloudflare Web Analytics 并补隐私页统计说明（token 在 `data/site.json` → `analytics.token`）

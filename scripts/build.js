@@ -114,7 +114,22 @@ function cardsHtml(lang) {
   return live.concat(soon).join("\n        ");
 }
 
+/* ---------- Cloudflare Web Analytics ----------
+   只在本站域名下上报，不注入到别处；token 为空则整段不出现（本地开发不放）。
+   放在 </body> 前，defer/module 都不阻塞首屏。 */
+const ANALYTICS_TOKEN = (site.analytics && site.analytics.token) || "";
+
+function analyticsSnippet() {
+  if (!ANALYTICS_TOKEN) return "";
+  return [
+    "<!-- Cloudflare Web Analytics -->",
+    `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${ANALYTICS_TOKEN}"}'></script>`,
+    "<!-- End Cloudflare Web Analytics -->"
+  ].join("\n");
+}
+
 /* ---------- render one page in one language ---------- */
+
 
 function render(srcHtml, lang, page) {
   let html = srcHtml;
@@ -158,6 +173,13 @@ function render(srcHtml, lang, page) {
     if (Object.prototype.hasOwnProperty.call(vars, key)) return vars[key];
     return whole; /* 留给 check.js 报错 */
   });
+
+  /* 统计脚本：所有页面（含 404）统一挂在 </body> 前 */
+  const snippet = analyticsSnippet();
+  if (snippet) {
+    if (!html.includes("</body>")) throw new Error(`${page.src} 缺少 </body>，统计脚本无处注入`);
+    html = html.replace("</body>", snippet + "\n</body>");
+  }
 
   return html;
 }

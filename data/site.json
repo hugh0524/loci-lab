@@ -24,5 +24,9 @@
     "es": "ES"
   },
   "themeColor": "#14161f",
-  "ogImage": "/assets/og/home.png"
+  "ogImage": "/assets/og/home.png",
+  "analytics": {
+    "provider": "cloudflare-web-analytics",
+    "token": "96eeffcf93a74788a28ed3fc5f3bc53a"
+  }
 }

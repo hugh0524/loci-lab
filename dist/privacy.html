@@ -50,7 +50,8 @@
       <h1>Privacy</h1>
       <p>This site is static. There is no account system, no database and no server-side code.</p>
       <p>Nothing you type into a calculator is sent anywhere. It stays in the browser tab and is gone when you close it.</p>
-      <p>If page counting is enabled it is the only third-party request, and it sets no advertising cookies.</p>
+      <p>Page counting is the only third-party request, and it is Cloudflare Web Analytics: no cookies, no personal identifiers, no cross-site tracking, and it never sees what you type into a tool.</p>
+      <p>What it reports is aggregate only: page views, referring site, country and device class. Blocking it breaks nothing here.</p>
     </div>
   </section>
 </main>
@@ -62,5 +63,8 @@
     <span>Static site, no tracking</span>
   </div>
 </footer>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"96eeffcf93a74788a28ed3fc5f3bc53a"}'></script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>

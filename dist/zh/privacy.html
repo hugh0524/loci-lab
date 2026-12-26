@@ -50,7 +50,8 @@
       <h1>隐私</h1>
       <p>本站是纯静态站点，没有账号系统、没有数据库、没有服务端代码。</p>
       <p>你在计算器里输入的内容不会发往任何地方，只留在当前标签页，关掉就没了。</p>
-      <p>如果开启了访问统计，那是唯一的第三方请求，且不设置任何广告 Cookie。</p>
+      <p>访问统计是本站唯一的第三方请求，用的是 Cloudflare Web Analytics：不写 Cookie、不采集个人标识、不跨站跟踪，也看不到你在工具里输入的内容。</p>
+      <p>它只上报聚合数据：浏览量、来源站点、国家/地区和设备类型。屏蔽它不影响本站任何功能。</p>
     </div>
   </section>
 </main>
@@ -62,5 +63,8 @@
     <span>纯静态站点，不做追踪</span>
   </div>
 </footer>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"96eeffcf93a74788a28ed3fc5f3bc53a"}'></script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>

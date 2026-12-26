@@ -228,6 +228,39 @@ for (const f of htmls) {
   if (!html.includes('name="twitter:image"')) fail(`${rel} 缺少 twitter:image`);
 }
 
+/* ---------- 12. 访问统计：片段在、token 对、CSP 放行 ---------- */
+const analyticsToken = (site.analytics && site.analytics.token) || "";
+for (const f of htmls) {
+  const rel = path.relative(ROOT, f);
+  const html = fs.readFileSync(f, "utf8");
+  if (!analyticsToken) {
+    if (html.includes("beacon.min.js")) fail(`${rel} 出现了统计脚本，但 site.json 没有 analytics.token`);
+    continue;
+  }
+  if (!html.includes("https://static.cloudflareinsights.com/beacon.min.js")) {
+    fail(`${rel} 缺少 Cloudflare Web Analytics 脚本（site.json 有 token，页面却没挂）`);
+    continue;
+  }
+  if (!html.includes(`"token":"${analyticsToken}"`)) {
+    fail(`${rel} 的统计 token 与 site.json 的 analytics.token 不一致`);
+  }
+  /* 挂了脚本就必须在 </script> 之后、</body> 之前，别跑进 head 阻塞渲染 */
+  if (html.indexOf("beacon.min.js") > html.indexOf("</body>")) {
+    fail(`${rel} 的统计脚本位置不在 </body> 之前`);
+  }
+}
+if (analyticsToken) {
+  const csp = (headers.match(/Content-Security-Policy:([^\n]*)/) || [])[1] || "";
+  const scriptSrc = (csp.match(/script-src([^;]*)/) || [])[1] || "";
+  const connectSrc = (csp.match(/connect-src([^;]*)/) || [])[1] || "";
+  if (!scriptSrc.includes("https://static.cloudflareinsights.com")) {
+    fail("_headers 的 CSP script-src 未放行 https://static.cloudflareinsights.com，统计脚本会被拦");
+  }
+  if (!connectSrc.includes("https://cloudflareinsights.com")) {
+    fail("_headers 的 CSP connect-src 未放行 https://cloudflareinsights.com，统计数据发不出去");
+  }
+}
+
 /* ---------- 结果 ---------- */
 if (errors.length) {
   console.error(`\ncheck: ${errors.length} 项不通过\n`);
