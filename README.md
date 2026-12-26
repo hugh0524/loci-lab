@@ -59,12 +59,23 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 
 ## 部署（Cloudflare Pages）
 
+**已接 Git 自动部署**，推 `main` 即发布：
+
+| 项 | 值 |
+|---|---|
+| Cloudflare 项目 | `locilab` |
+| 线上地址 | https://locilab.pages.dev |
+| 源码仓库 | https://github.com/hugh0524/loci-lab |
+| 构建命令 | 留空（平台不构建，直接发 `dist/`） |
+| 构建输出目录 | `dist` |
+| 生产分支 | `main` |
+
 两种方式**互斥**，建项目时就要定，之后改不了：
 
 | 方式 | 适用 | 做法 | 代价 |
 |---|---|---|---|
 | Direct Upload（直传） | 偶尔改版 | `./scripts/deploy-pages.sh locilab` | 事后**不能**接 GitHub 自动部署，要接就得新建项目并改绑域名 |
-| 连接 Git（推荐） | 持续迭代 | 控制台 → Workers & Pages → 改走 legacy Pages → 连仓库，构建命令**留空**，输出目录填 `dist` | 每次 push 自动发布 |
+| 连接 Git（已采用） | 持续迭代 | 控制台 → Workers & Pages → 改走 legacy Pages → 连仓库，构建命令**留空**，输出目录填 `dist` | 每次 push 自动发布 |
 
 要点：
 
@@ -74,7 +85,7 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 
 ## 待办
 
-- [ ] 确定域名，替换 `data/site.json` 的 `origin`（现为占位 `https://locilab.com`）
+- [ ] 确定域名并绑定到 Pages 项目，替换 `data/site.json` 的 `origin`（现为占位 `https://locilab.com`——该域名在 Afternic 挂牌待售，并非自有）
 - [ ] 生成 `assets/og/home.png` 分享图并加回 og:image
 - [ ] 工具路线：palace-planner ✅ → major-system（数字转图像编码）→ peg-list（1-100 数字桩）
       → review-schedule（间隔复习日历）→ palace-builder（房间→站点清单，可打印）
