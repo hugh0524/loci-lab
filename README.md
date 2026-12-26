@@ -59,9 +59,18 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 
 ## 部署（Cloudflare Pages）
 
-- 构建命令留空，输出目录填 `dist`。
-- 只发布 `dist/`，所以每次改完要 `git add -A` 把 dist 一起提交。
-- 域名与项目名待定，`data/site.json` 的 `origin` 是唯一需要改的地方（改完重跑 `./build.sh`）。
+两种方式**互斥**，建项目时就要定，之后改不了：
+
+| 方式 | 适用 | 做法 | 代价 |
+|---|---|---|---|
+| Direct Upload（直传） | 偶尔改版 | `./scripts/deploy-pages.sh locilab` | 事后**不能**接 GitHub 自动部署，要接就得新建项目并改绑域名 |
+| 连接 Git（推荐） | 持续迭代 | 控制台 → Workers & Pages → 改走 legacy Pages → 连仓库，构建命令**留空**，输出目录填 `dist` | 每次 push 自动发布 |
+
+要点：
+
+- 构建命令必须留空，输出目录填 `dist`；平台不构建，所以 `dist/` 必须随源码一起提交。
+- 入口要选 **Pages**（老流程），不是 Workers 静态资源——后者绑外部 DNS 的自定义域名会被拒。
+- `data/site.json` 的 `origin` 是唯一需要改的域名配置，改完重跑 `./build.sh`。
 
 ## 待办
 
