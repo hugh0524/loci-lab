@@ -64,7 +64,8 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 | 项 | 值 |
 |---|---|
 | Cloudflare 项目 | `locilab` |
-| 线上地址 | https://locilab.pages.dev |
+| 线上地址 | https://loci.uproject.cn（自定义域，已 Active + SSL 已启用） |
+| 预览地址 | https://locilab.pages.dev（始终可用，不参与收录，canonical 指向正式域） |
 | 源码仓库 | https://github.com/hugh0524/loci-lab |
 | 构建命令 | 留空（平台不构建，直接发 `dist/`） |
 | 构建输出目录 | `dist` |
@@ -83,9 +84,20 @@ robots 的 sitemap 声明、`_headers` 的安全头、首页卡片数 = tools.js
 - 入口要选 **Pages**（老流程），不是 Workers 静态资源——后者绑外部 DNS 的自定义域名会被拒。
 - `data/site.json` 的 `origin` 是唯一需要改的域名配置，改完重跑 `./build.sh`。
 
+自定义域走**外部 DNS（CNAME）**，不走迁 NS 到 Cloudflare：
+
+| 项 | 值 |
+|---|---|
+| 主机记录 | `loci`（在阿里云云解析 `uproject.cn` 下） |
+| 类型 / 值 | `CNAME` → `locilab.pages.dev` |
+| CF 侧 | 项目 → 自定义域 → 添加 → 选「我的 DNS 提供商」→ 按提示加记录 → 点「检查 DNS 记录」 |
+| 证书 | Cloudflare 自动签发（Let's Encrypt / Google Trust Services，90 天，自动续），无需手动操作 |
+
+新加子域时，CF 显示「停用（需要进行 DNS 设置）」属正常，权威 NS 能查到记录后点一次「检查 DNS 记录」，通常几十秒到几分钟变「活动」。
+
 ## 待办
 
-- [ ] 确定域名并绑定到 Pages 项目，替换 `data/site.json` 的 `origin`（现为占位 `https://locilab.com`——该域名在 Afternic 挂牌待售，并非自有）
+- [x] 确定域名并绑定到 Pages 项目（`loci.uproject.cn` → CNAME `locilab.pages.dev`，已 Active）
 - [x] 生成 `assets/og/home.png` 分享图并加回 og:image（1200×630，check 会校尺寸与引用）
 - [ ] 工具路线：palace-planner ✅ → major-system（数字转图像编码）→ peg-list（1-100 数字桩）
       → review-schedule（间隔复习日历）→ palace-builder（房间→站点清单，可打印）
