@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{{t.home.title}}</title>
 <meta name="description" content="{{t.home.desc}}" />
-<meta name="theme-color" content="#14161f" />
+<meta name="theme-color" content="{{themeColor}}" />
 <link rel="canonical" href="{{canonical}}" />
 <link rel="alternate" hreflang="en" href="{{alt.en}}" />
 <link rel="alternate" hreflang="zh-Hans" href="{{alt.zh}}" />
@@ -46,10 +46,14 @@
 
 <main id="main">
   <section class="hero wrap">
-    <p class="kicker">{{t.home.kicker}}</p>
-    <h1><span>{{t.home.h1a}}</span> <em>{{t.home.h1em}}</em>{{t.home.h1b}}</h1>
-    <p class="sub">{{t.home.sub}}</p>
-    <a class="hero-cta" href="{{tool.palace-planner}}">{{t.home.cta}} →</a>
+    <div class="hero-copy">
+      <p class="kicker">{{t.home.kicker}}</p>
+      <h1><span>{{t.home.h1a}}</span> <em>{{t.home.h1em}}</em>{{t.home.h1b}}</h1>
+      <p class="sub">{{t.home.sub}}</p>
+      <a class="hero-cta" href="{{tool.palace-planner}}">{{t.home.cta}} →</a>
+      <p class="hero-trust">{{t.home.trust}}</p>
+    </div>
+    <!-- hero:featured -->
   </section>
 
   <section class="section wrap" id="tools">
@@ -68,20 +72,23 @@
       <h2>{{t.home.guidesH}}</h2>
       <p class="note">{{t.home.guidesNote}}</p>
     </div>
-    <div class="cards">
+    <div class="guide-showcase">
 <!-- guides:start -->
 <!-- guides:end -->
     </div>
   </section>
 
   <section class="section wrap" id="method">
-    <div class="prose">
+    <div class="section-head">
       <h2>{{t.home.methodH}}</h2>
-      <p>{{t.home.methodP1}}</p>
-      <p>{{t.home.methodP2}}</p>
-      <p>{{t.home.methodP3}}</p>
+    </div>
+    <div class="method-grid">
+      <article class="method-card"><span class="method-num" aria-hidden="true">01</span><h3>{{t.home.methodT1}}</h3><p>{{t.home.methodP1}}</p></article>
+      <article class="method-card"><span class="method-num" aria-hidden="true">02</span><h3>{{t.home.methodT2}}</h3><p>{{t.home.methodP2}}</p></article>
+      <article class="method-card"><span class="method-num" aria-hidden="true">03</span><h3>{{t.home.methodT3}}</h3><p>{{t.home.methodP3}}</p></article>
     </div>
   </section>
+  <!-- home:cta -->
 </main>
 
 <footer class="site-footer">

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{{guide.title}}</title>
 <meta name="description" content="{{guide.description}}" />
-<meta name="theme-color" content="#14161f" />
+<meta name="theme-color" content="{{themeColor}}" />
 <link rel="canonical" href="{{canonical}}" />
 <link rel="alternate" hreflang="en" href="{{alt.en}}" />
 <link rel="alternate" hreflang="zh-Hans" href="{{alt.zh}}" />
@@ -46,7 +46,7 @@
   </div>
 </header>
 
-<main id="main">
+<main id="main" data-cluster="{{guide.clusterKey}}">
   <div class="crumb wrap"><a href="{{home}}">{{t.common.breadcrumbHome}}</a> / <a href="{{guidesHome}}">{{t.nav.guides}}</a> / {{guide.cluster}}</div>
 
   <header class="guide-head wrap">

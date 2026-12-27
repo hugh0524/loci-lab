@@ -23,7 +23,7 @@
     "zh": "中文",
     "es": "ES"
   },
-  "themeColor": "#14161f",
+  "themeColor": "#f5f0e6",
   "ogImage": "/assets/og/home.png",
   "analytics": {
     "provider": "cloudflare-web-analytics",

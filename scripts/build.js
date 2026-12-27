@@ -104,11 +104,15 @@ function cardsHtml(lang) {
     const tags = (meta.tags || [])
       .map((x) => `<span class="tag">${esc(x)}</span>`)
       .join("");
+    const preview = tool.slug === "palace-planner"
+      ? `<div class="tool-preview" aria-hidden="true"><span>ceil(50 / 16)</span><strong>4 <small>${esc(t(lang, "planner.unitRooms"))}</small></strong><em>4 × 16 = 64</em></div>`
+      : "";
     return [
       `<a class="card" href="${langPath(lang, tool.url)}">`,
       `<div class="tags">${tags}</div>`,
       `<h3>${esc(meta.title)}</h3>`,
       `<p>${esc(meta.excerpt)}</p>`,
+      preview,
       `<div class="meta"><span>${esc(t(lang, "common.updated"))} ${esc(tool.updated)}</span><span>${esc(t(lang, "common.openTool"))} →</span></div>`,
       `</a>`
     ].join("");
@@ -130,18 +134,78 @@ function cardsHtml(lang) {
 }
 
 function guidesHtml(lang) {
-  return guides.map((guide) => {
+  const videoGuides = guides.filter((guide) =>
+    (guide[lang].body || []).some((block) => block.type === "video")
+  );
+  const featured = videoGuides.slice(-2).reverse();
+  const featuredSlugs = new Set(featured.map((guide) => guide.slug));
+
+  const videoCards = featured.map((guide) => {
     const meta = guide[lang];
     const cluster = t(lang, `cluster.${guide.cluster}`);
+    const video = meta.body.find((block) => block.type === "video");
     return [
-      `<a class="card guide-card" href="${langPath(lang, `/guides/${guide.slug}`)}">`,
+      `<a class="card guide-card" data-cluster="${esc(guide.cluster)}" href="${langPath(lang, `/guides/${guide.slug}`)}">`,
+      `<div class="guide-thumb"><img src="${esc(video.poster)}" alt="" width="1600" height="900" loading="lazy"><span class="thumb-play" aria-hidden="true">▶</span></div>`,
+      `<div class="video-guide-content">`,
       `<div class="tags"><span class="tag">${esc(cluster)}</span></div>`,
-      `<h3>${esc(meta.h1)}</h3>`,
+      `<h4>${esc(meta.h1)}</h4>`,
       `<p>${esc(meta.lede)}</p>`,
       `<div class="meta"><span>${esc(t(lang, "common.updated"))} ${esc(guide.updated)}</span><span>${esc(t(lang, "home.guidesCta"))} →</span></div>`,
+      `</div>`,
       `</a>`
     ].join("");
-  }).join("\n        ");
+  }).join("\n");
+
+  const clusters = [...new Set(guides.map((guide) => guide.cluster))];
+  const chips = clusters.map((cluster) =>
+    `<a href="#guide-group-${esc(cluster)}" data-cluster="${esc(cluster)}">${esc(t(lang, `cluster.${cluster}`))}</a>`
+  ).join("");
+
+  const groups = clusters.map((cluster) => {
+    const rows = guides.filter((guide) => guide.cluster === cluster && !featuredSlugs.has(guide.slug));
+    if (!rows.length) return "";
+    const links = rows.map((guide) => {
+      const meta = guide[lang];
+      return `<a class="card guide-card" data-row="compact" data-cluster="${esc(cluster)}" href="${langPath(lang, `/guides/${guide.slug}`)}">
+        <span class="guide-row-num">${String(guide.order).padStart(2, "0")}</span>
+        <span class="guide-row-copy"><h4>${esc(meta.h1)}</h4><p>${esc(meta.lede)}</p></span>
+        <span class="guide-row-arrow" aria-hidden="true">→</span>
+      </a>`;
+    }).join("");
+    return `<section class="guide-group" id="guide-group-${esc(cluster)}" data-cluster="${esc(cluster)}">
+      <div class="guide-group-head"><h3>${esc(t(lang, `cluster.${cluster}`))}</h3><span aria-hidden="true">↘</span></div>
+      <div class="guide-group-list">${links}</div>
+    </section>`;
+  }).join("");
+
+  return `<nav class="cluster-chips" aria-label="${esc(t(lang, "home.clusterNavAria"))}">${chips}</nav>
+    <section class="video-guide-block">
+      <div class="guide-subhead"><h3>${esc(t(lang, "home.videoGuidesH"))}</h3></div>
+      <div class="video-guide-grid">${videoCards}</div>
+    </section>
+    <div class="guide-subhead guide-library-head"><h3>${esc(t(lang, "home.browseH"))}</h3></div>
+    <div class="guide-groups">${groups}</div>`;
+}
+
+function featuredGuideHtml(lang) {
+  const featured = [...guides].reverse().find((guide) =>
+    (guide[lang].body || []).some((block) => block.type === "video")
+  );
+  if (!featured) return "";
+  const meta = featured[lang];
+  const video = meta.body.find((block) => block.type === "video");
+  return `<a class="hero-featured" href="${langPath(lang, `/guides/${featured.slug}`)}">
+    <div class="featured-shot">
+      <img src="${esc(video.poster)}" alt="" width="1600" height="900" fetchpriority="high">
+      <span class="featured-play" aria-hidden="true">▶</span>
+    </div>
+    <div class="featured-caption">
+      <span class="kicker">${esc(t(lang, "home.featured"))}</span>
+      <h2>${esc(meta.h1)}</h2>
+      <span class="featured-link">${esc(t(lang, "home.guidesCta"))} →</span>
+    </div>
+  </a>`;
 }
 
 /* ---------- 指南正文 ---------- */
@@ -388,6 +452,11 @@ function render(srcHtml, lang, page) {
       /<!-- guides:start -->[\s\S]*?<!-- guides:end -->/,
       `<!-- guides:start -->\n        ${guidesHtml(lang)}\n        <!-- guides:end -->`
     );
+    html = html.replace(/<!-- hero:featured -->/, () => featuredGuideHtml(lang));
+    html = html.replace(/^[ \t]*<!-- home:cta -->[ \t]*$/gm, () => {
+      const ctaBlock = ctaHtml(lang, "palace-planner");
+      return ctaBlock ? `<section class="section wrap home-cta">${ctaBlock}</section>` : "";
+    });
   }
 
   const vars = {
@@ -403,6 +472,7 @@ function render(srcHtml, lang, page) {
     "switch.zh": langPath("zh", page.url),
     "switch.es": langPath("es", page.url),
     ogImage: ORIGIN + site.ogImage,
+    themeColor: site.themeColor,
     guidesHome: langPath(lang, "/") + "#guides",
     year: YEAR
   };
@@ -424,6 +494,7 @@ function render(srcHtml, lang, page) {
     vars["guide.h1"] = esc(meta.h1);
     vars["guide.lede"] = esc(meta.lede);
     vars["guide.cluster"] = esc(t(lang, `cluster.${guide.cluster}`));
+    vars["guide.clusterKey"] = esc(guide.cluster);
     vars["guide.updated"] = esc(guide.updated);
     vars["guide.articleSchema"] = schema.article;
     vars["guide.faqSchema"] = schema.faq;
