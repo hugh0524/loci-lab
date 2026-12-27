@@ -195,6 +195,25 @@ function renderGuideBlocks(blocks, lang) {
       ).join("");
       return `<div class="table-scroll"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
     }
+    if (block.type === "video") {
+      const src = String(block.src || "");
+      const poster = String(block.poster || "");
+      if (!/^\/assets\/[a-z0-9/_-]+\.mp4$/i.test(src)) {
+        throw new Error(`视频 block 的 src 必须是 /assets/ 下的 mp4：${src}`);
+      }
+      if (!/^\/assets\/[a-z0-9/_-]+\.(?:jpe?g|png|webp)$/i.test(poster)) {
+        throw new Error(`视频 block 的 poster 必须是 /assets/ 下的图片：${poster}`);
+      }
+      for (const asset of [src, poster]) {
+        const file = path.join(SITE_DIR, asset.replace(/^\//, ""));
+        if (!fs.existsSync(file)) throw new Error(`视频 block 引用的资源不存在：${asset}`);
+      }
+      const caption = block.caption
+        ? `<figcaption>${inlineHtml(block.caption, lang)}</figcaption>`
+        : "";
+      return `<figure class="guide-video"><video controls preload="none" poster="${esc(poster)}">` +
+        `<source src="${esc(src)}" type="video/mp4"></video>${caption}</figure>`;
+    }
     throw new Error(`未知指南 block 类型：${block.type}`);
   }).join("\n");
 }

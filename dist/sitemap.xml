@@ -313,4 +313,28 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://loci.uproject.cn/es/guides/how-to-memorize-vocabulary"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loci.uproject.cn/guides/how-to-memorize-vocabulary"/>
   </url>
+  <url>
+    <loc>https://loci.uproject.cn/guides/how-to-memorize-a-poem</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loci.uproject.cn/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loci.uproject.cn/zh/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loci.uproject.cn/es/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loci.uproject.cn/guides/how-to-memorize-a-poem"/>
+  </url>
+  <url>
+    <loc>https://loci.uproject.cn/zh/guides/how-to-memorize-a-poem</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loci.uproject.cn/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loci.uproject.cn/zh/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loci.uproject.cn/es/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loci.uproject.cn/guides/how-to-memorize-a-poem"/>
+  </url>
+  <url>
+    <loc>https://loci.uproject.cn/es/guides/how-to-memorize-a-poem</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loci.uproject.cn/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loci.uproject.cn/zh/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loci.uproject.cn/es/guides/how-to-memorize-a-poem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loci.uproject.cn/guides/how-to-memorize-a-poem"/>
+  </url>
 </urlset>

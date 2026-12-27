@@ -1,0 +1,161 @@
+{
+  "slug": "how-to-memorize-a-poem",
+  "order": 11,
+  "cluster": "language",
+  "updated": "2026-12-27",
+  "related": ["memory-palace-examples", "active-recall", "spaced-repetition"],
+  "tool": "palace-planner",
+  "en": {
+    "title": "How to Memorize a Poem: Li Bai’s Quiet Night Thought in 4 Images | Loci Lab",
+    "description": "Learn how to memorize a poem with concrete images, a clear recall path and spaced retrieval. A complete worked example using Li Bai’s Jing Ye Si.",
+    "h1": "How to memorize a poem: turn Jing Ye Si into four pictures",
+    "lede": "Trying to repeat every word in order can make a short poem feel surprisingly slippery. This worked example uses Li Bai’s Quiet Night Thought to show how image coding, a visual route and active recall work together.",
+    "body": [
+      { "type": "p", "text": "《静夜思》 by Li Bai is only twenty Chinese characters across four lines, yet many learners can recognize it but cannot reliably recall the next line. The method below does not replace explanation or pronunciation practice. It gives you a retrieval route so that “moonlight” leads to the right line, and one scene leads to the next." },
+      { "type": "video", "src": "/assets/videos/jingyesi.mp4", "poster": "/assets/guides/jingyesi-poster.jpg", "caption": "A 71.8-second Chinese-language mnemonic animation for Jing Ye Si. It includes Chinese narration and on-screen Chinese text; watch the four scene anchors, then try to recall each line without reading it." },
+      { "type": "h2", "text": "Step 1: give every line one concrete anchor" },
+      { "type": "p", "text": "First read the poem aloud and check the meaning of each line. Then choose one picture per line. The picture should be easy to see, not a summary of an abstract idea. For this poem, the four anchors are moonlight, frost, the moon and a homecoming thought." },
+      { "type": "table", "headers": ["Order", "Line", "Picture anchor", "Question for recall"], "rows": [
+        ["1", "床前明月光", "Bright moonlight on the floor in front of the bed", "What is shining before the bed?"],
+        ["2", "疑是地上霜", "A white frost-like patch on the floor", "What does the moonlight seem to resemble?"],
+        ["3", "举头望明月", "The poet lifting his head toward the moon", "What does he look up to see?"],
+        ["4", "低头思故乡", "A lowered head and a thought bubble containing home", "What does he think of when he lowers his head?"]
+      ] },
+      { "type": "callout", "text": "The images are memory cues, not translations. For example, “frost” links to 霜, while the thought bubble links to 故乡. After recalling the scene, always compare your wording with the original poem." },
+      { "type": "h2", "text": "Step 2: connect the anchors in one route" },
+      { "type": "p", "text": "A list of four pictures is easier to retrieve when their order is visible. In the animation, the route moves from the bed to the frost, then up to the window moon and finally to the thought of home. You do not need a large palace for a four-line poem; one room with a fixed path is enough." },
+      { "type": "ol", "items": [
+        "Stand beside the bed and notice the moonlight.",
+        "Look down at the white patch that looks like frost.",
+        "Follow the line of sight upward to the moon.",
+        "Follow the poet’s lowered head to the image of home."
+      ] },
+      { "type": "p", "text": "For longer poems or several verses, use distinct locations along a familiar route instead of crowding every image into one room. The [memory palace examples](guide:memory-palace-examples) show how to separate sequential material without making the route ambiguous." },
+      { "type": "h2", "text": "Step 3: encode the author separately" },
+      { "type": "p", "text": "The author’s name can be another small image rather than an extra fact to memorize. Here, 李白 is coded as **a plum (李) sitting on a white cloud (白)**. It is an intentionally simple mnemonic: plum supplies 李 and white supplies 白." },
+      { "type": "callout", "text": "This is not an explanation of the name’s etymology, and the cloud does not change the meaning of 白. It is only a reversible retrieval cue: plum + white cloud → 李白." },
+      { "type": "h2", "text": "Step 4: recall with the text hidden" },
+      { "type": "p", "text": "Watch the route once, then cover the poem and look only at the four anchors. Ask each question in the table and say the complete line aloud. If you stop, do not immediately reread the answer. Try to identify which anchor or transition is missing, then reveal only that line." },
+      { "type": "ul", "items": [
+        "Recall the author from the plum and white cloud.",
+        "Walk through the four locations in order.",
+        "Produce each complete line before checking it.",
+        "Mark the line where you hesitated, even if the answer was eventually correct."
+      ] },
+      { "type": "p", "text": "This is [active recall](guide:active-recall): the important effort happens while pulling the poem from memory, not while watching the animation again. Recognition while rereading can feel like fluency without proving that you can produce the text." },
+      { "type": "h2", "text": "A simple review schedule" },
+      { "type": "p", "text": "After one successful hidden-text recitation, review before the memory becomes shaky. A practical starting schedule is the same day, the next day, three days later and seven days later. If a line is slow, return to it more often; if it is automatic, increase the interval." },
+      { "type": "p", "text": "Keep the review sessions short and always include the author and title. The [spaced repetition guide](guide:spaced-repetition) explains how to adjust intervals from actual recall rather than treating a fixed calendar as a guarantee." },
+      { "type": "h2", "text": "Use the method with the next poem" },
+      { "type": "p", "text": "For each new poem, first understand the literal wording, then choose one image per line, connect those images in order and finally recite with the text hidden. Abstract lines may need a keyword or sound cue; do not force every word into a picture. The goal is enough cues to reconstruct the original, not to replace careful reading." },
+      { "type": "p", "text": "If you want to plan a longer route, the [palace planner](tool:palace-planner) lets you place ideas along a personal sequence. For a four-line poem, a single clear scene plus the recall routine is usually enough." }
+    ],
+    "faqs": [
+      { "q": "Does this method work for children memorizing Jing Ye Si?", "a": "It can, especially when the child chooses or draws the pictures. Begin with pronunciation and meaning, use the four scenes as prompts, and keep recall sessions short. The mnemonic should support the original poem rather than become a story that replaces it." },
+      { "q": "What if the images make me paraphrase instead of recite the exact words?", "a": "That is why image coding must be followed by exact comparison and hidden-text retrieval. Use the picture to find the line, then check characters, wording and punctuation. Any line that comes out as a paraphrase needs another closed-book attempt and targeted review." },
+      { "q": "How many times should I review the poem?", "a": "There is no fixed number that guarantees retention. Start with same-day, next-day, three-day and seven-day reviews, then adapt based on speed and accuracy. Successful recitation after an interval is more useful than many immediate repetitions." }
+    ]
+  },
+  "zh": {
+    "title": "如何快速背古诗？用《静夜思》四个画面记住全诗 | Loci Lab",
+    "description": "以李白《静夜思》为例，讲解一句一图、顺序动线、作者编码、遮诗回忆和间隔复习，附 71.8 秒配套记忆动画。",
+    "h1": "如何快速背古诗？先把《静夜思》变成四个画面",
+    "lede": "一首短诗只有二十个字，却常常出现“看着眼熟、合上书就卡句”的情况。下面用李白《静夜思》完整演示：怎样给每句一个具象锚点，怎样把画面串成动线，以及怎样通过主动回忆和复习把诗背准。",
+    "body": [
+      { "type": "p", "text": "《静夜思》是很多人接触的第一首唐诗。会认读并不等于能按顺序提取：有时记得“疑是地上霜”，却想不起它前面是哪一句。记忆法在这里的作用，是给你一条可重复寻找的线索，而不是代替理解诗意、纠正读音和核对原文。" },
+      { "type": "video", "src": "/assets/videos/jingyesi.mp4", "poster": "/assets/guides/jingyesi-poster.jpg", "caption": "71.8 秒配套记忆动画：用“李子 + 白云”记李白，用月光、白霜、明月、故乡四个画面记四句。建议先完整看一遍，再遮住诗句，按编号逐句回忆。" },
+      { "type": "h2", "text": "第一步：每句只留一个最鲜明的画面" },
+      { "type": "p", "text": "先朗读全诗，确认每个字的读音和句子的基本意思。然后从每句中选一个最容易看见的关键词。画面越具体，回忆时越容易重新找到它。《静夜思》可以依次取“月光、白霜、明月、故乡”四个锚点。" },
+      { "type": "table", "headers": ["顺序", "原句", "画面锚点", "回忆时问自己"], "rows": [
+        ["1", "床前明月光", "床前地面上的一片明亮月光", "床前亮着什么？"],
+        ["2", "疑是地上霜", "月光像一层白色霜铺在地上", "这层白光看起来像什么？"],
+        ["3", "举头望明月", "诗人抬头看向窗外的月亮", "抬头望见了什么？"],
+        ["4", "低头思故乡", "诗人低头，思想泡里出现家", "低头时想起了哪里？"]
+      ] },
+      { "type": "callout", "text": "画面是提取线索，不是逐字翻译。比如“霜”帮助你回到“疑是地上霜”，“故乡”帮助你回到“低头思故乡”。想起画面后，仍要与原文逐字核对，避免只记住大意。" },
+      { "type": "h2", "text": "第二步：把四个画面连成一条动线" },
+      { "type": "p", "text": "四个孤立画面还可能乱序，所以要让它们沿固定顺序出现。动画里的路径是：从床边的月光出发，落到地上的白霜，再随视线抬头到窗外明月，最后回到诗人低头时的故乡思想泡。四句短诗不需要宏大的宫殿，一个房间、四个固定位置就够用。" },
+      { "type": "ol", "items": [
+        "先站在床边，看见床前的月光。",
+        "低头看地上那片像霜的白色。",
+        "沿着视线抬头，看见窗外明月。",
+        "再随诗人低头，看见思想泡里的故乡。"
+      ] },
+      { "type": "p", "text": "如果是《长恨歌》这类较长作品，或需要背多首诗，就要把不同段落放进更熟悉的地点路线，避免所有图像挤在同一个房间。可以参考[记忆宫殿的实际例子](guide:memory-palace-examples)，学习怎样给连续材料分配位置。" },
+      { "type": "h2", "text": "第三步：作者名也单独做编码" },
+      { "type": "p", "text": "作者和题目最好与正文一起提取。李白可以编码成**一颗李子坐在一朵白云上**：李子提示“李”，白云提示“白”。动画先单独演这个小剧场，再在正片左上角保留“李白 = 李子 + 白云”的标记。" },
+      { "type": "callout", "text": "这是人为设计的记忆脚手架，不是在解释“李白”名字的词源，也不是说“白”只能表示白云。它只负责提供可逆线索：李子 + 白云 → 李白。" },
+      { "type": "h2", "text": "第四步：遮住诗句，做完整提取" },
+      { "type": "p", "text": "看一遍动线后，把原文遮住，只保留四个画面和编号。依次回答表格里的问题，并把整句说出声。如果卡住，不要马上重读；先判断自己忘了哪个画面、哪两个位置之间断了，再只揭开卡住的那一句。" },
+      { "type": "ul", "items": [
+        "先由李子和白云回忆作者“李白”。",
+        "沿床边 → 白霜 → 明月 → 故乡走一遍。",
+        "每个位置都尝试说出完整原句，而不是只说关键词。",
+        "即使最后想起来，也要标记曾经停顿或出错的句子。"
+      ] },
+      { "type": "p", "text": "这就是[主动回忆](guide:active-recall)：真正增强记忆的是从脑中提取答案的努力，而不是反复看动画或重读诗文。重读时的熟悉感，并不等于合上书后能够完整背诵。" },
+      { "type": "h2", "text": "复习节奏：在快要遗忘时再提取" },
+      { "type": "p", "text": "第一次遮诗成功后，可以把复习安排在当天、第二天、第三天和第七天。背得慢、卡顿多的句子缩短间隔；已经能迅速且准确复述的句子则拉长间隔。每次复习都带上作者、题目和顺序，不要只抽查其中一句。" },
+      { "type": "p", "text": "具体的间隔调整方法可继续看[间隔重复指南](guide:spaced-repetition)。时间表只是起点，是否记住仍要以闭卷提取的速度和准确度为准。" },
+      { "type": "h2", "text": "迁移到下一首古诗" },
+      { "type": "p", "text": "背下一首时，沿用同一套流程：先理解和朗读，再为每句选一个具象关键词，把关键词放进有顺序的场景，最后遮诗复述并核对。遇到抽象句，可以结合关键字、谐音或声音线索，不必强迫每个字都变成图。" },
+      { "type": "p", "text": "如果你要规划更长的诗文或一组演讲要点，可以用[记忆宫殿规划工具](tool:palace-planner)安排自己的路线。对于《静夜思》这样的四句短诗，一张清晰场景图加闭卷回忆，通常比复杂地点系统更直接。" }
+    ],
+    "faqs": [
+      { "q": "小孩子背《静夜思》也适合用这个方法吗？", "a": "适合，但最好让孩子参与选择或画出画面。先解决读音和基本意思，再用四个场景做提示，每次练习短一些。编码是为了帮助回到原诗，不应让孩子只记住改编故事而忽略原文。" },
+      { "q": "记住画面后，容易把原诗说成自己的话怎么办？", "a": "说明还需要增加“逐字核对 + 闭卷提取”。先用画面找到对应句子，再检查用字、语序和标点；凡是说成大意的句子，都重新遮住原文完整背一次，并把它列为下次复习的重点。" },
+      { "q": "这首诗需要复习多少遍才能长期记住？", "a": "没有固定遍数。可以先按当天、第二天、第三天、第七天复习，再根据回忆速度和准确率调整。间隔之后仍能完整背出，比同一时间连续重复很多遍更能说明掌握程度。" }
+    ]
+  },
+  "es": {
+    "title": "Cómo memorizar un poema: Jing Ye Si en 4 imágenes | Loci Lab",
+    "description": "Aprende a memorizar un poema con anclas visuales, una ruta de recuerdo y recuperación activa. Ejemplo completo con Jing Ye Si de Li Bai y animación de 71,8 s.",
+    "h1": "Cómo memorizar un poema: convierte Jing Ye Si en cuatro escenas",
+    "lede": "Repetir una y otra vez las mismas palabras no siempre garantiza que puedas recuperarlas sin mirar. Este ejemplo con el poema de Li Bai muestra cómo combinar imágenes concretas, una ruta visual y práctica de recuperación.",
+    "body": [
+      { "type": "p", "text": "《静夜思》 tiene solo veinte caracteres distribuidos en cuatro versos, pero reconocerlo al leerlo no equivale a poder recitarlo en orden. El método siguiente no sustituye la pronunciación ni la comprensión del significado: crea señales para encontrar cada verso y pasar de una escena a la siguiente." },
+      { "type": "video", "src": "/assets/videos/jingyesi.mp4", "poster": "/assets/guides/jingyesi-poster.jpg", "caption": "Animación mnemotécnica en chino de 71,8 segundos, con narración y texto en pantalla en chino. Observa las cuatro anclas y después intenta recitar cada verso sin leerlo." },
+      { "type": "h2", "text": "Paso 1: elige una imagen concreta para cada verso" },
+      { "type": "p", "text": "Primero lee el poema en voz alta y comprueba el significado básico. Después selecciona una imagen fácil de visualizar para cada verso. En este caso, las anclas son la luz de la luna, la escarcha, la luna y el pensamiento del hogar." },
+      { "type": "table", "headers": ["Orden", "Verso", "Imagen", "Pregunta de recuerdo"], "rows": [
+        ["1", "床前明月光", "Luz lunar brillante en el suelo frente a la cama", "¿Qué brilla ante la cama?"],
+        ["2", "疑是地上霜", "Una mancha blanca como escarcha en el suelo", "¿A qué parece parecerse esa luz?"],
+        ["3", "举头望明月", "El poeta levanta la cabeza hacia la luna", "¿Qué ve al mirar arriba?"],
+        ["4", "低头思故乡", "Baja la cabeza y piensa en su casa", "¿En qué piensa al bajar la cabeza?"]
+      ] },
+      { "type": "callout", "text": "Las imágenes son señales de memoria, no una traducción literal exacta. La escarcha conecta con 霜 y el hogar con 故乡. Después de recuperar la escena, compara siempre tus palabras con el texto original." },
+      { "type": "h2", "text": "Paso 2: une las cuatro imágenes en una ruta" },
+      { "type": "p", "text": "Cuatro imágenes sueltas pueden aparecer desordenadas. Por eso conviene recorrerlas siempre en el mismo orden: la luz junto a la cama, la escarcha en el suelo, la luna por la ventana y, finalmente, el pensamiento del hogar. Un solo cuarto con cuatro posiciones fijas basta para este poema." },
+      { "type": "ol", "items": [
+        "Observa la luz de la luna junto a la cama.",
+        "Mira la mancha blanca que parece escarcha.",
+        "Sigue la mirada hacia arriba hasta la luna.",
+        "Baja con la cabeza del poeta hasta la imagen del hogar."
+      ] },
+      { "type": "p", "text": "Para poemas largos o varias composiciones, utiliza lugares distintos de una ruta conocida en vez de acumular todas las imágenes en una misma habitación. Los [ejemplos de palacios de memoria](guide:memory-palace-examples) muestran cómo distribuir material secuencial sin crear ambigüedad." },
+      { "type": "h2", "text": "Paso 3: codifica también el autor" },
+      { "type": "p", "text": "El nombre del autor puede tener su propia imagen. Aquí, 李白 se convierte en **una ciruela 李 sobre una nube blanca 白**. Es un código deliberadamente sencillo: la ciruela aporta 李 y el blanco de la nube aporta 白." },
+      { "type": "callout", "text": "No se trata de una explicación etimológica del nombre ni de afirmar que 白 signifique “nube”. Es solo una señal reversible: ciruela + nube blanca → 李白." },
+      { "type": "h2", "text": "Paso 4: recupera el poema con el texto oculto" },
+      { "type": "p", "text": "Después de ver la ruta una vez, oculta el poema y deja únicamente las cuatro escenas. Responde a las preguntas de la tabla y di cada verso completo en voz alta. Si te atascas, no releas inmediatamente: intenta localizar qué imagen o transición falta y descubre solo ese verso." },
+      { "type": "ul", "items": [
+        "Recuerda al autor desde la ciruela y la nube blanca.",
+        "Recorre las cuatro posiciones en orden.",
+        "Di cada verso completo antes de comprobarlo.",
+        "Anota cualquier verso en el que hayas dudado, aunque al final lo hayas recordado."
+      ] },
+      { "type": "p", "text": "Esto es [recuperación activa](guide:active-recall): el esfuerzo importante aparece al extraer la respuesta de la memoria, no al mirar de nuevo la animación. La familiaridad que produce releer no demuestra que puedas producir el texto sin ayuda." },
+      { "type": "h2", "text": "Un calendario sencillo de repaso" },
+      { "type": "p", "text": "Tras la primera recitación sin texto, repasa el mismo día, al día siguiente, a los tres días y a los siete días. Acorta el intervalo de los versos lentos y aumenta el de aquellos que recuperas con precisión y velocidad. Incluye siempre el autor y el título." },
+      { "type": "p", "text": "La guía de [repetición espaciada](guide:spaced-repetition) explica cómo ajustar los intervalos según los resultados reales. Un calendario fijo es un punto de partida, no una garantía de retención." },
+      { "type": "h2", "text": "Aplica el método al siguiente poema" },
+      { "type": "p", "text": "Con cada nuevo poema, comprende y lee primero el texto; después elige una imagen por verso, conéctalas en orden y recita con el texto oculto. Las líneas abstractas pueden necesitar una palabra clave o una señal de sonido: no es necesario convertir cada carácter en un dibujo." },
+      { "type": "p", "text": "Si quieres planificar una ruta más larga, el [planificador de palacios de memoria](tool:palace-planner) permite colocar ideas en una secuencia personal. Para un poema de cuatro versos, una escena clara y la práctica de recuperación suelen ser suficientes." }
+    ],
+    "faqs": [
+      { "q": "¿Funciona este método para que un niño memorice Jing Ye Si?", "a": "Sí, sobre todo si el niño elige o dibuja las imágenes. Conviene trabajar primero la pronunciación y el significado, usar las cuatro escenas como pistas y hacer sesiones cortas. El código debe ayudar a volver al poema original, no sustituirlo por una historia inventada." },
+      { "q": "¿Qué hago si las imágenes me hacen parafrasear en lugar de recitar exactamente?", "a": "Necesitas combinar las imágenes con comprobación literal y recuperación sin texto. Usa la escena para localizar el verso, revisa después los caracteres y el orden, y repite sin mirar cualquier línea que hayas convertido en una paráfrasis." },
+      { "q": "¿Cuántas veces debo repasar el poema?", "a": "No hay un número fijo que garantice recordarlo siempre. Empieza con repasos el mismo día, al siguiente, a los tres y a los siete días, y ajústalos según tu velocidad y precisión. Recuperar el poema completo después de un intervalo es más útil que repetirlo muchas veces seguidas." }
+    ]
+  }
+}

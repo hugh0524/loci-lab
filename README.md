@@ -5,7 +5,7 @@
 Cloudflare Pages 只发布 `dist/`。
 
 当前工具数：1
-当前指南数：10
+当前指南数：11
 
 ## 目录结构
 
@@ -68,7 +68,8 @@ npm run check         # 只跑自检
 1. 在 `data/guides/` 新建 `<order>-<slug>.json`，字段参照现有指南：`slug` / `order` / `cluster` /
    `updated` / `related`，以及 `en` / `zh` / `es` 三个语言块。
 2. 每个语言块包含 `title` / `description` / `h1` / `lede` / `body` / `faqs`。`body` 支持
-   `p`、`h2`、`h3`、`ul`、`ol`、`callout`、`table` 七种块。
+   `p`、`h2`、`h3`、`ul`、`ol`、`callout`、`table`、`video` 八种块。`video` 需填写
+   `/assets/` 下的 `src`、`poster` 和当前语言的 `caption`，构建时会检查资源是否存在。
 3. 正文可用 `**粗体**`、`[文字](guide:另一篇slug)`、`[文字](tool:palace-planner)` 和
    `[文字](https://example.com)`；构建会检查指南和工具内链是否存在。
 4. `related` 填写 3 个相关指南 slug；`tool` 可选，目前只应填已经上线的 `palace-planner`。
