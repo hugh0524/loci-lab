@@ -4,6 +4,12 @@
   "miniProgramName": "知易记忆",
   "qrImage": "",
   "urlLink": "",
+  "guideTargets": {
+    "palace": "palace-planner",
+    "numbers": "num-code",
+    "review": "review-schedule",
+    "language": "letter-code"
+  },
   "targets": {
     "home": {
       "page": "pages/home/index",
@@ -11,10 +17,30 @@
     },
     "palace-planner": {
       "page": "package-second/pages/palace-tool/index",
+      "qrImage": "/assets/qr/palace-planner.jpg",
       "step2Key": "cta.palaceStep2"
+    },
+    "num-code": {
+      "page": "pages/num-code/index",
+      "qrImage": "/assets/qr/num-code.jpg",
+      "titleKey": "cta.numCodeTitle",
+      "bodyKey": "cta.numCodeBody",
+      "step2Key": "cta.numCodeStep2",
+      "step3Key": "cta.numCodeStep3"
+    },
+    "letter-code": {
+      "page": "pages/letter-code/index",
+      "qrImage": "/assets/qr/letter-code.jpg",
+      "titleKey": "cta.letterCodeTitle",
+      "bodyKey": "cta.letterCodeBody",
+      "step2Key": "cta.letterCodeStep2",
+      "step3Key": "cta.letterCodeStep3"
     },
     "review-schedule": {
       "page": "pages/schedule/index",
+      "qrImage": "/assets/qr/review-schedule.jpg",
+      "titleKey": "cta.reviewTitle",
+      "bodyKey": "cta.reviewBody",
       "step2Key": "cta.reviewStep2"
     },
     "awaken": {

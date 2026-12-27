@@ -1,0 +1,103 @@
+{
+  "slug": "letter-code-table-preview",
+  "order": 14,
+  "cluster": "language",
+  "updated": "2026-12-27",
+  "related": ["how-to-memorize-vocabulary", "how-to-memorize-a-poem", "active-recall"],
+  "en": {
+    "title": "Letter Code Table Preview: A–F, full alphabet and combos in the mini program | Loci Lab",
+    "description": "Preview six single-letter memory codes from the Chinese letter encoding table and learn how alphabet pegs support vocabulary memory. Scan for the full table in WeChat.",
+    "h1": "Letter code table preview: A–F",
+    "lede": "Turn letters into familiar pictures through shape, sound or meaning. This page previews six examples; the full 26-letter table and letter combinations are in the WeChat mini program.",
+    "body": [
+      { "type": "p", "text": "Letter codes work like number pegs: each letter becomes a stable image, so an abstract sequence can be stored as a scene. The Chinese table uses several routes—English meaning, Chinese homophones and visual shape—which means the method label matters when you review an image." },
+      { "type": "h2", "text": "Preview: A–F" },
+      { "type": "table", "headers": ["Letter", "Chinese code word", "Method"], "rows": [
+        ["A", "苹果 · apple", "meaning"],
+        ["B", "笔 · pen", "homophone"],
+        ["C", "月亮 · moon", "shape"],
+        ["D", "笛子 · flute", "shape"],
+        ["E", "鹅 · goose", "shape"],
+        ["F", "斧头 · axe", "shape"]
+      ] },
+      { "type": "callout", "text": "Only A–F are previewed here. The mini program contains all 26 single-letter codes plus combination codes and images; availability follows its current membership rules." },
+      { "type": "cta", "target": "letter-code" },
+      { "type": "h2", "text": "Practice retrieval, not just recognition" },
+      { "type": "ol", "items": [
+        "Look at A–F and recall the image without reading the code word.",
+        "Cover the table and reverse the process: picture the object and name the letter.",
+        "Use a few codes in a short vocabulary list before expanding to combinations."
+      ] },
+      { "type": "h2", "text": "Single letters and combinations serve different jobs" },
+      { "type": "p", "text": "Single-letter pegs are useful for short sequences and for building the alphabet baseline. Letter combinations such as common syllables can encode more information per image, but they require their own fixed mappings. Keep one mapping per code during a review cycle." }
+    ],
+    "faqs": [
+      { "q": "Why are only A–F shown on the website?", "a": "These six entries are a preview of the coding style. The complete alphabet, combination codes and images are in the WeChat mini program." },
+      { "q": "Can I use letter codes to memorize English vocabulary?", "a": "Yes, as one retrieval aid. Encode the spelling or a difficult syllable, connect it to the meaning and still practise pronunciation and usage. The code does not replace those skills." }
+    ]
+  },
+  "zh": {
+    "title": "字母编码表预览：A–F，完整 26 字母与组合码扫码查看 | Loci Lab",
+    "description": "预览字母编码表 A–F 六组示例，了解如何用象形、谐音和意义把字母变成图像；完整 26 个单字母及组合编码可扫码进入微信小程序查看。",
+    "h1": "字母编码表预览：先看 A–F",
+    "lede": "用象形、谐音或意义把字母变成熟悉画面。网页只预览六组，完整 26 个单字母和字母组合编码请扫码进入微信小程序查看。",
+    "body": [
+      { "type": "p", "text": "字母编码和数字桩类似：给每个字母固定一个图像，抽象顺序就能变成可以放置和回忆的场景。这套中文编码同时使用英文意义、中文谐音和字形联想，复习时不仅要看图，也要记住它采用的是哪种转换方式。" },
+      { "type": "h2", "text": "先预览 A–F 六组" },
+      { "type": "table", "headers": ["字母", "编码词", "编码方式"], "rows": [
+        ["A", "苹果", "意义：apple"],
+        ["B", "笔", "谐音"],
+        ["C", "月亮", "象形：C 像弯月"],
+        ["D", "笛子", "象形：D 像竖笛"],
+        ["E", "鹅", "象形"],
+        ["F", "斧头", "象形"]
+      ] },
+      { "type": "callout", "text": "网页只展示 A–F。完整 26 个单字母编码、组合编码和图片在小程序中；具体查看权限以小程序当前规则为准。" },
+      { "type": "cta", "target": "letter-code" },
+      { "type": "h2", "text": "练习时要做提取，而不是反复看" },
+      { "type": "ol", "items": [
+        "只看 A–F，不读编码词，先回忆对应画面。",
+        "遮住表格反向练：想象物体，再说出字母。",
+        "先用少量编码记短清单，熟练后再扩展到字母组合。"
+      ] },
+      { "type": "h2", "text": "单字母和组合码用途不同" },
+      { "type": "p", "text": "单字母桩适合短序列，也是整套编码的基础；常见音节等字母组合能用一个画面承载更多信息，但需要单独记住固定映射。同一轮复习里，一个编码只保留一个稳定画面。" }
+    ],
+    "faqs": [
+      { "q": "为什么网页只展示 A–F？", "a": "这六组用于预览编码风格。完整 26 个单字母、字母组合和对应图片放在微信小程序中，扫码即可进入。" },
+      { "q": "字母编码能用来背英语单词吗？", "a": "可以作为拼写或难记音节的提取线索，再和词义连接；但仍要练习发音、语境和实际使用，编码不能替代这些学习环节。" }
+    ]
+  },
+  "es": {
+    "title": "Vista previa de códigos de letra: A–F; alfabeto completo y combinaciones en el mini programa | Loci Lab",
+    "description": "Mira seis códigos de letra individuales de la tabla china y aprende cómo las anclas alfabéticas ayudan al vocabulario. Escanea para consultar la tabla completa en WeChat.",
+    "h1": "Vista previa de códigos de letra: A–F",
+    "lede": "Convierte letras en imágenes familiares mediante la forma, el sonido o el significado. Esta página muestra seis ejemplos; los 26 códigos y las combinaciones están en el mini programa de WeChat.",
+    "body": [
+      { "type": "p", "text": "Los códigos de letra funcionan como las anclas numéricas: cada letra recibe una imagen estable y una secuencia abstracta puede guardarse como una escena. La tabla china usa varias rutas —significado en inglés, homófonos chinos y forma visual—, por lo que conviene recordar también el método de cada código." },
+      { "type": "h2", "text": "Vista previa: A–F" },
+      { "type": "table", "headers": ["Letra", "Palabra en chino", "Método"], "rows": [
+        ["A", "苹果 · manzana", "significado: apple"],
+        ["B", "笔 · bolígrafo", "homófono"],
+        ["C", "月亮 · luna", "forma"],
+        ["D", "笛子 · flauta", "forma"],
+        ["E", "鹅 · ganso", "forma"],
+        ["F", "斧头 · hacha", "forma"]
+      ] },
+      { "type": "callout", "text": "Aquí solo aparecen A–F. El mini programa incluye los 26 códigos individuales, las combinaciones y sus imágenes; el acceso sigue sus reglas vigentes." },
+      { "type": "cta", "target": "letter-code" },
+      { "type": "h2", "text": "Practica la recuperación, no solo el reconocimiento" },
+      { "type": "ol", "items": [
+        "Mira A–F y recupera la imagen sin leer la palabra clave.",
+        "Tapa la tabla y haz el recorrido inverso: imagina el objeto y nombra la letra.",
+        "Usa algunos códigos en una lista corta de vocabulario antes de pasar a las combinaciones."
+      ] },
+      { "type": "h2", "text": "Las letras sueltas y las combinaciones tienen trabajos distintos" },
+      { "type": "p", "text": "Las anclas de una sola letra sirven para secuencias cortas y para construir la base alfabética. Las combinaciones, como sílabas frecuentes, pueden codificar más información por imagen, pero necesitan sus propias asignaciones fijas. Mantén un solo mapa por código durante cada ciclo de repaso." }
+    ],
+    "faqs": [
+      { "q": "¿Por qué el sitio muestra solo A–F?", "a": "Son seis ejemplos para conocer el estilo. El alfabeto completo, las combinaciones y las imágenes están en el mini programa de WeChat." },
+      { "q": "¿Los códigos de letra sirven para memorizar vocabulario inglés?", "a": "Sí, como ayuda de recuperación para la ortografía o una sílaba difícil. Vincula el código con el significado y sigue practicando pronunciación y uso; no sustituyen esas habilidades." }
+    ]
+  }
+}

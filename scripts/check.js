@@ -201,6 +201,38 @@ for (const guide of guides) {
   }
 }
 
+/* ---------- 7c. 中文指南都要有小程序码，编码表只能少量预览 ---------- */
+const previewLimits = {
+  "number-code-table-preview": 10,
+  "letter-code-table-preview": 6
+};
+for (const guide of guides) {
+  const zhHtml = fs.readFileSync(outFile("zh", `guides/${guide.slug}.html`), "utf8");
+  if ((zhHtml.match(/class="mini-cta"/g) || []).length !== 1) {
+    fail(`中文指南 ${guide.slug} 应有且仅有一个小程序 CTA`);
+  }
+  if (!zhHtml.includes('class="mini-cta-qr"')) {
+    fail(`中文指南 ${guide.slug} 的小程序 CTA 缺少二维码图片`);
+  }
+  for (const lang of LANGS.filter((item) => item !== "zh")) {
+    const html = fs.readFileSync(outFile(lang, `guides/${guide.slug}.html`), "utf8");
+    if (html.includes('class="mini-cta"')) {
+      fail(`${lang} 指南 ${guide.slug} 不应渲染微信小程序 CTA`);
+    }
+  }
+  const previewLimit = previewLimits[guide.slug];
+  if (previewLimit) {
+    for (const lang of LANGS) {
+      const table = guide[lang].body.find((block) => block.type === "table");
+      if (!table || !Array.isArray(table.rows)) {
+        fail(`${guide.slug} 的 ${lang} 预览页缺少编码表`);
+      } else if (table.rows.length > previewLimit) {
+        fail(`${guide.slug} 的 ${lang} 编码预览最多展示 ${previewLimit} 行，实际 ${table.rows.length} 行；完整内容应引导到小程序`);
+      }
+    }
+  }
+}
+
 /* ---------- 8. dist 不得包含源文件 ---------- */
 const forbidden = ["scripts", "data", "site", "README.md", "build.sh", "package.json", ".gitignore"];
 for (const name of forbidden) {

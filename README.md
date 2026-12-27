@@ -5,7 +5,7 @@
 Cloudflare Pages 只发布 `dist/`。
 
 当前工具数：1
-当前指南数：12
+当前指南数：14
 
 ## 目录结构
 
@@ -42,6 +42,7 @@ Cloudflare Pages 只发布 `dist/`。
 - `urlLink` 为空时不显示跳转按钮，只显示微信搜索与操作步骤；配置后才出现“打开微信小程序”。
 - `qrImage` 可填 `/assets/qr/xxx.png`，图片放到 `site/assets/qr/`；构建会检查文件是否存在。
 - 二维码和 URL Link 都可按 target 单独覆盖；未配置时使用顶层默认值。
+- `guideTargets` 按指南主题设置默认承接页；单篇可用 `ctaTarget` 覆盖，正文已有内联 `cta` 时不会重复追加。
 - 不要放未经验证的占位链接或假二维码。
 
 ## 构建
@@ -68,11 +69,13 @@ npm run check         # 只跑自检
 1. 在 `data/guides/` 新建 `<order>-<slug>.json`，字段参照现有指南：`slug` / `order` / `cluster` /
    `updated` / `related`，以及 `en` / `zh` / `es` 三个语言块。
 2. 每个语言块包含 `title` / `description` / `h1` / `lede` / `body` / `faqs`。`body` 支持
-   `p`、`h2`、`h3`、`ul`、`ol`、`callout`、`table`、`video` 八种块。`video` 需填写
+   `p`、`h2`、`h3`、`ul`、`ol`、`callout`、`table`、`video`、`cta` 九种块。`video` 需填写
    `/assets/` 下的 `src`、`poster` 和当前语言的 `caption`，构建时会检查资源是否存在。
+   `cta` 通过 `target` 指向 `data/cta.json` 中的小程序承接配置，且只在启用的语言中渲染。
 3. 正文可用 `**粗体**`、`[文字](guide:另一篇slug)`、`[文字](tool:palace-planner)` 和
    `[文字](https://example.com)`；构建会检查指南和工具内链是否存在。
 4. `related` 填写 3 个相关指南 slug；`tool` 可选，目前只应填已经上线的 `palace-planner`。
+   配置 `tool` 且没有内联 `cta` 时，会在工具卡后自动追加该工具的中文小程序码。
 5. 同步更新 README 的「当前指南数」，运行 `./build.sh`。首页指南卡片、目录、FAQ 结构化数据、
    canonical/hreflang、sitemap 和相关阅读会自动生成。
 

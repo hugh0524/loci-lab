@@ -22,7 +22,7 @@
   --shadow: 0 14px 36px rgba(74, 55, 32, 0.08);
   --radius: 18px;
   --radius-sm: 9px;
-  --max: 72rem;
+  --max: 80rem;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
     "Songti SC", serif;
   --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue",
@@ -794,6 +794,11 @@ html {
 
   .mini-cta-guide {
     flex-direction: column;
+    align-items: center;
+  }
+
+  .mini-cta-guide ol {
+    width: 100%;
   }
 }
 
@@ -1238,7 +1243,7 @@ html {
 
 .crumb,
 .guide-head {
-  max-width: 65rem;
+  max-width: var(--max);
   margin-inline: auto;
 }
 
@@ -1247,15 +1252,17 @@ html {
 }
 
 .guide-head h1 {
-  max-width: 54rem;
+  max-width: 60rem;
 }
 
 .guide-layout {
-  grid-template-columns: 13rem minmax(0, 48rem);
-  justify-content: center;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: clamp(1.75rem, 3vw, 2.75rem);
+  justify-content: stretch;
 }
 
 .guide-sidebar {
+  top: 5.25rem;
   padding: 1rem;
   border: 1px solid var(--line-soft);
   border-radius: 14px;
@@ -1263,12 +1270,23 @@ html {
 }
 
 .guide-article {
-  max-width: 48rem;
+  max-width: none;
   padding: clamp(1.5rem, 3.4vw, 2.9rem);
   border: 1px solid var(--line-soft);
   border-radius: 22px;
   background: var(--card);
   box-shadow: 0 10px 32px rgba(74, 55, 32, 0.055);
+}
+
+.guide-article > p,
+.guide-article > ul,
+.guide-article > ol {
+  max-width: 52rem;
+}
+
+.guide-toc ol {
+  max-height: calc(100vh - 8rem);
+  overflow-y: auto;
 }
 
 .guide-article h2 {
@@ -1353,6 +1371,11 @@ html {
     padding: 0;
     border: 0;
     background: transparent;
+  }
+
+  .guide-toc ol {
+    max-height: none;
+    overflow: visible;
   }
 
   .guide-article {

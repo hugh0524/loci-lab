@@ -1,0 +1,115 @@
+{
+  "slug": "number-code-table-preview",
+  "order": 13,
+  "cluster": "numbers",
+  "updated": "2026-12-27",
+  "related": ["how-to-memorize-numbers", "number-peg-system", "major-system"],
+  "en": {
+    "title": "Number Code Table Preview: 00–09, full 00–99 in the mini program | Loci Lab",
+    "description": "Preview the first ten entries of the Chinese two-digit number code table, learn how number pegs work, and scan to view all 100 codes in the WeChat mini program.",
+    "h1": "Number code table preview: 00–09",
+    "lede": "Turn abstract digits into concrete pictures. This page shows only the first ten examples; the complete 00–99 table and image details live in the WeChat mini program.",
+    "body": [
+      { "type": "p", "text": "A number peg system gives each two-digit group a fixed image. When you need to remember a list, convert each item into a picture and attach it to the corresponding peg or place it along a memory route. The word itself is not the memory method; the vivid image and repeated retrieval are." },
+      { "type": "h2", "text": "Preview: 00–09" },
+      { "type": "table", "headers": ["Number", "Chinese code word", "Meaning in English"], "rows": [
+        ["00", "眼镜", "glasses"],
+        ["01", "小树", "small tree"],
+        ["02", "铃儿", "bell"],
+        ["03", "三脚凳", "three-legged stool"],
+        ["04", "小汽车", "car"],
+        ["05", "手套", "glove"],
+        ["06", "手枪", "toy-like pistol"],
+        ["07", "特工", "secret agent"],
+        ["08", "溜冰鞋", "roller skates"],
+        ["09", "猫", "cat"]
+      ] },
+      { "type": "callout", "text": "Only 00–09 are shown here. The mini program contains the full 00–99 table with images and association details; access and review rules follow the mini program’s current membership settings." },
+      { "type": "cta", "target": "num-code" },
+      { "type": "h2", "text": "How to use these codes" },
+      { "type": "ol", "items": [
+        "Start with ten codes. Cover the word column, see the number and recall the image.",
+        "Practice in both directions: number to image and image back to number.",
+        "Once the first group is automatic, add more codes in the mini program instead of memorizing all 100 at once."
+      ] },
+      { "type": "h2", "text": "Number pegs and the Major system are different" },
+      { "type": "p", "text": "This table is a fixed number-to-word list. The Major system instead maps digits to consonant sounds and lets you build words yourself. You can use either approach, but do not mix two different images for the same number during the same recall task." }
+    ],
+    "faqs": [
+      { "q": "Why does the website show only ten number codes?", "a": "The table is a preview, so you can see whether the coding style fits you. The full 00–99 table, images and practice details are available in the WeChat mini program." },
+      { "q": "Should I memorize all 100 codes before starting?", "a": "No. Learn a small group, practice retrieval and use those codes in a simple list. Add more only after the current group becomes automatic." }
+    ]
+  },
+  "zh": {
+    "title": "数字编码表预览：00–09，完整 00–99 扫码查看 | Loci Lab",
+    "description": "预览两位数字编码表的前 10 组，了解数字桩如何把抽象数字变成图像；完整 00–99 编码、图片和联想细节可扫码进入微信小程序查看。",
+    "h1": "数字编码表预览：先看 00–09",
+    "lede": "把抽象数字换成具体画面。网页只公开前 10 组示例，完整 00–99 编码表和图像细节请扫码进入微信小程序查看。",
+    "body": [
+      { "type": "p", "text": "数字桩的做法，是给每一组两位数字固定一个图像。记材料时，把要记的内容转成画面，再和数字桩连接，或放进熟悉的记忆路线。真正帮助提取的是鲜明画面与反复回忆，而不是只把编码词读一遍。" },
+      { "type": "h2", "text": "先预览 00–09 十组" },
+      { "type": "table", "headers": ["数字", "编码词", "画面提示"], "rows": [
+        ["00", "眼镜", "一副眼镜"],
+        ["01", "小树", "一棵小树"],
+        ["02", "铃儿", "一只铃铛"],
+        ["03", "三脚凳", "三条腿的凳子"],
+        ["04", "小汽车", "一辆小汽车"],
+        ["05", "手套", "一只手套"],
+        ["06", "手枪", "一把手枪"],
+        ["07", "特工", "一名特工"],
+        ["08", "溜冰鞋", "一双溜冰鞋"],
+        ["09", "猫", "一只猫"]
+      ] },
+      { "type": "callout", "text": "网页只展示 00–09。完整 00–99 编码表、图片和联想细节在小程序中；具体查看与训练权限以小程序当前规则为准。" },
+      { "type": "cta", "target": "num-code" },
+      { "type": "h2", "text": "怎么练才不容易忘" },
+      { "type": "ol", "items": [
+        "先学 10 组：遮住编码词，只看数字，回忆它对应的画面。",
+        "双向练习：既能由数字想到图像，也能由图像反推数字。",
+        "熟练后再到小程序继续增加，不要一开始就一次性硬背 100 组。"
+      ] },
+      { "type": "h2", "text": "它和 Major 系统不是同一套" },
+      { "type": "p", "text": "这张表是固定的“数字→编码词”数字桩；Major 系统则是把数字映射成辅音，再自行组成单词。两种方法都能用，但在同一轮记忆里，不要给同一个数字混用两个不同画面。" }
+    ],
+    "faqs": [
+      { "q": "为什么网页只展示 10 组数字编码？", "a": "这里是预览区，用来确认编码风格是否适合你。完整 00–99 编码、图片和训练细节放在微信小程序中，扫码即可进入对应页面。" },
+      { "q": "要先背完 100 组才能用吗？", "a": "不需要。先掌握一小组，做双向提取，再用这些编码记简短清单；当前一组能稳定反应后再扩充。" }
+    ]
+  },
+  "es": {
+    "title": "Vista previa de códigos numéricos: 00–09; tabla completa en el mini programa | Loci Lab",
+    "description": "Mira las primeras diez entradas de la tabla china de códigos numéricos, aprende cómo funcionan las anclas y escanea para ver las 100 en el mini programa de WeChat.",
+    "h1": "Vista previa de códigos numéricos: 00–09",
+    "lede": "Convierte dígitos abstractos en imágenes concretas. Esta página muestra solo diez ejemplos; la tabla completa 00–99 y los detalles visuales están en el mini programa de WeChat.",
+    "body": [
+      { "type": "p", "text": "Un sistema de anclas numéricas asigna una imagen fija a cada grupo de dos dígitos. Para recordar una lista, convierte cada elemento en una imagen y lo vincula a su ancla o a una ruta conocida. La palabra por sí sola no basta: hacen falta una imagen vívida y recuperaciones repetidas." },
+      { "type": "h2", "text": "Vista previa: 00–09" },
+      { "type": "table", "headers": ["Número", "Palabra en chino", "Significado en español"], "rows": [
+        ["00", "眼镜", "gafas"],
+        ["01", "小树", "árbol pequeño"],
+        ["02", "铃儿", "campanilla"],
+        ["03", "三脚凳", "taburete de tres patas"],
+        ["04", "小汽车", "coche"],
+        ["05", "手套", "guante"],
+        ["06", "手枪", "pistola"],
+        ["07", "特工", "agente secreto"],
+        ["08", "溜冰鞋", "patines"],
+        ["09", "猫", "gato"]
+      ] },
+      { "type": "callout", "text": "Aquí solo aparecen 00–09. El mini programa incluye la tabla completa 00–99 con imágenes y asociaciones; el acceso y la práctica siguen las reglas vigentes del mini programa." },
+      { "type": "cta", "target": "num-code" },
+      { "type": "h2", "text": "Cómo usar estos códigos" },
+      { "type": "ol", "items": [
+        "Empieza con diez códigos: tapa la palabra, mira el número y recupera la imagen.",
+        "Practica en ambas direcciones: número a imagen e imagen a número.",
+        "Añade más códigos en el mini programa solo cuando el grupo actual sea automático."
+      ] },
+      { "type": "h2", "text": "Las anclas numéricas y el sistema mayor son distintos" },
+      { "type": "p", "text": "Esta tabla es una lista fija de número a palabra. El sistema mayor asigna dígitos a sonidos consonánticos y permite formar tus propias palabras. Puedes usar ambos enfoques, pero no mezcles dos imágenes distintas para el mismo número en una misma tarea de recuerdo." }
+    ],
+    "faqs": [
+      { "q": "¿Por qué el sitio muestra solo diez códigos?", "a": "Es una vista previa para que compruebes el estilo de codificación. La tabla completa 00–99, las imágenes y los detalles de práctica están en el mini programa de WeChat." },
+      { "q": "¿Necesito memorizar los 100 códigos antes de empezar?", "a": "No. Aprende un grupo pequeño, practica la recuperación y úsalo en una lista sencilla. Amplía solo cuando reacciones sin esfuerzo ante el grupo actual." }
+    ]
+  }
+}

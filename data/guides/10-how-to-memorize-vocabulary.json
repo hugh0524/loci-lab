@@ -3,7 +3,7 @@
   "order": 10,
   "cluster": "language",
   "updated": "2026-12-27",
-  "related": ["active-recall", "spaced-repetition", "memory-palace-for-studying"],
+  "related": ["active-recall", "spaced-repetition", "letter-code-table-preview"],
   "en": {
     "title": "How to Memorize Vocabulary Without Forgetting How to Use It | Loci Lab",
     "description": "Build vocabulary that stays usable: combine retrieval, spaced review, context, collocations and selective mnemonic images without relying on translation lists alone.",

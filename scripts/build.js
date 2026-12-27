@@ -252,6 +252,13 @@ function renderGuideBlocks(blocks, lang) {
     if (block.type === "callout") {
       return `<aside class="callout"><p>${inlineHtml(block.text, lang)}</p></aside>`;
     }
+    if (block.type === "cta") {
+      const target = String(block.target || "");
+      if (!cta.targets || !cta.targets[target]) {
+        throw new Error(`指南 CTA block 指向不存在的 target：${target}`);
+      }
+      return ctaHtml(lang, target);
+    }
     if (block.type === "table") {
       const head = block.headers.map((cell) => `<th scope="col">${inlineHtml(cell, lang)}</th>`).join("");
       const rows = block.rows.map((row) =>
@@ -324,16 +331,22 @@ function guideRelatedHtml(guide, lang) {
 }
 
 function guideToolHtml(guide, lang) {
-  if (!guide.tool) return "";
-  const tool = tools.find((item) => item.slug === guide.tool);
-  if (!tool) throw new Error(`${guide.slug} 指向不存在的工具：${guide.tool}`);
-  const meta = tool[lang];
-  return `<aside class="guide-tool">
-    <p class="kicker">${esc(t(lang, "guide.freeTool"))}</p>
-    <h2>${esc(meta.title)}</h2>
-    <p>${esc(meta.excerpt)}</p>
-    <a class="hero-cta" href="${langPath(lang, tool.url)}">${esc(t(lang, "guide.openTool"))} →</a>
-  </aside>`;
+  let toolCard = "";
+  if (guide.tool) {
+    const tool = tools.find((item) => item.slug === guide.tool);
+    if (!tool) throw new Error(`${guide.slug} 指向不存在的工具：${guide.tool}`);
+    const meta = tool[lang];
+    toolCard = `<aside class="guide-tool">
+      <p class="kicker">${esc(t(lang, "guide.freeTool"))}</p>
+      <h2>${esc(meta.title)}</h2>
+      <p>${esc(meta.excerpt)}</p>
+      <a class="hero-cta" href="${langPath(lang, tool.url)}">${esc(t(lang, "guide.openTool"))} →</a>
+    </aside>`;
+  }
+  const hasInlineCta = (guide[lang].body || []).some((block) => block.type === "cta");
+  const ctaTarget = guide.ctaTarget || guide.tool || (cta.guideTargets || {})[guide.cluster] || "";
+  const ctaBlock = !hasInlineCta && ctaTarget ? ctaHtml(lang, ctaTarget) : "";
+  return `${toolCard}${ctaBlock}`;
 }
 
 function guideSchema(guide, meta, lang, page) {
@@ -376,6 +389,9 @@ function ctaHtml(lang, targetKey) {
   const qrImage = target.qrImage || cta.qrImage || "";
   const urlLink = target.urlLink || cta.urlLink || "";
   const step2Key = target.step2Key || "cta.genericStep2";
+  const step3Key = target.step3Key || "cta.step3";
+  const titleKey = target.titleKey || "cta.title";
+  const bodyKey = target.bodyKey || "cta.body";
 
   if (qrImage) {
     const qrPath = path.join(SITE_DIR, qrImage.replace(/^\//, ""));
@@ -396,8 +412,8 @@ function ctaHtml(lang, targetKey) {
     `<aside class="mini-cta" data-cta-target="${esc(targetKey)}" data-cta-platform="${esc(cta.platform)}" data-mini-page="${esc(target.page)}">`,
     `<div class="mini-cta-copy">`,
     `<p class="kicker">${translate("cta.kicker")}</p>`,
-    `<h2>${translate("cta.title")}</h2>`,
-    `<p>${translate("cta.body")}</p>`,
+    `<h2>${translate(titleKey)}</h2>`,
+    `<p>${translate(bodyKey)}</p>`,
     openLink,
     `</div>`,
     `<div class="mini-cta-guide">`,
@@ -405,7 +421,7 @@ function ctaHtml(lang, targetKey) {
     `<ol>`,
     `<li>${translate("cta.step1")}</li>`,
     `<li>${translate(step2Key)}</li>`,
-    `<li>${translate("cta.step3")}</li>`,
+    `<li>${translate(step3Key)}</li>`,
     `</ol>`,
     `</div>`,
     `</aside>`
