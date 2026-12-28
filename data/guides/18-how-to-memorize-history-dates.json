@@ -1,0 +1,521 @@
+{
+  "slug": "how-to-memorize-history-dates",
+  "order": 18,
+  "cluster": "numbers",
+  "updated": "2026-12-28",
+  "related": [
+    "how-to-memorize-numbers",
+    "major-system",
+    "active-recall"
+  ],
+  "en": {
+    "title": "How to Memorize History Dates: Events, Years and Timelines | Loci Lab",
+    "description": "Learn how to memorize history dates by linking events to vivid images, chunking years with number codes and testing both directions. Includes four worked examples.",
+    "h1": "How to memorize history dates without mixing up events",
+    "lede": "A date is not a string of digits to memorize in isolation. Attach the year to a clear event image, encode only the digits you need, then retrieve the pair in both directions.",
+    "body": [
+      {
+        "type": "p",
+        "text": "History tests usually require a connection between an event and a time, not the ability to chant a year on its own. A useful mnemonic therefore has two parts: a distinctive cue for the event and a reliable cue for the number, combined into one scene that can be decoded later."
+      },
+      {
+        "type": "h2",
+        "text": "Start with the event, not the digits"
+      },
+      {
+        "type": "p",
+        "text": "Before encoding a year, state the event in one sentence and note why it matters. If you cannot distinguish the Battle of Hastings from the Norman Conquest, or explain what the Declaration of Independence did, a stranger image will not repair the missing historical fact."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Who or what is the central figure? Use one recognizable person, object or place.",
+          "What happened? Turn the action into something visible, such as a crown being placed or a flag being planted.",
+          "Why is it important? Keep a short factual note alongside the mnemonic.",
+          "What else happened nearby? Clear neighboring dates help you detect impossible or swapped answers."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A reusable five-step method"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Write the event and the full date correctly, then say the event cue aloud.",
+          "Split the year into two-digit chunks, or into smaller groups that you already know.",
+          "Convert each chunk into a familiar number image. Use your existing peg list or the [Major system](guide:major-system); do not keep changing images.",
+          "Combine the event cue and both number images into one short, unusual action. Exaggerate size, movement or contrast rather than adding many details.",
+          "Close your notes and recall the scene, decode the year, and explain the event's significance. Check immediately and correct any mismatch."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Four worked examples"
+      },
+      {
+        "type": "p",
+        "text": "The examples below use one common English version of the Major mapping: 0 = s/z, 1 = t/d, 2 = n, 3 = m, 4 = r, 5 = l, 6 = ch/j/sh, 7 = k/hard c/g, 8 = f/v, 9 = p/b. Vowel sounds are ignored. These English keywords are only reproducible examples; if you already have number images in the WeChat mini program, use those instead."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Year and event",
+          "Sample images",
+          "One combined scene"
+        ],
+        "rows": [
+          [
+            "**1066** — Norman conquest of England, associated with the Battle of Hastings",
+            "10 = toes (t–s); 66 = judge (j–j)",
+            "A Norman judge balances a crown on his toes at Hastings."
+          ],
+          [
+            "**1492** — Columbus's first transatlantic voyage",
+            "14 = tire (t–r); 92 = pen (p–n)",
+            "A tire rolls like a ship's wheel while a giant pen draws the route across the Atlantic."
+          ],
+          [
+            "**1776** — United States Declaration of Independence adopted",
+            "17 = duck (d–k); 76 = cash (k–sh)",
+            "A duck in a tricorn hat signs the Declaration while sitting on a pile of cash."
+          ],
+          [
+            "**1969** — Apollo 11 Moon landing",
+            "19 = tub (t–b); 69 = ship (sh–p)",
+            "A bathtub and a spaceship sit side by side on the Moon as an astronaut plants a flag."
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "The scene is only a storage cue. After decoding it, always reconstruct the full year and the correct event. If an image does not decode cleanly, replace it once with a word that fits the same digits, then reuse that replacement consistently."
+      },
+      {
+        "type": "h2",
+        "text": "Can you encode fewer digits?"
+      },
+      {
+        "type": "p",
+        "text": "Yes, once the century is secure in the context. If a timeline clearly places an event in the 1900s, you may only need **69** for 1969. But learn the complete four-digit year first, and keep the full date in your question and answer. Dropping the century too early is a common cause of answers such as 1869 or 1969 being mixed up."
+      },
+      {
+        "type": "h2",
+        "text": "Use a memory palace for a whole timeline"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Choose a familiar route with enough ordered stations for the events. A single room with ten distinct locations can hold a short practice timeline.",
+          "Place the earliest event at the first station and move forward chronologically. Put the combined event-and-year scene at each station.",
+          "Keep neighboring scenes visually different. For example, a crown balanced on toes and a bathtub on the Moon should not both be vague golden glows.",
+          "Walk the route mentally, name each station, retrieve the event and decode its year before opening your notes.",
+          "Later test event-to-year, year-to-event and random-order recall. Being able to recite the timeline only from beginning to end is not enough."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The palace is especially useful for preserving sequence. It does not automatically make similar events distinguishable, so pair it with [active recall](guide:active-recall) and direct comparisons between easily confused dates."
+      },
+      {
+        "type": "h2",
+        "text": "A 15-minute practice routine"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "3 minutes: choose just three to five events and check their dates and significance.",
+          "4 minutes: create or retrieve one number image per chunk and combine it with the event cue.",
+          "4 minutes: close the notes and answer both event → year and year → event prompts.",
+          "2 minutes: reopen the source and correct every wrong digit, swapped event or missing century.",
+          "2 minutes: retry only the weakest pairs, then note them for the next review."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Avoid these common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Encoding the digits before understanding the historical event.",
+          "Choosing a word whose consonant skeleton does not match the number.",
+          "Changing the code word every time the date is reviewed.",
+          "Adding so many story details that the year image becomes difficult to find.",
+          "Only rereading the timeline or recognizing the correct answer after it is shown.",
+          "Practising in one fixed order and assuming that means every date is independently accessible."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Turn one successful recall into long-term memory"
+      },
+      {
+        "type": "p",
+        "text": "After the initial practice, test the same pairs later that day, then over the following days and weeks. A simple starting schedule is one review the next day, three days later, one week later and two weeks later; shorten the interval for weak pairs and lengthen it for reliable ones. This is a practical schedule, not a guarantee that one fixed interval works for everyone."
+      },
+      {
+        "type": "p",
+        "text": "If the exam requires essays or source analysis, also practise explaining causes and consequences. The mnemonic helps retrieve the date, while historical understanding determines what you can do with it. For more on scheduling, see [spaced repetition](guide:spaced-repetition)."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need to learn the Major system to memorize history dates?",
+        "a": "No. Rhymes, meaningful chunks and familiar number stories can work for a small set of dates. A reusable digit-to-image system is most useful when you need to memorize many unfamiliar years. Start with a small set of consistent images rather than trying to master all 100 two-digit codes at once."
+      },
+      {
+        "q": "How do I stop mixing up events from the same year?",
+        "a": "Give each event a distinct central action and location, then compare the events directly. Test year-to-event as well as event-to-year. If two scenes are too similar, rebuild one of them with a clearer person, object or action."
+      },
+      {
+        "q": "Should I encode all four digits of every year?",
+        "a": "At first, yes, because it lets you reconstruct and verify the complete date. Once the century is firmly established by the timeline or question context, you can encode fewer digits, but you should still check that the final answer includes the correct century."
+      },
+      {
+        "q": "How many dates should I learn in one session?",
+        "a": "Begin with three to five dates and make sure you can retrieve each pair without looking. Add more only after correcting errors and reviewing earlier dates. Accurate, retrievable pairs are more useful than a long list of vague images."
+      }
+    ]
+  },
+  "zh": {
+    "title": "历史年份怎么记？事件、年代与时间线记忆法 | Loci Lab",
+    "description": "教你把历史事件变成鲜明画面，用数字编码拆分年份，再通过双向自测记住事件与时间线。附 1066、1492、1776、1969 四个完整示例。",
+    "h1": "历史年份怎么记，才不容易和事件串台？",
+    "lede": "历史年代不是一串孤立数字。先抓住事件的独特画面，再给年份一个可靠的数字编码，最后做「事件→年份、年份→事件」的双向回忆。",
+    "body": [
+      {
+        "type": "p",
+        "text": "历史考试通常考查的是「哪个事件发生在什么时间」，而不是能不能单独背出一串数字。因此，一个实用的年代记忆方案需要两部分：能代表事件的独特线索，以及能还原数字的稳定线索，再把二者合成一个以后可以解码的场景。"
+      },
+      {
+        "type": "h2",
+        "text": "先理解事件，再编码数字"
+      },
+      {
+        "type": "p",
+        "text": "开始记年份前，先用一句话说清事件，并写下它的历史意义。如果你还分不清黑斯廷斯战役与诺曼征服的关系，或者说不出《独立宣言》的作用，再夸张的画面也无法补上历史事实本身。"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "核心人物或事物是谁？只选一个最有辨识度的人、物件或地点。",
+          "发生了什么？把动作变成可见画面，例如戴上王冠、插上旗帜。",
+          "为什么重要？在记忆图旁边保留一句简短的事实说明。",
+          "附近还发生了什么？了解相邻年代，有助于发现答反、答串或世纪错误。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "可重复使用的五步记法"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "先正确写出事件和完整年份，并说出一个能代表事件的核心画面。",
+          "把年份拆成两位一组，或拆成你已经熟悉的更短数字块。",
+          "把每个数字块转成固定图像。可以使用已有的数字桩，也可以使用 [Major 数字编码](guide:major-system)，但不要每次复习都换一套。",
+          "把事件画面和数字图像放进同一个简短、夸张的动作里。重点是大小、运动和反差，而不是堆叠很多细节。",
+          "合上资料，先回忆场景，再解码年份，并说出事件意义；随后立刻核对，发现错误马上修正。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "四个完整示例"
+      },
+      {
+        "type": "p",
+        "text": "下表统一使用一种常见的英文 Major 映射：0 = s/z，1 = t/d，2 = n，3 = m，4 = r，5 = l，6 = ch/j/sh，7 = k/硬 c/g，8 = f/v，9 = p/b，忽略元音。这里的英文单词只是为了让三语示例可以复核；如果你已经熟悉微信小程序里的数字编码，直接换成自己的固定图像即可，不必硬背这些英文词。"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "年份与事件",
+          "数字图像示例",
+          "组合场景"
+        ],
+        "rows": [
+          [
+            "**1066** — 诺曼征服英格兰，与黑斯廷斯战役相关",
+            "10 = toes（脚趾，t–s）；66 = judge（法官，j–j）",
+            "一位诺曼法官在黑斯廷斯用脚趾顶着一顶王冠保持平衡。"
+          ],
+          [
+            "**1492** — 哥伦布首次横渡大西洋",
+            "14 = tire（轮胎，t–r）；92 = pen（钢笔，p–n）",
+            "轮胎像船舵一样滚动，巨大的钢笔画出横跨大西洋的航线。"
+          ],
+          [
+            "**1776** — 美国《独立宣言》获得通过",
+            "17 = duck（鸭子，d–k）；76 = cash（现金，k–sh）",
+            "一只戴三角帽的鸭子坐在现金堆上，用翅膀签署《独立宣言》。"
+          ],
+          [
+            "**1969** — 阿波罗 11 号登月",
+            "19 = tub（浴缸，t–b）；69 = ship（飞船，sh–p）",
+            "浴缸和宇宙飞船并排停在月球上，宇航员正在插上旗帜。"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "画面只是提取线索。解码之后，一定要还原完整年份和正确事件。如果某个图像总是解不出数字，就换一个辅音骨架准确的词，并把这个替换固定下来。"
+      },
+      {
+        "type": "h2",
+        "text": "已经知道世纪，还需要编码四位吗？"
+      },
+      {
+        "type": "p",
+        "text": "在上下文已经非常明确时可以少编码。例如时间线已经限定事件属于 1900 年代，1969 可能只需要处理 **69**。但初学时仍建议先记完整四位年份，并在问题和答案中保留完整日期。过早省略世纪，容易把 1869 和 1969 这类答案混在一起。"
+      },
+      {
+        "type": "h2",
+        "text": "用记忆宫殿记整条时间线"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "选一条熟悉、顺序清楚的路线，桩点数量与事件数量对应。一个有十个固定位置的房间，就可以先放一组短时间线。",
+          "最早的事件放在第一个桩点，然后按时间顺序往后走；每个位置放一个「事件＋年份」的组合画面。",
+          "相邻事件的画面要有明显区别。例如「脚趾顶王冠」和「月球上的浴缸」不能都只是模糊的一团光。",
+          "在脑中沿路线走一遍，逐点先回忆事件、解码年份，再打开资料核对。",
+          "之后练习事件到年份、年份到事件以及随机顺序提取。只会从头背到尾，并不代表每个年代都能独立想起来。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "记忆宫殿特别适合保存先后顺序，但它不会自动让相似事件变得容易区分。因此还要配合[主动回忆](guide:active-recall)，并对容易混淆的年代做直接比较。"
+      },
+      {
+        "type": "h2",
+        "text": "15 分钟练习安排"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "3 分钟：只选 3–5 个事件，核对日期和历史意义。",
+          "4 分钟：为每个数字块创建或提取固定图像，再与事件画面组合。",
+          "4 分钟：合上资料，分别练习事件→年份、年份→事件。",
+          "2 分钟：打开原文，纠正数字、事件对应关系和世纪错误。",
+          "2 分钟：只重测最薄弱的组合，并把它们列入下次复习。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "常见误区"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "还没理解事件，就急着编码年份。",
+          "选了一个与数字辅音骨架不对应的词，复习时无法还原。",
+          "每次复习都换编码词，导致线索始终不稳定。",
+          "故事细节加得太多，真正用于解码的图像反而找不到。",
+          "只是反复看时间线，或者看到答案觉得眼熟就以为会背。",
+          "总是按固定顺序练习，没有检查随机提问时能否独立提取。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "把一次回忆变成长期记忆"
+      },
+      {
+        "type": "p",
+        "text": "初次练习后，可以在当天稍晚再测一次，随后在第二天、三天后、一周后和两周后复习。薄弱的组合缩短间隔，已经稳定提取的组合拉长间隔。这是一套便于执行的起始安排，并不表示同一个固定间隔适合所有人。"
+      },
+      {
+        "type": "p",
+        "text": "如果考试还要求材料分析或论述，也要同时练习解释原因和影响。记忆法负责帮你提取年代，历史理解决定你能否使用这个年代。具体复习安排可继续阅读[间隔重复](guide:spaced-repetition)。"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "记历史年份一定要学 Major 编码吗？",
+        "a": "不一定。少量年代可以用谐音、有意义的数字分组或熟悉的数字故事。需要记大量陌生年份时，一套可复用的数字转图像系统更有价值。先掌握少量稳定编码并实际使用，不必一开始就背完 00–99。"
+      },
+      {
+        "q": "同一年的多个事件总是记混怎么办？",
+        "a": "给每个事件不同的核心人物、动作和位置，并把它们放在一起直接比较。除了事件→年份，还要练年份→事件。如果两个画面太相似，就重建其中一个，让人物、物件或动作更明确。"
+      },
+      {
+        "q": "每个年份都要编码四位数字吗？",
+        "a": "初学时建议编码完整四位，方便还原和核对。等时间线或题目语境已经能稳定确定世纪后，可以只编码后几位，但最终作答仍要检查世纪是否正确。"
+      },
+      {
+        "q": "一次记多少个年代比较合适？",
+        "a": "先从 3–5 个开始，确保每组都能脱离资料独立回忆。纠正错误并复习旧内容后再增加数量。能准确提取的少量年代，比一大串模糊画面更有用。"
+      }
+    ]
+  },
+  "es": {
+    "title": "Cómo memorizar fechas de historia: acontecimientos y líneas de tiempo | Loci Lab",
+    "description": "Aprende a memorizar fechas de historia uniendo cada acontecimiento a una imagen, dividiendo el año en códigos numéricos y practicando la recuperación en ambas direcciones.",
+    "h1": "Cómo memorizar fechas de historia sin confundir acontecimientos",
+    "lede": "Una fecha no es una secuencia de dígitos que haya que repetir sin contexto. Une el año a una imagen clara del acontecimiento, codifica los dígitos necesarios y recupera la relación en ambas direcciones.",
+    "body": [
+      {
+        "type": "p",
+        "text": "En un examen de historia suele importar la relación entre un acontecimiento y su momento, no solo recitar un año. Por eso, un buen mnemónico tiene dos partes: una clave distintiva del acontecimiento y una clave fiable del número, combinadas en una escena que luego puedas decodificar."
+      },
+      {
+        "type": "h2",
+        "text": "Empieza por el acontecimiento, no por los dígitos"
+      },
+      {
+        "type": "p",
+        "text": "Antes de codificar un año, explica el acontecimiento en una frase y anota su relevancia. Si no distingues la batalla de Hastings de la conquista normanda, o no sabes qué hizo la Declaración de Independencia, una imagen más extraña no corregirá esa laguna histórica."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "¿Quién o qué es el elemento central? Elige una persona, objeto o lugar reconocible.",
+          "¿Qué ocurrió? Convierte la acción en algo visible, como colocar una corona o plantar una bandera.",
+          "¿Por qué es importante? Conserva una nota factual breve junto al mnemónico.",
+          "¿Qué ocurrió cerca de esa fecha? Conocer el contexto ayuda a detectar siglos incorrectos y acontecimientos intercambiados."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Un método reutilizable de cinco pasos"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Escribe correctamente el acontecimiento y la fecha completa, y di en voz alta la imagen principal del suceso.",
+          "Divide el año en bloques de dos dígitos o en grupos más pequeños que ya conozcas.",
+          "Convierte cada bloque en una imagen numérica habitual. Usa tu lista de anclas o el [sistema Major](guide:major-system), pero no cambies las imágenes cada vez.",
+          "Combina la imagen del acontecimiento y las dos imágenes numéricas en una acción breve y llamativa. Exagera el tamaño, el movimiento o el contraste sin añadir muchos detalles.",
+          "Cierra los apuntes, recupera la escena, decodifica el año y explica la relevancia del suceso. Comprueba la respuesta de inmediato y corrige cualquier error."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cuatro ejemplos resueltos"
+      },
+      {
+        "type": "p",
+        "text": "Los ejemplos usan una versión inglesa común de la correspondencia Major: 0 = s/z, 1 = t/d, 2 = n, 3 = m, 4 = r, 5 = l, 6 = ch/j/sh, 7 = k/c fuerte/g, 8 = f/v, 9 = p/b. Se ignoran los sonidos vocálicos. Estas palabras en inglés son solo ejemplos verificables; si ya tienes imágenes numéricas en el mini programa de WeChat, sustitúyelas por las tuyas."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Año y acontecimiento",
+          "Imágenes de ejemplo",
+          "Escena combinada"
+        ],
+        "rows": [
+          [
+            "**1066** — conquista normanda de Inglaterra, relacionada con la batalla de Hastings",
+            "10 = toes (dedos del pie; t–s); 66 = judge (juez; j–j)",
+            "Un juez normando equilibra una corona sobre los dedos de un pie en Hastings."
+          ],
+          [
+            "**1492** — primer viaje transatlántico de Colón",
+            "14 = tire (neumático; t–r); 92 = pen (bolígrafo; p–n)",
+            "Un neumático gira como el volante de un barco mientras un bolígrafo gigante traza la ruta por el Atlántico."
+          ],
+          [
+            "**1776** — aprobación de la Declaración de Independencia de Estados Unidos",
+            "17 = duck (pato; d–k); 76 = cash (efectivo; k–sh)",
+            "Un pato con sombrero tricornio firma la Declaración sentado sobre un montón de efectivo."
+          ],
+          [
+            "**1969** — alunizaje del Apolo 11",
+            "19 = tub (bañera; t–b); 69 = ship (nave; sh–p)",
+            "Una bañera y una nave espacial están lado a lado en la Luna mientras un astronauta planta una bandera."
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "La escena es solo una clave de almacenamiento. Después de decodificarla, reconstruye siempre el año completo y el acontecimiento correcto. Si una imagen no se decodifica bien, cámbiala una sola vez por otra palabra que encaje con los mismos dígitos y mantén esa sustitución."
+      },
+      {
+        "type": "h2",
+        "text": "¿Se pueden codificar menos dígitos?"
+      },
+      {
+        "type": "p",
+        "text": "Sí, cuando el siglo ya está asegurado por el contexto. Si una línea de tiempo sitúa claramente un acontecimiento en el siglo XX, quizá solo necesites **69** para 1969. Aprende primero los cuatro dígitos completos y conserva la fecha entera en la pregunta y la respuesta. Eliminar el siglo demasiado pronto suele provocar confusiones entre fechas como 1869 y 1969."
+      },
+      {
+        "type": "h2",
+        "text": "Usa un palacio de memoria para toda una línea de tiempo"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Elige una ruta familiar con estaciones ordenadas y suficientes lugares para los acontecimientos. Una habitación con diez posiciones distintas puede servir para una práctica corta.",
+          "Coloca el acontecimiento más antiguo en la primera estación y avanza cronológicamente. Pon en cada lugar la escena combinada de suceso y año.",
+          "Haz que las escenas vecinas sean visualmente distintas. Por ejemplo, una corona sobre unos dedos y una bañera en la Luna no deberían ser dos brillos vagos e idénticos.",
+          "Recorre la ruta mentalmente, nombra cada estación, recupera el acontecimiento y decodifica su año antes de abrir los apuntes.",
+          "Después practica suceso → año, año → suceso y orden aleatorio. Recitar la línea de tiempo solo de principio a fin no demuestra que cada fecha sea accesible por separado."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "El palacio ayuda sobre todo a conservar la secuencia, pero no distingue automáticamente acontecimientos similares. Combínalo con la [recuperación activa](guide:active-recall) y con comparaciones directas entre fechas que sueles confundir."
+      },
+      {
+        "type": "h2",
+        "text": "Una rutina de práctica de 15 minutos"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "3 minutos: elige solo tres a cinco acontecimientos y comprueba sus fechas y relevancia.",
+          "4 minutos: crea o recupera una imagen numérica por bloque y combínala con la clave del suceso.",
+          "4 minutos: cierra los apuntes y responde a suceso → año y año → suceso.",
+          "2 minutos: vuelve a la fuente y corrige cada dígito, acontecimiento intercambiado o siglo incorrecto.",
+          "2 minutos: repite solo las parejas más débiles y anótalas para el siguiente repaso."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Evita estos errores frecuentes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Codificar los dígitos antes de comprender el acontecimiento histórico.",
+          "Elegir una palabra cuyo esqueleto consonántico no coincide con el número.",
+          "Cambiar la imagen clave cada vez que se repasa la fecha.",
+          "Añadir tantos detalles que después cuesta encontrar la imagen que permite decodificar el año.",
+          "Releer solo la línea de tiempo o reconocer la respuesta cuando ya está visible.",
+          "Practicar siempre en el mismo orden y suponer que eso equivale a recordar cada fecha por separado."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Convierte un recuerdo correcto en memoria a largo plazo"
+      },
+      {
+        "type": "p",
+        "text": "Después de la práctica inicial, prueba las mismas parejas más tarde ese día y durante los días y semanas siguientes. Un calendario sencillo consiste en repasar al día siguiente, a los tres días, a la semana y a las dos semanas; acorta el intervalo de las parejas débiles y alárgalo en las que recuperas con seguridad. Es un punto de partida práctico, no una garantía de que un intervalo fijo funcione igual para todos."
+      },
+      {
+        "type": "p",
+        "text": "Si el examen exige ensayos o análisis de fuentes, practica también explicar causas y consecuencias. El mnemónico ayuda a recuperar la fecha; la comprensión histórica determina qué puedes hacer con ella. Para organizar los repasos, consulta la [repetición espaciada](guide:spaced-repetition)."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Necesito aprender el sistema Major para memorizar fechas de historia?",
+        "a": "No. Las rimas, los bloques con significado y las historias numéricas familiares pueden funcionar con un conjunto pequeño de fechas. Un sistema reutilizable de dígitos e imágenes resulta más útil cuando necesitas memorizar muchos años poco familiares. Empieza con pocas imágenes constantes en lugar de intentar dominar los cien códigos de dos dígitos de inmediato."
+      },
+      {
+        "q": "¿Cómo evito confundir varios acontecimientos del mismo año?",
+        "a": "Da a cada acontecimiento una acción y un lugar central distintos, y compáralos directamente. Practica también de año a acontecimiento. Si dos escenas son demasiado parecidas, reconstruye una con una persona, un objeto o una acción más clara."
+      },
+      {
+        "q": "¿Debo codificar los cuatro dígitos de todos los años?",
+        "a": "Al principio sí, porque te permite reconstruir y verificar la fecha completa. Cuando el siglo esté bien establecido por la línea de tiempo o el contexto de la pregunta, puedes codificar menos dígitos, pero debes comprobar que la respuesta final incluya el siglo correcto."
+      },
+      {
+        "q": "¿Cuántas fechas debería aprender en una sesión?",
+        "a": "Empieza con tres a cinco fechas y asegúrate de recuperar cada pareja sin mirar. Añade más solo después de corregir errores y repasar las anteriores. Unas pocas parejas precisas y accesibles son más útiles que una lista larga de imágenes vagas."
+      }
+    ]
+  }
+}
