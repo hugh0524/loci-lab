@@ -1,0 +1,563 @@
+{
+  "slug": "how-to-memorize-the-periodic-table",
+  "order": 19,
+  "cluster": "palace",
+  "updated": "2026-12-29",
+  "related": [
+    "memory-palace-examples",
+    "memory-palace-for-studying",
+    "active-recall"
+  ],
+  "en": {
+    "title": "How to Memorize the Periodic Table: First 20 Elements in Order | Loci Lab",
+    "description": "Memorize the first 20 elements by atomic number with a name-and-symbol table, four small groups, memory-palace images and two-way self-tests.",
+    "h1": "How to memorize the first 20 elements of the periodic table",
+    "lede": "Do not start with all 118 elements. Learn 1–20 in small groups, attach each name and symbol to a concrete image, then practise recalling number, name and symbol in both directions.",
+    "body": [
+      {
+        "type": "p",
+        "text": "The first 20 elements are a common foundation for chemistry study. Memorizing their order is useful, but a list of names alone will not prepare you to use atomic numbers or chemical symbols. A better target is three linked pieces: **atomic number → symbol → element name**."
+      },
+      {
+        "type": "h2",
+        "text": "First understand the ordering rule"
+      },
+      {
+        "type": "p",
+        "text": "Elements in the modern periodic table are arranged by **atomic number**, which is the number of protons in the nucleus of an atom of that element. It is not simply a list sorted by atomic mass. The symbols also follow a writing rule: the first letter is uppercase, and a second letter, when present, is lowercase—**H, He, Li, Ne, Na**."
+      },
+      {
+        "type": "p",
+        "text": "Two symbols in this set may look disconnected from their English names: **Na** for sodium and **K** for potassium. Na comes from natrium, and K from kalium. Knowing that explanation makes the pair easier to retain."
+      },
+      {
+        "type": "h2",
+        "text": "The first 20 elements: names, symbols and image cues"
+      },
+      {
+        "type": "p",
+        "text": "Use the final column only as a starting point. You can replace any cue with an object you know well, as long as it consistently reminds you of the element. Names and symbols below follow the [PubChem periodic table](https://pubchem.ncbi.nlm.nih.gov/periodic-table/); aluminium is spelled aluminum in US English."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "No.",
+          "Symbol",
+          "Element",
+          "Simple retrieval cue"
+        ],
+        "rows": [
+          ["1", "H", "Hydrogen", "A balloon marked H"],
+          ["2", "He", "Helium", "A squeaky voice from a helium balloon"],
+          ["3", "Li", "Lithium", "A lithium battery"],
+          ["4", "Be", "Beryllium", "An emerald containing beryllium"],
+          ["5", "B", "Boron", "A box of borax"],
+          ["6", "C", "Carbon", "A diamond and a pencil core, both carbon"],
+          ["7", "N", "Nitrogen", "A snack bag packed with nitrogen"],
+          ["8", "O", "Oxygen", "An oxygen mask"],
+          ["9", "F", "Fluorine", "Toothpaste containing fluoride"],
+          ["10", "Ne", "Neon", "A glowing neon sign"],
+          ["11", "Na", "Sodium", "A salt shaker for sodium chloride"],
+          ["12", "Mg", "Magnesium", "A magnesium ribbon giving off bright white light"],
+          ["13", "Al", "Aluminium / aluminum", "An aluminium can"],
+          ["14", "Si", "Silicon", "A silicon chip"],
+          ["15", "P", "Phosphorus", "A matchbox striking surface"],
+          ["16", "S", "Sulfur", "A lump of yellow sulfur"],
+          ["17", "Cl", "Chlorine", "Pool disinfectant associated with chlorine"],
+          ["18", "Ar", "Argon", "Argon shielding gas used in welding"],
+          ["19", "K", "Potassium", "A banana associated with potassium"],
+          ["20", "Ca", "Calcium", "Milk and bones associated with calcium"]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "These images are memory cues, not descriptions of what every pure element looks like. Several refer to compounds or everyday uses. Do not handle chemicals or repeat reactions from the images; use the pictures only for retrieval."
+      },
+      {
+        "type": "h2",
+        "text": "Split the list into four five-element groups"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**1–5:** H, He, Li, Be, B — hydrogen through boron.",
+          "**6–10:** C, N, O, F, Ne — carbon through neon.",
+          "**11–15:** Na, Mg, Al, Si, P — sodium through phosphorus.",
+          "**16–20:** S, Cl, Ar, K, Ca — sulfur through calcium."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Learn one group at a time. Recalling all twenty after one reading is not the goal; the goal is to reach each item independently and then connect the groups in order. Start with 1–10 in the first session and add 11–20 only after the first two groups can be retrieved with few errors."
+      },
+      {
+        "type": "h2",
+        "text": "A five-station memory-palace example"
+      },
+      {
+        "type": "p",
+        "text": "Use a familiar route such as **front door → coat hook → sofa → kitchen sink → pillow**. Put the cue and a large symbol at each station. Exaggerate one interaction rather than writing a long story."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Door / H:** a bunch of H-marked balloons pulls the door open.",
+          "**Coat hook / He:** a helium balloon beside the hook makes your voice squeak as you hang your coat.",
+          "**Sofa / Li:** a large lithium battery sits on the sofa with “Li” printed on it.",
+          "**Sink / Be:** a huge emerald sparkles in the sink, with “Be” carved into it.",
+          "**Pillow / B:** an open borax box on the pillow releases cartoon green sparkles shaped like a B."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Close your eyes and walk the route twice: first recall the images and symbols, then convert them into element names. On the second pass, check the atomic numbers from their positions: station one is 1, station five is 5. For 6–20, continue with five new stations per group."
+      },
+      {
+        "type": "h2",
+        "text": "Test names, symbols and numbers separately"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Given **7**, answer **N, nitrogen**.",
+          "Given **Na**, answer **sodium, atomic number 11**.",
+          "Given **potassium**, answer **K, 19**.",
+          "Fill the missing items: **C, N, O, __, Ne**.",
+          "Randomly mix the questions so you cannot rely only on the previous answer."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cover one column at a time. If you can recite H through Ca but cannot answer symbol **Si** without starting from hydrogen, the sequence is doing too much work. Practise the isolated pair as well as the full route."
+      },
+      {
+        "type": "h2",
+        "text": "A practical 15-minute first session"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "3 minutes: read numbers 1–10 aloud and check the symbol capitalization.",
+          "4 minutes: form five station images for 1–5, then five more for 6–10.",
+          "4 minutes: close the table and retrieve number, symbol and name from each station.",
+          "2 minutes: reopen the table and correct missed or mismatched pairs.",
+          "2 minutes: retry only the weakest elements and mark them for the next review."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes to avoid"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Trying to memorize all 118 elements before securing the first twenty.",
+          "Learning only names while ignoring symbols and atomic numbers.",
+          "Repeatedly changing the image for the same element.",
+          "Writing **NA**, **MG** or **SI** instead of **Na**, **Mg**, **Si**.",
+          "Confusing sodium with symbol So or potassium with P; **P is phosphorus**.",
+          "Only reciting from the beginning and never testing random items.",
+          "Treating the mnemonic as a substitute for understanding atomic structure and chemical behavior."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Turn the list into durable knowledge"
+      },
+      {
+        "type": "p",
+        "text": "Use [active recall](guide:active-recall) after the first session: cover the table and write what you remember, then check it. Review the same pairs over the next day, several days later and the following week, using shorter intervals for weak items. This simple [spaced repetition](guide:spaced-repetition) routine is easier to sustain than one long rereading session."
+      },
+      {
+        "type": "p",
+        "text": "Once the first twenty are reliable, connect them to what you are learning in class: atomic structure, common ions, formulas and periodic trends. The palace can hold the ordered cues, while understanding and problem solving determine how well you can use them."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are the first 20 elements in order?",
+        "a": "They are H hydrogen, He helium, Li lithium, Be beryllium, B boron, C carbon, N nitrogen, O oxygen, F fluorine, Ne neon, Na sodium, Mg magnesium, Al aluminium, Si silicon, P phosphorus, S sulfur, Cl chlorine, Ar argon, K potassium and Ca calcium. Their atomic numbers run from 1 to 20."
+      },
+      {
+        "q": "Why is sodium's symbol Na and potassium's symbol K?",
+        "a": "Na comes from the Latin name natrium, while K comes from kalium. Many chemical symbols preserve older names, so these two need separate attention even if the English names begin with different letters."
+      },
+      {
+        "q": "Should I memorize the whole periodic table at once?",
+        "a": "Usually no. Start with a small, useful set such as the first 20 elements and learn number, symbol and name together. Add more only after you can retrieve the earlier items accurately in random order."
+      },
+      {
+        "q": "Is memorizing element order enough for chemistry?",
+        "a": "No. It gives you a useful index, but chemistry also requires understanding protons, electron arrangement, bonding, formulas and periodic trends. Use retrieval practice for the list alongside explanation and problem-solving practice."
+      }
+    ]
+  },
+  "zh": {
+    "title": "元素周期表怎么背？前20个元素名称、符号与顺序 | Loci Lab",
+    "description": "用四组拆分、图像编码和记忆宫殿记住前20个元素，并附原子序数、元素符号、中文名称对照表和双向自测方法。",
+    "h1": "元素周期表怎么背？先拿下前20个元素",
+    "lede": "不要一上来就背118个元素。把1–20拆成小组，把名称、符号和具体图像绑定，再练习「序数、符号、名称」的双向提取。",
+    "body": [
+      {
+        "type": "p",
+        "text": "前20个元素是化学学习中常见的基础内容。记住顺序很有用，但只背中文名称还不够：做题时往往还要在原子序数、元素符号和元素名称之间转换。因此，每个元素都要记成一组联动信息：**原子序数 → 元素符号 → 名称**。"
+      },
+      {
+        "type": "h2",
+        "text": "先理解排列规则"
+      },
+      {
+        "type": "p",
+        "text": "现代元素周期表按**原子序数**排列。原子序数等于该元素原子核内的质子数，并不是简单按相对原子质量排序。元素符号的书写也有规则：第一个字母大写；如果有第二个字母，则小写，例如 **H、He、Li、Ne、Na**。"
+      },
+      {
+        "type": "p",
+        "text": "前20个元素里，有两个符号和中文或英文名称的首字母都不一致：钠是 **Na**，钾是 **K**。Na 来自拉丁文 natrium，K 来自 kalium。知道这个来源，反而更容易记住。"
+      },
+      {
+        "type": "h2",
+        "text": "前20个元素对照表：序数、符号、名称与图像线索"
+      },
+      {
+        "type": "p",
+        "text": "最后一列只是起步用的联想线索。你可以换成自己更熟悉的物件，但同一元素尽量固定使用同一个图像。名称与符号依据 [PubChem 元素周期表](https://pubchem.ncbi.nlm.nih.gov/periodic-table/)核对；铝在美式英语中写作 aluminum。"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "序数",
+          "符号",
+          "元素名称",
+          "图像线索"
+        ],
+        "rows": [
+          ["1", "H", "氢 qīng", "印着 H 的气球"],
+          ["2", "He", "氦 hài", "氦气球旁变得尖细的声音"],
+          ["3", "Li", "锂 lǐ", "一块锂电池"],
+          ["4", "Be", "铍 pí", "含铍的绿宝石"],
+          ["5", "B", "硼 péng", "一盒硼砂"],
+          ["6", "C", "碳 tàn", "钻石和铅笔芯，都与碳有关"],
+          ["7", "N", "氮 dàn", "充氮包装的薯片袋"],
+          ["8", "O", "氧 yǎng", "氧气面罩"],
+          ["9", "F", "氟 fú", "含氟牙膏"],
+          ["10", "Ne", "氖 nǎi", "发光的霓虹灯"],
+          ["11", "Na", "钠 nà", "氯化钠食盐旁边的盐罐"],
+          ["12", "Mg", "镁 měi", "发出耀眼白光的镁条"],
+          ["13", "Al", "铝 lǚ", "一个铝制易拉罐"],
+          ["14", "Si", "硅 guī", "芯片里的硅"],
+          ["15", "P", "磷 lín", "火柴盒侧面的含磷擦火层"],
+          ["16", "S", "硫 liú", "一块黄色硫磺"],
+          ["17", "Cl", "氯 lǜ", "与氯相关的泳池消毒水"],
+          ["18", "Ar", "氩 yà", "氩弧焊中的保护气体"],
+          ["19", "K", "钾 jiǎ", "一根与钾联系起来的香蕉"],
+          ["20", "Ca", "钙 gài", "牛奶和骨头中的钙"]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "这些图像只是记忆钩子，不代表每种纯元素的真实外观。其中不少指的是化合物或日常用途。不要根据图片触碰化学品或模仿反应；这里只负责帮助提取记忆。"
+      },
+      {
+        "type": "h2",
+        "text": "把20个元素拆成4组"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**1–5：** H、He、Li、Be、B，氢到硼。",
+          "**6–10：** C、N、O、F、Ne，碳到氖。",
+          "**11–15：** Na、Mg、Al、Si、P，钠到磷。",
+          "**16–20：** S、Cl、Ar、K、Ca，硫到钙。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "一次只练一组。目标不是读完一遍就能背出20个，而是能独立提取每一项，再把各组按顺序接起来。第一次可以先学1–10；等前两组错误很少后，再加入11–20。"
+      },
+      {
+        "type": "h2",
+        "text": "前5个元素的记忆宫殿示例"
+      },
+      {
+        "type": "p",
+        "text": "选一条熟悉路线，例如 **大门 → 衣帽钩 → 沙发 → 厨房水槽 → 枕头**。每个位置放一个夸张动作和一个巨大的元素符号，不要写成长篇故事。"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**大门 / H：** 一群印着 H 的气球把门拉开。",
+          "**衣帽钩 / He：** 挂外套时，氦气球让你的声音突然变得又细又尖。",
+          "**沙发 / Li：** 沙发上放着一块巨大的锂电池，上面写着 Li。",
+          "**水槽 / Be：** 水槽里的巨大绿宝石闪闪发光，表面刻着 Be。",
+          "**枕头 / B：** 枕头上的硼砂盒打开，冒出组成 B 字形的卡通绿色光点。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "闭眼走两遍路线：第一遍回忆图像和符号，第二遍把符号翻译成元素名称。序数可以由位置帮助核对：第1个桩点对应1，第5个对应5。6–20 每个五元素组继续使用5个新桩点即可。"
+      },
+      {
+        "type": "h2",
+        "text": "名称、符号和序数要分开测"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "给出序数 **7**，回答 **N、氮**。",
+          "给出符号 **Na**，回答 **钠、原子序数11**。",
+          "给出名称 **钾**，回答 **K、19**。",
+          "补全缺口：**C、N、O、__、Ne**。",
+          "把问题随机打乱，避免只依靠上一个答案顺嘴往下背。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "每次只遮住一列。如果你能从氢一路背到钙，却不从氢开始就想不起 **Si**，说明顺序线索承担了太多工作。这时要单独练习「符号—名称—序数」的对应，而不是只重复整条序列。"
+      },
+      {
+        "type": "h2",
+        "text": "第一次练习的15分钟安排"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "3分钟：朗读1–10，核对符号的大小写。",
+          "4分钟：为1–5建立5个桩点图像，再为6–10建立5个。",
+          "4分钟：遮住表格，从每个桩点提取序数、符号和名称。",
+          "2分钟：打开表格，纠正遗漏和错误配对。",
+          "2分钟：只重测最弱的元素，并标记为下次复习重点。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "常见误区"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "前20个还没记牢，就急着一次背完118个。",
+          "只记中文名称，忽略元素符号和原子序数。",
+          "同一个元素频繁更换图像，导致提取线索不稳定。",
+          "把 **Na、Mg、Si** 写成 **NA、MG、SI**。",
+          "把钠误写成 So，或把钾和 **P** 混淆；**P 是磷**。",
+          "永远从头顺背，从不随机抽查单个元素。",
+          "把记忆口诀当成对原子结构和化学性质的理解。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "让列表进入长期记忆"
+      },
+      {
+        "type": "p",
+        "text": "第一次练习后使用[主动回忆](guide:active-recall)：遮住表格，在纸上写出能记住的内容，再核对。第二天、几天后和下一周继续测同一组，薄弱项缩短间隔，稳定项拉长间隔。比起反复通读，这种简单的[间隔重复](guide:spaced-repetition)更容易坚持。"
+      },
+      {
+        "type": "p",
+        "text": "前20个元素记牢后，再把它们和课堂中的原子结构、常见离子、化学式与元素周期律连接起来。记忆宫殿负责保存有序线索，理解和解题练习才决定你能不能在化学中灵活使用这些知识。"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "前20个元素依次是什么？",
+        "a": "依次是：1 H 氢、2 He 氦、3 Li 锂、4 Be 铍、5 B 硼、6 C 碳、7 N 氮、8 O 氧、9 F 氟、10 Ne 氖、11 Na 钠、12 Mg 镁、13 Al 铝、14 Si 硅、15 P 磷、16 S 硫、17 Cl 氯、18 Ar 氩、19 K 钾、20 Ca 钙。"
+      },
+      {
+        "q": "为什么钠的符号是 Na，钾的符号是 K？",
+        "a": "Na 来自拉丁文 natrium，K 来自 kalium。许多元素符号保留了古老名称，所以这两个不能只按英文或中文首字母推断，需要单独记。"
+      },
+      {
+        "q": "需要一次背完整张元素周期表吗？",
+        "a": "通常不需要。先从前20个这样的小集合开始，把序数、符号和名称一起记牢。等你能在随机提问中准确提取旧内容后，再逐步增加。"
+      },
+      {
+        "q": "背下元素顺序就等于学好化学了吗？",
+        "a": "不是。顺序只是一个有用的索引。化学还需要理解质子、电子排布、化学键、化学式和周期律。列表记忆应与解释、练习和解题同时进行。"
+      }
+    ]
+  },
+  "es": {
+    "title": "Cómo memorizar la tabla periódica: primeros 20 elementos y símbolos | Loci Lab",
+    "description": "Aprende los primeros 20 elementos por número atómico con una tabla de nombres y símbolos, grupos pequeños, imágenes de palacio y autoevaluación en dos direcciones.",
+    "h1": "Cómo memorizar los primeros 20 elementos de la tabla periódica",
+    "lede": "No empieces con los 118 elementos. Aprende del 1 al 20 en grupos pequeños, une cada nombre y símbolo a una imagen concreta y practica número, símbolo y nombre en ambas direcciones.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Los primeros 20 elementos son una base habitual para estudiar química. Conviene recordar su orden, pero una lista de nombres no basta: también necesitas convertir el número atómico en símbolo y en nombre. Por eso cada elemento debe aprenderse como un trío: **número atómico → símbolo → nombre**."
+      },
+      {
+        "type": "h2",
+        "text": "Primero entiende el criterio de orden"
+      },
+      {
+        "type": "p",
+        "text": "La tabla periódica moderna ordena los elementos por **número atómico**, que corresponde al número de protones del núcleo de un átomo de ese elemento. No es simplemente una lista ordenada por masa atómica. Los símbolos también tienen una regla de escritura: la primera letra va en mayúscula y la segunda, si existe, en minúscula: **H, He, Li, Ne, Na**."
+      },
+      {
+        "type": "p",
+        "text": "Dos símbolos de este grupo pueden parecer desconectados de sus nombres: **Na** para el sodio y **K** para el potasio. Na procede de natrium y K de kalium. Conocer ese origen facilita recordarlos."
+      },
+      {
+        "type": "h2",
+        "text": "Los primeros 20 elementos: nombres, símbolos e imágenes"
+      },
+      {
+        "type": "p",
+        "text": "Usa la última columna solo como punto de partida. Puedes sustituir cualquier clave por un objeto que conozcas bien, pero intenta mantener la misma imagen para cada elemento. Los nombres y símbolos se han comprobado con la [tabla periódica de PubChem](https://pubchem.ncbi.nlm.nih.gov/periodic-table/)."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "N.º",
+          "Símbolo",
+          "Elemento",
+          "Clave visual sencilla"
+        ],
+        "rows": [
+          ["1", "H", "Hidrógeno", "Un globo marcado con H"],
+          ["2", "He", "Helio", "Una voz aguda junto a un globo de helio"],
+          ["3", "Li", "Litio", "Una batería de litio"],
+          ["4", "Be", "Berilio", "Una esmeralda que contiene berilio"],
+          ["5", "B", "Boro", "Una caja de bórax"],
+          ["6", "C", "Carbono", "Un diamante y una mina de lápiz, ambos de carbono"],
+          ["7", "N", "Nitrógeno", "Una bolsa de patatas envasada con nitrógeno"],
+          ["8", "O", "Oxígeno", "Una mascarilla de oxígeno"],
+          ["9", "F", "Flúor", "Pasta dental con flúor"],
+          ["10", "Ne", "Neón", "Un letrero de neón encendido"],
+          ["11", "Na", "Sodio", "Un salero junto a cloruro de sodio"],
+          ["12", "Mg", "Magnesio", "Una cinta de magnesio con luz blanca intensa"],
+          ["13", "Al", "Aluminio", "Una lata de aluminio"],
+          ["14", "Si", "Silicio", "El silicio de un chip"],
+          ["15", "P", "Fósforo", "La superficie de fricción de una caja de cerillas"],
+          ["16", "S", "Azufre", "Un trozo de azufre amarillo"],
+          ["17", "Cl", "Cloro", "Desinfectante de piscina relacionado con el cloro"],
+          ["18", "Ar", "Argón", "Gas argón de protección en soldadura"],
+          ["19", "K", "Potasio", "Un plátano asociado al potasio"],
+          ["20", "Ca", "Calcio", "Leche y huesos asociados al calcio"]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Estas imágenes son claves de memoria, no descripciones del aspecto de cada elemento puro. Muchas se refieren a compuestos o usos cotidianos. No manipules productos químicos ni repitas reacciones a partir de estas escenas: sirven solo para recuperar información."
+      },
+      {
+        "type": "h2",
+        "text": "Divide la lista en cuatro grupos de cinco"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**1–5:** H, He, Li, Be, B — del hidrógeno al boro.",
+          "**6–10:** C, N, O, F, Ne — del carbono al neón.",
+          "**11–15:** Na, Mg, Al, Si, P — del sodio al fósforo.",
+          "**16–20:** S, Cl, Ar, K, Ca — del azufre al calcio."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Aprende un grupo cada vez. El objetivo no es recitar los veinte tras una sola lectura, sino llegar a cada elemento por separado y luego unir los grupos en orden. Empieza con el 1–10 y añade el 11–20 cuando recuperes los dos primeros grupos con pocos errores."
+      },
+      {
+        "type": "h2",
+        "text": "Un ejemplo de palacio de memoria con cinco estaciones"
+      },
+      {
+        "type": "p",
+        "text": "Usa una ruta familiar como **puerta principal → perchero → sofá → fregadero de la cocina → almohada**. Coloca la clave visual y un símbolo grande en cada estación. Basta con una interacción exagerada, sin escribir una historia larga."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Puerta / H:** un grupo de globos con H tira de la puerta para abrirla.",
+          "**Perchero / He:** al colgar el abrigo, un globo de helio junto al perchero hace que tu voz suene aguda.",
+          "**Sofá / Li:** una batería de litio enorme está sobre el sofá con Li escrito.",
+          "**Fregadero / Be:** una esmeralda gigante brilla en el fregadero con Be grabado.",
+          "**Almohada / B:** una caja de bórax abierta suelta destellos verdes con forma de B sobre la almohada."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cierra los ojos y recorre la ruta dos veces: primero recupera las imágenes y los símbolos; después conviértelos en nombres de elementos. En la segunda pasada comprueba los números atómicos por la posición: la estación uno corresponde al 1 y la cinco al 5. Para el 6–20, añade cinco estaciones nuevas por grupo."
+      },
+      {
+        "type": "h2",
+        "text": "Evalúa nombres, símbolos y números por separado"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ante **7**, responde **N, nitrógeno**.",
+          "Ante **Na**, responde **sodio, número atómico 11**.",
+          "Ante **potasio**, responde **K, 19**.",
+          "Completa el hueco: **C, N, O, __, Ne**.",
+          "Mezcla las preguntas al azar para no depender de la respuesta anterior."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tapa una columna cada vez. Si puedes recitar de H a Ca pero no recuerdas **Si** sin empezar por el hidrógeno, el orden está haciendo demasiado trabajo. Practica también la pareja aislada, además de la ruta completa."
+      },
+      {
+        "type": "h2",
+        "text": "Una primera sesión práctica de 15 minutos"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "3 minutos: lee en voz alta los números 1–10 y comprueba las mayúsculas de los símbolos.",
+          "4 minutos: crea cinco imágenes para 1–5 y otras cinco para 6–10.",
+          "4 minutos: cierra la tabla y recupera número, símbolo y nombre desde cada estación.",
+          "2 minutos: abre la tabla y corrige omisiones o parejas incorrectas.",
+          "2 minutos: repite solo los elementos más débiles y márcalos para el próximo repaso."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Errores frecuentes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Intentar memorizar los 118 elementos antes de asegurar los primeros veinte.",
+          "Aprender solo los nombres y omitir los símbolos y números atómicos.",
+          "Cambiar con frecuencia la imagen del mismo elemento.",
+          "Escribir **NA**, **MG** o **SI** en lugar de **Na**, **Mg**, **Si**.",
+          "Confundir el sodio con un símbolo So o el potasio con P; **P es el fósforo**.",
+          "Recitar siempre desde el principio y nunca preguntar elementos sueltos.",
+          "Creer que el mnemónico sustituye la comprensión de la estructura atómica y el comportamiento químico."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Convierte la lista en conocimiento duradero"
+      },
+      {
+        "type": "p",
+        "text": "Después de la primera sesión, utiliza la [recuperación activa](guide:active-recall): tapa la tabla, escribe lo que recuerdes y compruébalo. Repasa las mismas parejas al día siguiente, varios días después y la semana siguiente, con intervalos más cortos para los elementos débiles. Esta rutina sencilla de [repetición espaciada](guide:spaced-repetition) es más fácil de mantener que una sola rereada larga."
+      },
+      {
+        "type": "p",
+        "text": "Cuando los primeros veinte sean fiables, conéctalos con lo que aprendes en clase: estructura atómica, iones comunes, fórmulas y tendencias periódicas. El palacio conserva las claves ordenadas, mientras que la comprensión y la resolución de problemas determinan cómo puedes usarlas."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuáles son los primeros 20 elementos en orden?",
+        "a": "Son H hidrógeno, He helio, Li litio, Be berilio, B boro, C carbono, N nitrógeno, O oxígeno, F flúor, Ne neón, Na sodio, Mg magnesio, Al aluminio, Si silicio, P fósforo, S azufre, Cl cloro, Ar argón, K potasio y Ca calcio. Sus números atómicos van del 1 al 20."
+      },
+      {
+        "q": "¿Por qué el sodio tiene el símbolo Na y el potasio K?",
+        "a": "Na procede del nombre latino natrium y K de kalium. Muchos símbolos conservan nombres antiguos, así que conviene prestar atención a estos dos casos en lugar de intentar deducirlos por la inicial del nombre actual."
+      },
+      {
+        "q": "¿Debo memorizar toda la tabla periódica de una vez?",
+        "a": "Normalmente no. Empieza por un conjunto pequeño y útil como los primeros 20 elementos y aprende juntos el número, el símbolo y el nombre. Añade más solo cuando puedas recuperar los anteriores con precisión y en orden aleatorio."
+      },
+      {
+        "q": "¿Recordar el orden de los elementos basta para aprender química?",
+        "a": "No. Es un índice útil, pero la química también requiere comprender protones, configuración electrónica, enlaces, fórmulas y tendencias periódicas. Combina la memoria de la lista con explicaciones y práctica de problemas."
+      }
+    ]
+  }
+}
