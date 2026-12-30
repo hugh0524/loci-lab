@@ -2,8 +2,8 @@
   "slug": "spaced-repetition",
   "order": 8,
   "cluster": "review",
-  "updated": "2026-12-27",
-  "related": ["active-recall", "how-to-memorize-vocabulary", "memory-palace-for-studying"],
+  "updated": "2026-12-30",
+  "related": ["active-recall", "how-to-memorize-vocabulary", "memory-palace-for-studying", "how-to-memorize-a-speech"],
   "en": {
     "title": "Spaced Repetition: A Simple Review Schedule That Works | Loci Lab",
     "description": "Learn how spaced repetition works, a practical review schedule to start with, and how to adjust intervals using recall performance rather than guessing.",
