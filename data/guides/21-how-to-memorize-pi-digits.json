@@ -1,0 +1,546 @@
+{
+  "slug": "how-to-memorize-pi-digits",
+  "order": 21,
+  "cluster": "numbers",
+  "updated": "2026-12-31",
+  "related": [
+    "how-to-memorize-numbers",
+    "major-system",
+    "number-peg-system",
+    "active-recall"
+  ],
+  "en": {
+    "title": "How to Memorize 100 Digits of Pi: Chunks and Number Images | Loci Lab",
+    "description": "Memorize the first 100 digits of pi with ten-digit checkpoints, two-digit Major images and a memory palace. Includes a verified digit table and a 20-digit example.",
+    "h1": "How to memorize the first 100 digits of pi",
+    "lede": "Do not repeat one long number from the beginning forever. Split the digits into checkpoints, turn small pairs into stable images and retrieve each block separately before joining them.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Memorizing pi digits is a memory feat, not a shortcut to better mathematics. It works best as a focused exercise in chunking and retrieval: you learn an exact string in small units, then prove that you can reproduce it without looking. This guide gives the first 100 decimal digits and a concrete way to encode the first 20."
+      },
+      {
+        "type": "h2",
+        "text": "Count the digits before you start"
+      },
+      {
+        "type": "p",
+        "text": "The table below contains **100 digits after the decimal point**, grouped into ten blocks of ten. The leading **3** in 3.14159… is separate; include it only when you want to recite pi from the very beginning. Spaces in the table are reading aids, not extra digits."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Use **five-digit groups** when checking or writing a block.",
+          "Use **two-digit pairs** when converting the string into Major-system images.",
+          "Use each **ten-digit block** as a checkpoint with a position range, such as digits 41–50."
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "A zero inside a block still counts. In particular, digits 71–80 begin with 0: **06286 20899**. Do not drop that leading zero when you write or recite the block."
+      },
+      {
+        "type": "h2",
+        "text": "The first 100 digits of pi"
+      },
+      {
+        "type": "p",
+        "text": "The digits were checked against a high-precision calculation and an independent public digit API. Use the position column to start from the middle rather than always beginning at digit 1."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Decimal positions",
+          "Digits, grouped in fives"
+        ],
+        "rows": [
+          ["1–10", "14159 26535"],
+          ["11–20", "89793 23846"],
+          ["21–30", "26433 83279"],
+          ["31–40", "50288 41971"],
+          ["41–50", "69399 37510"],
+          ["51–60", "58209 74944"],
+          ["61–70", "59230 78164"],
+          ["71–80", "06286 20899"],
+          ["81–90", "86280 34825"],
+          ["91–100", "34211 70679"]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "There is no short repeating pattern to discover here. Treat the string as exact data: check every digit, keep the block order and correct mistakes against the table rather than guessing what sounds familiar."
+      },
+      {
+        "type": "h2",
+        "text": "Encode the first 20 digits with the Major system"
+      },
+      {
+        "type": "p",
+        "text": "In one common English [Major system](guide:major-system), 0 = s/z, 1 = t/d, 2 = n, 3 = m, 4 = r, 5 = l, 6 = ch/j/sh, 7 = k/hard c/g, 8 = f/v and 9 = p/b. Vowel sounds are ignored, so a word can represent a pair of consonant sounds."
+      },
+      {
+        "type": "p",
+        "text": "The first 20 decimal digits pair as **14 15 92 65 35 89 79 32 38 46**. The English keywords below are reproducible examples, not the official code list in the WeChat mini program. Chinese and Spanish meanings are included only to make the pictures clear; the keyword pronunciation is English."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pair",
+          "Example keyword",
+          "Picture to place at the next station"
+        ],
+        "rows": [
+          ["14", "tire（轮胎 / neumático）", "A tire rolls into the first station."],
+          ["15", "tail（尾巴 / cola）", "A huge tail sweeps across the second station."],
+          ["92", "pen（钢笔 / bolígrafo）", "A giant pen writes across the third station."],
+          ["65", "jail（监狱 / cárcel）", "A small jail door swings open at the fourth station."],
+          ["35", "mule（骡子 / mula）", "A mule blocks the fifth station."],
+          ["89", "VIP（贵宾 / VIP）", "A glowing VIP badge hangs at the sixth station."],
+          ["79", "cup（杯子 / taza）", "A cup tips over at the seventh station."],
+          ["32", "moon（月亮 / luna）", "A full moon fills the eighth station."],
+          ["38", "movie（电影 / película）", "A movie screen opens at the ninth station."],
+          ["46", "rich（富有的人的意象 / rico）", "A wealthy character drops coins at the tenth station."]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Place those ten images along a familiar route in the same order. During recall, see each station, decode its keyword and write the pair. Then combine the pairs into **14159 26535 89793 23846** and compare both ten-digit blocks with the table."
+      },
+      {
+        "type": "callout",
+        "text": "If you already use number images from the mini program or a [number peg system](guide:number-peg-system), keep using them. Consistency matters more than adopting every example word here."
+      },
+      {
+        "type": "h2",
+        "text": "Extend from 20 digits to 100"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Learn the first ten digits, then the second ten. Do not add another block until you can reproduce both with the decimal point in the right place.",
+          "For digits 21–30, split **26 43 38 32 79**, create or recall five images and place them at the next five stations.",
+          "Finish a new ten-digit block by checking it as two five-digit groups and saying its position range, for example “21 to 30”.",
+          "Join only two adjacent blocks at first: recite 11–20, then 21–30, and practise the boundary until the previous block leads into the next.",
+          "Add blocks one at a time. After ten blocks, recite from 1 to 100, but also practise starting at 31–40, 61–70 and other middle checkpoints."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Review and test each checkpoint"
+      },
+      {
+        "type": "p",
+        "text": "Recognition is not recall. Cover the table and produce the digits before checking them; this is the same [active recall](guide:active-recall) principle used for study material."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Write one ten-digit block from memory, then uncover only that row and compare every character.",
+          "Ask a partner or use a random number range to prompt blocks such as 41–50 or 71–80.",
+          "Mark the first pair where an error appears. Re-encode that pair and restart from the beginning of the same block, not necessarily from digit 1.",
+          "Practise the transition between blocks as well as the blocks themselves, because a correct 51–60 block does not guarantee that you will enter it after 41–50."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "After an initial successful recall, review later the same day and then on subsequent days. A practical starting point is the next day, three days later, one week later and two weeks later; adjust around errors using [spaced repetition](guide:spaced-repetition)."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Counting the initial 3 as the first of the 100 decimal digits.",
+          "Dropping a zero, especially the 0 at the start of digits 71–80.",
+          "Changing code words whenever a new list appears, so the same pair never becomes automatic.",
+          "Only reading the grouped table or listening to the digits instead of producing them from memory.",
+          "Always restarting at 1 and never practising the middle blocks or the joins between blocks."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What this memory feat does not prove"
+      },
+      {
+        "type": "p",
+        "text": "Reciting 100 digits of pi does not by itself improve calculation, geometric reasoning or general memory. It demonstrates that a specific string can be learned with reliable cues and practice. If your goal is mathematics, spend most of your time understanding concepts and solving problems; use the digit challenge as a compact memory-training exercise."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does the 100-digit table include the 3 before the decimal point?",
+        "a": "No. It contains exactly 100 digits after the decimal point. If you want to recite “three point one four one five nine…”, remember the initial 3 and the decimal point separately, then begin the table at digit 1."
+      },
+      {
+        "q": "Do I need to learn all 100 Major-system code words first?",
+        "a": "No. Start with the pairs in the first 20 digits and look up or choose images as each new block needs them. A stable 00–99 list becomes useful for longer sequences, but trying to learn the whole list before starting pi is unnecessary for many beginners."
+      },
+      {
+        "q": "How long does it take to memorize 100 digits of pi?",
+        "a": "It varies with your familiarity with number codes, the route and the amount of retrieval practice. No fixed number of minutes or days is realistic for everyone. Measure progress by whether you can reproduce individual blocks and their order without prompts, not by a promised deadline."
+      },
+      {
+        "q": "Why do I keep mixing up blocks even when I know the digits?",
+        "a": "You may be practising each block separately without encoding its position or rehearsing the boundaries. Attach a clear checkpoint and location to each ten-digit block, then practise the end of one block leading into the next and start from random middle ranges."
+      }
+    ]
+  },
+  "zh": {
+    "title": "圆周率100位怎么背？分段、数字编码与记忆宫殿（附完整表） | Loci Lab",
+    "description": "用十分段检查、两位数字编码和记忆宫殿背圆周率前100位，附核对后的100位数字表、前20位编码示例、自测和复习方法。",
+    "h1": "圆周率前100位怎么背，才不会总是从头再来",
+    "lede": "不要永远从第一位机械重复。先把数字分成可检查的小块，把两位一组转成稳定图像，再逐段提取、连接和复测。",
+    "body": [
+      {
+        "type": "p",
+        "text": "背圆周率是一项记忆练习，不是提高数学能力的捷径。它适合用来训练分段和主动提取：把一串精确数字拆成小单元，再脱稿复现。下面给出小数点后100位，以及前20位的具体编码示例。"
+      },
+      {
+        "type": "h2",
+        "text": "开始前先算清楚位数"
+      },
+      {
+        "type": "p",
+        "text": "下表是**小数点后100位**，每10位一组，共10组。3.14159… 开头的 **3** 要单独记；只有从最开头背诵时才需要加上它。表中的空格只是为了方便阅读，不是额外数字。"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "核对或默写一组时，使用**5位一小组**。",
+          "把数字转换成 Major 编码图像时，使用**两位一组**。",
+          "把每个**10位段**当作一个检查点，并记住位置范围，例如第41–50位。"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "段内的 0 同样要占一位。尤其第71–80位以 0 开头：**06286 20899**，默写和背诵时都不要漏掉这个前导零。"
+      },
+      {
+        "type": "h2",
+        "text": "圆周率小数点后100位"
+      },
+      {
+        "type": "p",
+        "text": "这串数字已通过高精度计算和独立公开数字 API 核对。利用“位置”列，你可以直接从中间某段开始测，而不是每次都从第1位背起。"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "小数点后的位置",
+          "数字（每5位空格分组）"
+        ],
+        "rows": [
+          ["1–10", "14159 26535"],
+          ["11–20", "89793 23846"],
+          ["21–30", "26433 83279"],
+          ["31–40", "50288 41971"],
+          ["41–50", "69399 37510"],
+          ["51–60", "58209 74944"],
+          ["61–70", "59230 78164"],
+          ["71–80", "06286 20899"],
+          ["81–90", "86280 34825"],
+          ["91–100", "34211 70679"]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "这里不存在一个能帮你偷懒的短重复周期。把它当作精确数据处理：逐位核对、保持段序，错了就回到表格修正，不要凭“听起来很熟”猜下一位。"
+      },
+      {
+        "type": "h2",
+        "text": "用 Major 系统给前20位编码"
+      },
+      {
+        "type": "p",
+        "text": "在一种常见的英文 [Major 系统](guide:major-system)中，0 = s/z，1 = t/d，2 = n，3 = m，4 = r，5 = l，6 = ch/j/sh，7 = k/硬音 c/g，8 = f/v，9 = p/b。元音不编码，因此一个单词可以对应一组辅音发音。"
+      },
+      {
+        "type": "p",
+        "text": "前20位按两位分组是 **14 15 92 65 35 89 79 32 38 46**。下表的英文关键词是可复核的示例，不是小程序官方编码。中文释义只用于帮助想象画面；关键词仍按英文发音编码。"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "数字对",
+          "示例关键词",
+          "放到下一个站点的画面"
+        ],
+        "rows": [
+          ["14", "tire（轮胎）", "一个轮胎滚进第一个站点。"],
+          ["15", "tail（尾巴）", "一条巨大的尾巴扫过第二个站点。"],
+          ["92", "pen（钢笔）", "一支巨型钢笔在第三个站点上写字。"],
+          ["65", "jail（监狱）", "第四站的一扇小牢门打开。"],
+          ["35", "mule（骡子）", "一头骡子挡住第五个站点。"],
+          ["89", "VIP（贵宾）", "第六个站点挂出发光的 VIP 徽章。"],
+          ["79", "cup（杯子）", "第七站的一只杯子倾倒。"],
+          ["32", "moon（月亮）", "一轮满月占满第八个站点。"],
+          ["38", "movie（电影）", "第九个站点展开一块电影银幕。"],
+          ["46", "rich（富有，想象一个富人）", "第十站的富有角色撒下硬币。"]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "把这十个图像按顺序放在一条熟悉路线上。回忆时先看到站点，再解码关键词并写出数字对，最后连成 **14159 26535 89793 23846**，与前两个10位段逐位核对。"
+      },
+      {
+        "type": "callout",
+        "text": "如果你已经在使用小程序或[数字桩系统](guide:number-peg-system)里的图像，就继续用原来的。保持同一套编码，比频繁换成这里的示例词更重要。"
+      },
+      {
+        "type": "h2",
+        "text": "从20位扩展到100位"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "先记第1–10位，再记第11–20位。只有能连同小数点位置一起准确复现后，才加入下一段。",
+          "第21–30位分成 **26 43 38 32 79**，创建或回忆五个图像，放到接下来的五个站点。",
+          "每学完一个10位段，都按两个5位小组核对，并说出位置范围，例如“21到30”。",
+          "开始只连接相邻两段：先背11–20，再接21–30，专门练两段交界处，直到前一段能自然带入下一段。",
+          "每次只增加一段。十段学完后，再从1背到100，同时也要练从31–40、61–70等中间检查点开始。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "复习与自测方法"
+      },
+      {
+        "type": "p",
+        "text": "看着眼熟不等于能回忆。先遮住表格并产出数字，再核对答案；这与学习知识时使用的[主动回忆](guide:active-recall)原理相同。"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "凭记忆默写一个10位段，再只揭开对应那一行，逐字符比较。",
+          "让同伴随机报出范围，或自己随机抽 41–50、71–80 等段落作为提示。",
+          "找到第一个出错的数字对，重新编码这一对，并从该段开头重试，不必每次都回到第1位。",
+          "既要单独练段落，也要练段与段之间的衔接；51–60 背得对，不代表背完41–50后一定能进入51–60。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "首次成功回忆后，可以在当天晚些时候再测，之后隔几天复习。一个可调整的起点是第二天、三天后、一周后和两周后；根据错误情况按[间隔复习](guide:spaced-repetition)调整。"
+      },
+      {
+        "type": "h2",
+        "text": "常见错误"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "把小数点前的 3 算进“小数点后100位”。",
+          "漏掉 0，尤其是第71–80位开头的 0。",
+          "每看到新的编码表就换关键词，导致同一数字对始终无法稳定提取。",
+          "只是反复看分组表或听数字，没有脱离原稿回忆。",
+          "每次都从第1位重来，从不练习中间段落和段落之间的连接。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "背出100位并不能证明什么"
+      },
+      {
+        "type": "p",
+        "text": "单独背出圆周率100位，并不会自动提高计算能力、几何推理或总体记忆力。它只能说明你通过稳定线索和练习记住了一串特定数字。如果目标是学好数学，主要时间仍应花在理解概念和解题上；这个挑战可以作为一个紧凑的记忆训练。"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "100位数字表包含小数点前的 3 吗？",
+        "a": "不包含。表里正好是小数点后100位。如果要从“三点一四一五九”开始背，请另外记住开头的 3 和小数点，然后从表中的第1位开始。"
+      },
+      {
+        "q": "需要先背完所有00–99的 Major 编码吗？",
+        "a": "不需要。可以先学前20位涉及的数字对，以后每加入一段再查或选择对应图像。较长的数字序列会更需要稳定的00–99编码表，但对很多初学者来说，不必在开始圆周率之前先背完整张表。"
+      },
+      {
+        "q": "背下圆周率100位需要多长时间？",
+        "a": "这取决于你对数字编码、路线和回忆练习的熟悉程度，不存在对所有人都现实的固定分钟数或天数。不要用承诺的期限衡量自己，而要看能否脱离提示，准确复现每个段落及其顺序。"
+      },
+      {
+        "q": "为什么数字都认识，却经常把不同段落接错？",
+        "a": "可能是因为你只单独练了每一段，却没有给段落设置位置线索，也没有练段间衔接。给每个10位段绑定明确的检查点和站点，专门练习上一段结尾进入下一段，并从随机的中间范围开始背。"
+      }
+    ]
+  },
+  "es": {
+    "title": "Cómo memorizar 100 dígitos de pi: bloques e imágenes | Loci Lab",
+    "description": "Memoriza los primeros 100 dígitos de pi con bloques de diez, imágenes Major y un palacio de memoria. Incluye la tabla verificada y un ejemplo de 20 dígitos.",
+    "h1": "Cómo memorizar los primeros 100 dígitos de pi",
+    "lede": "No repitas una cifra larguísima siempre desde el principio. Divide los dígitos en puntos de control, convierte parejas en imágenes estables y recupera cada bloque por separado antes de unirlos.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Memorizar dígitos de pi es una prueba de memoria, no un atajo para mejorar en matemáticas. Funciona como un ejercicio concentrado de fragmentación y recuperación: aprendes una secuencia exacta en unidades pequeñas y luego demuestras que puedes reproducirla sin mirar. Esta guía incluye los primeros 100 decimales y una forma concreta de codificar los primeros 20."
+      },
+      {
+        "type": "h2",
+        "text": "Cuenta los dígitos antes de empezar"
+      },
+      {
+        "type": "p",
+        "text": "La tabla contiene **100 dígitos después del punto decimal**, agrupados en diez bloques de diez. El **3** inicial de 3,14159… va aparte; inclúyelo solo si quieres recitar pi desde el principio. Los espacios de la tabla solo facilitan la lectura, no son dígitos adicionales."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Usa **grupos de cinco dígitos** para comprobar o escribir un bloque.",
+          "Usa **parejas de dos dígitos** para convertir la secuencia en imágenes Major.",
+          "Toma cada **bloque de diez dígitos** como un punto de control con su posición, por ejemplo, los decimales 41–50."
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Un cero dentro de un bloque sigue contando. En particular, los decimales 71–80 empiezan por 0: **06286 20899**. No elimines ese cero inicial al escribir o recitar el bloque."
+      },
+      {
+        "type": "h2",
+        "text": "Los primeros 100 dígitos decimales de pi"
+      },
+      {
+        "type": "p",
+        "text": "Los dígitos se comprobaron mediante un cálculo de alta precisión y una API pública independiente. Usa la columna de posiciones para empezar por la mitad en lugar de volver siempre al decimal 1."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Posiciones decimales",
+          "Dígitos agrupados de cinco en cinco"
+        ],
+        "rows": [
+          ["1–10", "14159 26535"],
+          ["11–20", "89793 23846"],
+          ["21–30", "26433 83279"],
+          ["31–40", "50288 41971"],
+          ["41–50", "69399 37510"],
+          ["51–60", "58209 74944"],
+          ["61–70", "59230 78164"],
+          ["71–80", "06286 20899"],
+          ["81–90", "86280 34825"],
+          ["91–100", "34211 70679"]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Aquí no hay un patrón corto que se repita y permita hacer trampa. Trata la secuencia como datos exactos: comprueba cada dígito, mantén el orden de los bloques y corrige los errores con la tabla en lugar de adivinar qué suena familiar."
+      },
+      {
+        "type": "h2",
+        "text": "Codifica los primeros 20 dígitos con el sistema Major"
+      },
+      {
+        "type": "p",
+        "text": "En una versión inglesa habitual del [sistema Major](guide:major-system), 0 = s/z, 1 = t/d, 2 = n, 3 = m, 4 = r, 5 = l, 6 = ch/j/sh, 7 = k/c fuerte/g, 8 = f/v y 9 = p/b. Los sonidos vocálicos no se codifican, así que una palabra puede representar una pareja de sonidos consonánticos."
+      },
+      {
+        "type": "p",
+        "text": "Los primeros 20 decimales se agrupan como **14 15 92 65 35 89 79 32 38 46**. Las palabras inglesas de la tabla son ejemplos reproducibles, no la lista oficial de códigos del mini programa. Los significados en español solo aclaran las imágenes; la pronunciación de las palabras clave es inglesa."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pareja",
+          "Palabra clave de ejemplo",
+          "Imagen para la siguiente estación"
+        ],
+        "rows": [
+          ["14", "tire（neumático）", "Un neumático rueda hacia la primera estación."],
+          ["15", "tail（cola）", "Una cola enorme barre la segunda estación."],
+          ["92", "pen（bolígrafo）", "Un bolígrafo gigante escribe en la tercera estación."],
+          ["65", "jail（cárcel）", "Una pequeña puerta de cárcel se abre en la cuarta estación."],
+          ["35", "mule（mula）", "Una mula bloquea la quinta estación."],
+          ["89", "VIP（VIP）", "Una brillante insignia VIP cuelga de la sexta estación."],
+          ["79", "cup（taza）", "Una taza se vuelca en la séptima estación."],
+          ["32", "moon（luna）", "Una luna llena ocupa la octava estación."],
+          ["38", "movie（película）", "Una pantalla de cine se abre en la novena estación."],
+          ["46", "rich（rico; imagina una persona adinerada）", "Un personaje rico deja caer monedas en la décima estación."]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Coloca esas diez imágenes en una ruta familiar y en el mismo orden. Al recordar, visualiza cada estación, descodifica su palabra clave y escribe la pareja. Después une las parejas en **14159 26535 89793 23846** y compara ambos bloques de diez con la tabla."
+      },
+      {
+        "type": "callout",
+        "text": "Si ya usas las imágenes numéricas del mini programa o de un [sistema de perchas numéricas](guide:number-peg-system), sigue con ellas. La constancia es más importante que adoptar todas las palabras de ejemplo."
+      },
+      {
+        "type": "h2",
+        "text": "Amplía de 20 a 100 dígitos"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Aprende primero los decimales 1–10 y después los 11–20. No añadas otro bloque hasta que puedas reproducir ambos con el punto decimal en su sitio.",
+          "Para los decimales 21–30, divide **26 43 38 32 79**, crea o recuerda cinco imágenes y colócalas en las cinco estaciones siguientes.",
+          "Comprueba cada bloque nuevo de diez dígitos como dos grupos de cinco y di su intervalo en voz alta, por ejemplo, «21 a 30».",
+          "Al principio une solo dos bloques adyacentes: recita 11–20 y después 21–30, practicando la frontera hasta que un bloque lleve al siguiente.",
+          "Añade un bloque cada vez. Cuando completes los diez, recita de 1 a 100, pero practica también empezar en 31–40, 61–70 y otros puntos intermedios."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Repasa y evalúa cada punto de control"
+      },
+      {
+        "type": "p",
+        "text": "Reconocer no es recuperar. Tapa la tabla y produce los dígitos antes de comprobarlos; es el mismo principio de [recuperación activa](guide:active-recall) que se usa con el material de estudio."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Escribe de memoria un bloque de diez dígitos, descubre solo esa fila y compara cada carácter.",
+          "Pide a otra persona que elija un intervalo o selecciona al azar bloques como 41–50 o 71–80.",
+          "Marca la primera pareja donde aparece un error. Vuelve a codificarla y reinicia el mismo bloque desde su inicio, no necesariamente desde el dígito 1.",
+          "Practica también la transición entre bloques: saber bien 51–60 no garantiza que entres en ese bloque después de 41–50."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Después del primer recuerdo correcto, repasa más tarde ese mismo día y en los días siguientes. Un punto de partida adaptable es al día siguiente, a los tres días, a la semana y a las dos semanas; ajusta los intervalos según los errores con [repetición espaciada](guide:spaced-repetition)."
+      },
+      {
+        "type": "h2",
+        "text": "Errores comunes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Contar el 3 inicial como uno de los 100 dígitos decimales.",
+          "Saltarse un cero, especialmente el que abre los decimales 71–80.",
+          "Cambiar las palabras clave cada vez que aparece una lista nueva, de modo que ninguna pareja se vuelve automática.",
+          "Leer solo la tabla agrupada o escuchar los dígitos en lugar de producirlos desde la memoria.",
+          "Empezar siempre por el 1 y no practicar nunca los bloques intermedios ni las uniones entre bloques."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Qué no demuestra memorizar esta secuencia"
+      },
+      {
+        "type": "p",
+        "text": "Recitar 100 dígitos de pi no mejora por sí solo el cálculo, el razonamiento geométrico ni la memoria general. Demuestra que puedes aprender una secuencia concreta mediante claves estables y práctica. Si tu objetivo son las matemáticas, dedica la mayor parte del tiempo a comprender conceptos y resolver problemas; usa este reto como un ejercicio breve de memoria."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿La tabla de 100 dígitos incluye el 3 anterior al punto?",
+        "a": "No. Contiene exactamente 100 dígitos después del punto decimal. Si quieres recitar «tres coma uno cuatro uno cinco nueve», recuerda por separado el 3 inicial y el separador decimal, y empieza la tabla por el dígito 1."
+      },
+      {
+        "q": "¿Necesito aprender antes las 100 palabras clave del sistema Major?",
+        "a": "No. Empieza con las parejas de los primeros 20 dígitos y busca o elige imágenes cuando cada bloque nuevo las necesite. Una lista estable del 00 al 99 resulta útil para secuencias largas, pero muchos principiantes no necesitan aprenderla entera antes de empezar con pi."
+      },
+      {
+        "q": "¿Cuánto tarda en memorizarse 100 dígitos de pi?",
+        "a": "Depende de tu familiaridad con los códigos numéricos, la ruta y la práctica de recuperación. No hay un número fijo de minutos o días realista para todo el mundo. Mide el progreso por tu capacidad de reproducir cada bloque y su orden sin ayudas, no por un plazo prometido."
+      },
+      {
+        "q": "¿Por qué mezclo los bloques aunque conozca los dígitos?",
+        "a": "Es posible que practiques cada bloque por separado sin codificar su posición ni ensayar las fronteras. Asocia un punto de control y una estación claros a cada bloque de diez dígitos, practica el final de uno con el inicio del siguiente y comienza desde intervalos intermedios al azar."
+      }
+    ]
+  }
+}
