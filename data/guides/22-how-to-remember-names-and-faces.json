@@ -1,0 +1,501 @@
+{
+  "slug": "how-to-remember-names-and-faces",
+  "order": 22,
+  "cluster": "palace",
+  "updated": "2027-01-01",
+  "related": [
+    "how-to-build-a-memory-palace",
+    "memory-palace-examples",
+    "active-recall",
+    "spaced-repetition"
+  ],
+  "en": {
+    "title": "How to Remember Names and Faces: 5 Steps and Examples | Loci Lab",
+    "description": "Learn how to remember names and faces in five steps: listen, clarify pronunciation, make a sound image, bind it to one feature and use the name in conversation.",
+    "h1": "How to remember names and faces without freezing at introductions",
+    "lede": "A name rarely sticks when you hear it once while preparing your own introduction. Give it attention, turn the sound into a simple cue and connect that cue to one visible feature before using the name naturally.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Forgetting a name is usually a retrieval problem with several possible causes: you did not fully hear it, you were distracted, the name has no meaning for you, or you never connected it to the face. The method below addresses each stage without pretending that one weird image guarantees perfect recall."
+      },
+      {
+        "type": "h2",
+        "text": "Start with attention, not a memory trick"
+      },
+      {
+        "type": "p",
+        "text": "At an introduction, stop rehearsing what you will say next for a moment. Look at the person and listen to the complete name. If the setting is noisy or the name is unfamiliar, clarifying it immediately is easier than reconstructing it later."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Hear it:** notice the first and last name, or whichever form the person actually uses.",
+          "**Confirm it:** ask about pronunciation, preferred form or spelling when that information is useful.",
+          "**Repeat it once:** use it in a natural response rather than chanting it several times."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "A five-step method you can use in a conversation"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Listen and repeat.** When you hear the name, say something like “Nice to meet you, Sofia.” This confirms the sound and gives you one initial retrieval attempt.",
+          "**Make a rough sound cue.** Turn the name into a familiar object, word or action. The cue only needs to remind you of the sound; it is not a translation or a claim about the name’s origin.",
+          "**Choose one facial feature.** Pick something visible and reasonably stable, such as glasses, a hairstyle, eyebrows or a distinctive smile. Avoid insulting details and do not assume the feature will never change.",
+          "**Bind the cue to the feature.** Imagine the object interacting with that feature for a moment. Keep it simple: a tiny sofa on the glasses is easier to retrieve than a long story involving the whole face.",
+          "**Use and review.** Use the name once more when it fits naturally. After the conversation, recall the person, feature and name before checking a contact list or asking someone else."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Three name-to-image examples"
+      },
+      {
+        "type": "p",
+        "text": "These are fictional examples, not rules for how every name is pronounced. Use whatever association is immediate for you. In particular, **Wei** is written in pinyin here; the sound cue does not identify the person’s Chinese characters."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Name",
+          "Possible sound cue",
+          "Simple binding scene"
+        ],
+        "rows": [
+          ["Sofia", "Sofia sounds roughly like sofa", "A tiny sofa sits on the frame of the person’s glasses."],
+          ["Wei", "Wei can suggest way, as in a path", "A winding path appears along the person’s hairline."],
+          ["Leo", "If Leo already suggests a lion, use that familiar association", "A small lion’s mane frames the person’s hair."]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The image is deliberately exaggerated, but it should remain respectful and easy to remove. If the person does not wear glasses, use another real feature instead of forcing the example. If two people have similar faces or names, add a second cue such as their role, location or the topic you discussed."
+      },
+      {
+        "type": "h2",
+        "text": "A sample introduction"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Moment",
+          "What you do",
+          "Example"
+        ],
+        "rows": [
+          ["Hear the name", "Pause and listen fully", "“Sofia — nice to meet you.”"],
+          ["Clarify if needed", "Ask about the preferred form or pronunciation", "“Do you prefer Sofia, or a shorter name?”"],
+          ["Encode privately", "Connect sofa cue with one feature", "Imagine a small sofa on the glasses for a moment."],
+          ["Use it naturally", "Include the name in one question", "“Sofia, how do you know the host?”"],
+          ["Review afterward", "Retrieve name, face and conversation context", "“Sofia → sofa → glasses → she knows the host.”"]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "If you forget the name during the conversation"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ask again politely and early: “I’m sorry, I didn’t catch your name earlier. Could you say it again?”",
+          "Do not guess a name blindly. A fresh confirmation is usually better than building the rest of the conversation around the wrong one.",
+          "Reintroduce yourself when appropriate; the other person may respond with their name, but treat that as a possibility rather than a guarantee.",
+          "After they repeat it, use it once and clarify the pronunciation if needed. Then change the subject naturally instead of repeatedly apologizing."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When there are several new people"
+      },
+      {
+        "type": "p",
+        "text": "Do not try to encode an entire room at once. Choose the two or three people you actually expect to speak with, or use the seating order around a table as a simple route. Each seat or position can hold one person’s name cue and feature."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "During introductions, attach each new name to the person’s current seat or position.",
+          "After the round, look around and retrieve the names in the same order, then start from one person in the middle.",
+          "Review again after the conversation or meeting. For a larger group, prioritize the people you are likely to meet again."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Review without turning people into objects"
+      },
+      {
+        "type": "p",
+        "text": "A useful review is short retrieval: bring the face to mind, produce the name and check it only if necessary. You can use the same [active recall](guide:active-recall) principle as with study material. A brief [spaced review](guide:spaced-repetition) later that day and before the next meeting can strengthen the association."
+      },
+      {
+        "type": "p",
+        "text": "Keep notes appropriate and private. Save a contact or photo only when it is allowed and relevant; do not store unflattering descriptions or unnecessary personal details in a shared document. For many situations, a mental note of the name, context and one neutral feature is enough."
+      },
+      {
+        "type": "h2",
+        "text": "Common mistakes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Preparing your reply while the other person is saying their name.",
+          "Repeating the name many times without ever looking at the face or testing recall.",
+          "Using a complicated story or an insulting feature that is hard to remember or inappropriate.",
+          "Learning the name in isolation without the conversation context or a second distinguishing cue.",
+          "Being too embarrassed to ask for clarification and then avoiding the person for the rest of the event."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The realistic goal is not instant recall of every name in the room. It is to listen more carefully, make one clear association and retrieve it before the next meeting. With practice, the routine becomes quicker, but asking again when necessary remains a normal and useful social skill."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is it rude to ask someone to repeat their name?",
+        "a": "Not if you ask politely and without making the person repeat it repeatedly. A brief apology and a specific request to hear the name again are usually clearer than guessing or avoiding them. If pronunciation is difficult, asking how to say it correctly also shows care."
+      },
+      {
+        "q": "Does a memory palace guarantee that I will never forget a name?",
+        "a": "No. A palace or sound image is a retrieval cue, not a guarantee. Attention, accurate pronunciation, a clear connection and later review all matter. Stress, similar names, appearance changes and lack of context can still cause forgetting."
+      },
+      {
+        "q": "How do I remember unfamiliar names without changing them?",
+        "a": "First ask for the pronunciation and, if useful, the preferred form. Break the sound into manageable syllables and make a private sound-alike cue without claiming that it translates the name. Practise saying the correct name, and verify spelling separately if you need to write it."
+      },
+      {
+        "q": "What should I do when two people have the same name?",
+        "a": "Add a second cue based on context: where they sit, their role, the organization they represent or the topic you discussed. Link that cue and the face together rather than relying on the name image alone. If appropriate, also store the correct contact details after the event."
+      }
+    ]
+  },
+  "zh": {
+    "title": "如何记住别人的名字和脸？5步方法、示例与忘名应对 | Loci Lab",
+    "description": "用五步记住人名和面孔：先听清并确认称呼，再做发音图像，绑定一个稳定特征，在对话中自然使用，最后主动回忆。附示例和忘名救场话术。",
+    "h1": "如何记住别人的名字和脸，不再一介绍就大脑空白",
+    "lede": "一边听名字一边准备自我介绍，名字往往很难留下。先把注意力放回来，再把发音变成简单线索，和一个可见特征绑定，并在对话中自然使用一次。",
+    "body": [
+      {
+        "type": "p",
+        "text": "忘记名字可能有多种原因：没有听清、当时分心、名字本身缺少熟悉的意义，或者没有把名字和面孔连接起来。下面的方法分别处理这些环节，但不会声称一个夸张图像就能保证永不忘记。"
+      },
+      {
+        "type": "h2",
+        "text": "先解决注意力，而不是先找记忆术"
+      },
+      {
+        "type": "p",
+        "text": "介绍发生时，先暂停准备自己下一句要说什么，看着对方并听完整称呼。环境嘈杂或名字陌生时，当场确认通常比事后猜测更容易。"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**听清：**注意姓和名，或者对方实际使用的称呼。",
+          "**确认：**有需要时问清发音、偏好的叫法或具体写法。",
+          "**复述一次：**在自然回应中使用一次，而不是机械地连续念很多遍。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "对话中就能完成的五步"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**听清并复述。**听到名字后，可以说“你好，Sofia，很高兴认识你”。这既确认了发音，也完成了第一次提取。",
+          "**做一个粗略的发音线索。**把名字转成熟悉的物品、词语或动作。线索只需要帮助你想起读音，不是在翻译名字，也不代表名字的词源。",
+          "**选一个面部或外形特征。**选择可见且相对稳定的特征，例如眼镜、发型、眉毛或有辨识度的笑容。不要使用冒犯性细节，也要意识到外貌可能变化。",
+          "**把线索和特征绑定。**想象物品与这个特征发生一个短暂互动。画面越简单越好：眼镜上放一张小沙发，比编造一长段涉及整张脸的故事更容易回忆。",
+          "**使用并复习。**在自然的位置再称呼一次。对话结束后，先主动回忆这个人、特征和名字，再去查通讯录或向别人确认。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "三个名字转图像的示例"
+      },
+      {
+        "type": "p",
+        "text": "以下都是虚构示例，不是所有人名的标准发音规则。使用你自己最先想到的联想即可。特别注意：这里的 **Wei** 只是拼音，发音线索不能用来推断对方具体使用哪几个汉字。"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "名字",
+          "可能的发音线索",
+          "简单的绑定画面"
+        ],
+        "rows": [
+          ["Sofia", "Sofia 的发音近似 sofa（沙发）", "想象一张小沙发落在对方的眼镜框上。"],
+          ["Wei", "Wei 可以近似联想到 way（道路）", "想象一条蜿蜒的小路沿着对方的发际线延伸。"],
+          ["Leo", "如果你本来就会把 Leo 联想到狮子，可以使用这条熟悉线索", "想象一圈小狮子鬃毛围绕对方的头发。"]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "画面可以夸张，但应保持尊重，并且容易替换。如果对方没戴眼镜，就换一个真实存在的特征，不要硬套示例。遇到相似的脸或同名的人，可以再加角色、位置或你们聊过的话题作为第二条线索。"
+      },
+      {
+        "type": "h2",
+        "text": "一段简短的对话示范"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "时机",
+          "做法",
+          "示例"
+        ],
+        "rows": [
+          ["听到名字", "暂停并听完整", "“Sofia，很高兴认识你。”"],
+          ["需要确认时", "询问偏好的称呼或发音", "“你更习惯别人叫你 Sofia，还是简短一点的名字？”"],
+          ["私下编码", "把沙发线索和一个特征连接", "短暂想象眼镜上有一张小沙发。"],
+          ["自然使用", "在一个问题中带上名字", "“Sofia，你是怎么认识主人的？”"],
+          ["事后复习", "回忆名字、面孔和对话背景", "“Sofia → 沙发 → 眼镜 → 她认识主人。”"]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "对话中已经忘了名字怎么办"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "尽早礼貌再问一次：“不好意思，我刚才没听清你的名字，可以再说一次吗？”",
+          "不要盲目猜一个名字。重新确认通常比带着错误称呼继续聊更稳妥。",
+          "合适时可以先重新介绍自己；对方可能会回应名字，但这只是可能，不要把它当成必然。",
+          "对方重复后，自然使用一次，必要时确认发音，然后继续聊别的，不必反复道歉。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "一次认识很多人时"
+      },
+      {
+        "type": "p",
+        "text": "不要试图一次编码整个房间。先选择你确实会交谈的两三个人，或者把桌边的座位顺序当成一条简单路线。每个座位或位置可以放一个人的名字线索和特征。"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "轮流介绍时，把每个新名字与对方当前的座位或位置连接。",
+          "介绍结束后，按顺序看一圈并回忆名字，再从中间的某个人开始测一次。",
+          "谈话或会议结束后再复习一遍。人很多时，优先记你可能再次见面的人。"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "复习时也要尊重对方"
+      },
+      {
+        "type": "p",
+        "text": "有效复习是简短的提取：脑中浮现面孔，主动说出名字，必要时再核对。可以使用与学习相同的[主动回忆](guide:active-recall)原则，并在当天晚些时候或下次见面前做一次简短的[间隔复习](guide:spaced-repetition)。"
+      },
+      {
+        "type": "p",
+        "text": "笔记要得体且注意隐私。只有在允许且确有需要时才保存联系人或照片；不要把带有冒犯性的外貌描述或不必要的个人信息放进共享文档。很多场景里，只在脑中记住名字、场合和一个中性特征就够了。"
+      },
+      {
+        "type": "h2",
+        "text": "常见错误"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "对方说名字时，你正在准备自己接下来的自我介绍。",
+          "连续重复名字很多次，却没有看脸，也没有脱离提示回忆。",
+          "使用过于复杂的故事或冒犯性的特征，导致难记或不合适。",
+          "只孤立地记名字，没有对话背景或第二条区分线索。",
+          "因为不好意思再问而一直回避对方，让整个活动都很尴尬。"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "现实目标不是立刻记住房间里的每一个名字，而是更认真地听、建立一个清晰关联，并在下次见面前提取一次。熟练之后流程会更快；需要时礼貌再问一次，仍然是正常且有用的社交能力。"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "请对方重复名字会不礼貌吗？",
+        "a": "只要礼貌、简短，并且不要让对方反复说很多次，通常不会。直接说明刚才没听清并请对方再说一次，往往比猜错或一直回避更清楚。如果名字发音陌生，询问正确读法也能表明你认真对待。"
+      },
+      {
+        "q": "用了记忆宫殿就能保证永远不忘名字吗？",
+        "a": "不能。宫殿或发音图像只是提取线索，不是保证。注意力、准确发音、清晰连接和后续复习都会影响结果；紧张、相似名字、外貌变化和缺少背景仍可能导致遗忘。"
+      },
+      {
+        "q": "遇到不熟悉的名字，怎样记又不随意改动？",
+        "a": "先问清发音，必要时确认对方偏好的称呼。按音节拆分，并做一个私下的谐音线索，但不要声称这是名字的翻译。练习正确读法；如果还需要书写，再单独核对拼写或汉字。"
+      },
+      {
+        "q": "两个人同名时怎么办？",
+        "a": "增加一条基于背景的线索：座位、角色、所在机构或你们聊过的话题。把这条线索和面孔一起连接，不要只依赖名字图像。合适时，也可以在活动结束后保存正确的联系方式。"
+      }
+    ]
+  },
+  "es": {
+    "title": "Cómo recordar nombres y caras: 5 pasos y ejemplos | Loci Lab",
+    "description": "Aprende a recordar nombres y caras en cinco pasos: escucha, aclara la pronunciación, crea una imagen sonora, únela a un rasgo y usa el nombre.",
+    "h1": "Cómo recordar nombres y caras sin quedarte en blanco al presentarte",
+    "lede": "Un nombre rara vez se fija cuando lo oyes mientras preparas tu propia presentación. Préstandole atención, convierte su sonido en una clave sencilla y únela a un rasgo visible antes de usar el nombre con naturalidad.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Olvidar un nombre suele tener varias causas: no lo oíste bien, estabas distraído, no tiene significado para ti o nunca lo conectaste con la cara. El siguiente método aborda cada etapa sin prometer que una imagen extraña garantice un recuerdo perfecto."
+      },
+      {
+        "type": "h2",
+        "text": "Empieza por la atención, no por un truco de memoria"
+      },
+      {
+        "type": "p",
+        "text": "En una presentación, deja de ensayar durante un momento lo que dirás después. Mira a la persona y escucha el nombre completo. Si hay ruido o el nombre te resulta desconocido, aclararlo en el momento es más fácil que reconstruirlo después."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Escúchalo:** atiende al nombre y a los apellidos, o a la forma que la persona use realmente.",
+          "**Confírmalo:** pregunta por la pronunciación, la forma preferida o la escritura cuando sea útil.",
+          "**Repítelo una vez:** úsalo en una respuesta natural, en lugar de cantarelo varias veces."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Un método de cinco pasos para usar en una conversación"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Escucha y repite.** Al oír el nombre, di algo como «Encantado de conocerte, Sofía». Así confirmas el sonido y haces un primer intento de recuperación.",
+          "**Crea una clave sonora aproximada.** Convierte el nombre en un objeto, palabra o acción conocida. La clave solo debe recordarte el sonido; no es una traducción ni una afirmación sobre el origen del nombre.",
+          "**Elige un rasgo visible.** Fíjate en algo relativamente estable, como las gafas, el peinado, las cejas o una sonrisa distintiva. Evita detalles ofensivos y no supongas que el rasgo nunca cambiará.",
+          "**Une la clave al rasgo.** Imagina el objeto interactuando con ese rasgo durante un instante. Mantenlo simple: un pequeño sofá sobre las gafas es más fácil de recuperar que una historia larga sobre toda la cara.",
+          "**Úsalo y repasa.** Vuelve a usar el nombre cuando encaje de forma natural. Después de la conversación, recupera a la persona, el rasgo y el nombre antes de consultar una agenda o preguntar a otra persona."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Tres ejemplos de nombre a imagen"
+      },
+      {
+        "type": "p",
+        "text": "Son ejemplos ficticios, no reglas de pronunciación para todos los nombres. Usa la asociación que te surja de inmediato. En particular, **Wei** aparece escrito en pinyin; la clave sonora no identifica los caracteres chinos concretos que usa esa persona."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nombre",
+          "Posible clave sonora",
+          "Escena sencilla de unión"
+        ],
+        "rows": [
+          ["Sofía", "Sofía suena aproximadamente como sofa (sofá)", "Un sofá pequeño se apoya en la montura de las gafas de la persona."],
+          ["Wei", "Wei puede sugerir way (camino) en inglés", "Un camino sinuoso aparece junto a la línea del pelo de la persona."],
+          ["Leo", "Si Leo ya te sugiere un león, usa esa asociación familiar", "Una pequeña melena de león enmarca el pelo de la persona."]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "La imagen puede ser exagerada, pero debe ser respetuosa y fácil de cambiar. Si la persona no lleva gafas, usa otro rasgo real en lugar de forzar el ejemplo. Si dos personas tienen nombres o caras parecidos, añade una segunda clave como su papel, su ubicación o el tema que habéis tratado."
+      },
+      {
+        "type": "h2",
+        "text": "Una presentación de ejemplo"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Momento",
+          "Qué haces",
+          "Ejemplo"
+        ],
+        "rows": [
+          ["Al escuchar el nombre", "Pausa y atiende por completo", "«Sofía, encantado de conocerte»."],
+          ["Aclarar si hace falta", "Pregunta por la forma preferida o la pronunciación", "«¿Prefieres Sofía o una forma más corta?»"],
+          ["Codificar en privado", "Une la clave del sofá con un rasgo", "Imagina un sofá pequeño sobre las gafas durante un instante."],
+          ["Usarlo con naturalidad", "Incluye el nombre en una pregunta", "«Sofía, ¿cómo conoces al anfitrión?»"],
+          ["Repasar después", "Recupera nombre, cara y contexto", "«Sofía → sofá → gafas → conoce al anfitrión»."]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Si olvidas el nombre durante la conversación"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Pregunta de nuevo con educación y pronto: «Perdona, no he oído bien tu nombre antes. ¿Puedes repetirlo, por favor?»",
+          "No adivines un nombre a ciegas. Una nueva confirmación suele ser mejor que continuar toda la conversación con el nombre equivocado.",
+          "Preséntate de nuevo cuando proceda; la otra persona puede responder con su nombre, pero tómalo como una posibilidad, no como una garantía.",
+          "Cuando lo repita, úsalo una vez y aclara la pronunciación si hace falta. Luego cambia de tema con naturalidad sin disculparte repetidamente."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cuando hay varias personas nuevas"
+      },
+      {
+        "type": "p",
+        "text": "No intentes codificar toda la sala a la vez. Elige a las dos o tres personas con las que realmente esperas hablar, o usa el orden de los asientos alrededor de una mesa como una ruta sencilla. Cada asiento o posición puede contener la clave del nombre y el rasgo de una persona."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Durante las presentaciones, une cada nombre nuevo al asiento o a la posición actual de esa persona.",
+          "Al terminar la ronda, mira alrededor y recupera los nombres en el mismo orden; después empieza por una persona del medio.",
+          "Repasa otra vez después de la conversación o reunión. En un grupo grande, prioriza a quienes probablemente vuelvas a ver."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Repasar sin convertir a las personas en objetos"
+      },
+      {
+        "type": "p",
+        "text": "Un buen repaso es una recuperación breve: trae la cara a la mente, produce el nombre y compruébalo solo si es necesario. Puedes aplicar el mismo principio de [recuperación activa](guide:active-recall) que con el material de estudio. Un [repaso espaciado](guide:spaced-repetition) breve ese día y antes del próximo encuentro puede reforzar la asociación."
+      },
+      {
+        "type": "p",
+        "text": "Mantén las notas en un plano adecuado y privado. Guarda un contacto o una foto solo cuando esté permitido y sea relevante; no almacenes descripciones poco halagadoras ni datos personales innecesarios en un documento compartido. En muchas situaciones basta con recordar mentalmente el nombre, el contexto y un rasgo neutro."
+      },
+      {
+        "type": "h2",
+        "text": "Errores comunes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Preparar tu respuesta mientras la otra persona dice su nombre.",
+          "Repetir el nombre muchas veces sin mirar la cara ni poner a prueba el recuerdo.",
+          "Usar una historia complicada o un rasgo ofensivo que resulte inapropiado o difícil de recordar.",
+          "Aprender el nombre de forma aislada, sin el contexto de la conversación ni una segunda clave distintiva.",
+          "Sentir demasiada vergüenza para pedir una aclaración y evitar a esa persona durante el resto del evento."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "El objetivo realista no es recordar al instante todos los nombres de la sala, sino escuchar con más atención, crear una asociación clara y recuperarla antes del próximo encuentro. Con práctica, la rutina será más rápida; pedir que repitan un nombre cuando sea necesario sigue siendo una habilidad social normal y útil."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Es de mala educación pedir que repitan un nombre?",
+        "a": "No si lo haces con educación y sin obligar a la persona a repetirlo muchas veces. Una disculpa breve y una petición concreta suelen ser más claras que adivinar o evitar a esa persona. Si la pronunciación es difícil, preguntar cómo se dice correctamente también demuestra interés."
+      },
+      {
+        "q": "¿Un palacio de memoria garantiza que nunca olvidaré un nombre?",
+        "a": "No. Un palacio o una imagen sonora son claves de recuperación, no una garantía. La atención, la pronunciación correcta, una conexión clara y el repaso posterior influyen. Los nervios, los nombres parecidos, los cambios de aspecto y la falta de contexto todavía pueden causar olvidos."
+      },
+      {
+        "q": "¿Cómo recuerdo nombres desconocidos sin cambiarlos?",
+        "a": "Pregunta primero por la pronunciación y, si resulta útil, por la forma preferida. Divide el sonido en sílabas manejables y crea una clave sonora privada sin afirmar que sea una traducción. Practica el nombre correcto y comprueba la escritura por separado si necesitas anotarlo."
+      },
+      {
+        "q": "¿Qué hago cuando dos personas tienen el mismo nombre?",
+        "a": "Añade una segunda clave basada en el contexto: su asiento, su papel, la organización que representan o el tema que habéis tratado. Une esa clave a la cara además de la imagen del nombre. Si procede, guarda también los datos de contacto correctos después del evento."
+      }
+    ]
+  }
+}

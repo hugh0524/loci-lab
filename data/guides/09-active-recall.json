@@ -2,8 +2,8 @@
   "slug": "active-recall",
   "order": 9,
   "cluster": "review",
-  "updated": "2026-12-31",
-  "related": ["spaced-repetition", "memory-palace-for-studying", "how-to-memorize-vocabulary", "how-to-memorize-a-speech", "how-to-memorize-pi-digits"],
+  "updated": "2027-01-01",
+  "related": ["spaced-repetition", "memory-palace-for-studying", "how-to-memorize-vocabulary", "how-to-memorize-a-speech", "how-to-memorize-pi-digits", "how-to-remember-names-and-faces"],
   "en": {
     "title": "Active Recall: How to Test Yourself While Studying | Loci Lab",
     "description": "Active recall means producing answers from memory instead of rereading. Learn practical techniques, a 20-minute routine and how to use feedback correctly.",
